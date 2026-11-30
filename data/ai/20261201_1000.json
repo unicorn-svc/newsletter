@@ -1,0 +1,216 @@
+{
+  "published_at": "2026-12-01T10:00",
+  "title": "AI 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["AI Times", "지디넷코리아", "MIT News", "전자신문", "TechCrunch", "VentureBeat"],
+  "articles": [
+    {
+      "category": "security",
+      "title": "앤트로픽, 양자내성암호 취약점 발견…전문가 \"당장 위협은 없어\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+      "summary": "앤트로픽 연구진이 양자내성암호의 격자 기반 수학 구조에서 AI가 찾아낸 취약점을 논문 초록으로 공개했다. 실제 암호 해독에는 매우 강력한 양자컴퓨터가 필요해 당장 위협은 아니라는 평가다.",
+      "source": "AI Times",
+      "time": "12/01 07:44"
+    },
+    {
+      "category": "genai",
+      "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217929",
+      "summary": "KT가 고난도 추론과 에이전틱 AI 업무 능력을 높인 자체 모델 '믿:음 K 3.0 프로'를 공개했다. 엔비디아 B200 한 장으로 추론할 수 있으며, 토큰팩토리와 오픈라우터에 프리뷰로 제공된다.",
+      "source": "AI Times",
+      "time": "11/30 13:19"
+    },
+    {
+      "category": "service",
+      "title": "와포, AI 브라우저 '스노피' 출시…웹 업무 자동화·코딩 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+      "summary": "와포가 자연어 명령으로 웹 검색, 쇼핑, 예약, 문서 작성, 코딩을 처리하는 AI 브라우저 '스노피 브라우저'를 출시했다. 기존 ChatGPT·Claude 계정 로그인과 로컬 LLM을 지원한다.",
+      "source": "AI Times",
+      "time": "11/30 11:20"
+    },
+    {
+      "category": "tech",
+      "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217947",
+      "summary": "리퀴드 AI가 고객 문의 분류, 문서 정보 추출 등 판단 업무에 특화한 의사결정 모델 'd1.3 울트라'를 출시했다. 전작과 같은 입력 가격을 유지하면서 성능을 높였고 AA 평가에서 1위에 올랐다.",
+      "source": "AI Times",
+      "time": "11/30 17:39"
+    },
+    {
+      "category": "tech",
+      "title": "라마인덱스, CPU에서 구동하는 810만 매개변수 OCR 모델 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217953",
+      "summary": "라마인덱스가 GPU 없이 일반 CPU에서 돌아가는 OCR 모델 'OCRia-나노-1'의 가중치를 공개했다. 문자 인식부터 표와 문서 구조 복원까지 처리하며 허깅페이스에서 받을 수 있다.",
+      "source": "AI Times",
+      "time": "11/30 17:08"
+    },
+    {
+      "category": "genai",
+      "title": "\"구글 AI가 달라졌다\"…제미나이 성능 도약 비결은",
+      "url": "https://zdnet.co.kr/view/?no=20261130083007",
+      "summary": "구글 AI 모델 제미나이의 성능이 최근 크게 향상된 배경과 비결을 분석했다. 최신 학습 기법과 아키텍처 개선이 맞물려 추론·코딩·수학 등 다양한 벤치마크에서 경쟁 모델을 앞서는 성과를 냈다.",
+      "source": "지디넷코리아",
+      "time": "11/30 08:30"
+    },
+    {
+      "category": "robot",
+      "title": "삼성도 뛰어든 휴머노이드 시장…로봇 시대 승자는 누구",
+      "url": "https://zdnet.co.kr/view/?no=20261130094349",
+      "summary": "삼성전자 등 국내외 기업이 휴머노이드 로봇 시장에 잇따라 진입하면서 로봇 시대의 주도권 경쟁이 치열해지고 있다. AI 기술력과 하드웨어 양산 능력을 갖춘 기업이 최종 승자가 될 전망이다.",
+      "source": "지디넷코리아",
+      "time": "11/30 09:43"
+    },
+    {
+      "category": "policy",
+      "title": "배경훈 부총리 \"내년 韓 AI·SW 산업 세계 진출 분수령\"",
+      "url": "https://zdnet.co.kr/view/?no=20261130175043",
+      "summary": "정부가 내년을 국내 AI·SW 산업의 글로벌 진출 분수령으로 보고 AI 모델뿐 아니라 인프라까지 포함해 산업계 지원을 강화하겠다고 밝혔다.",
+      "source": "지디넷코리아",
+      "time": "11/30 17:50"
+    },
+    {
+      "category": "security",
+      "title": "쿠팡, 'AI 에이전트' 무단 접속 금지…'피클' 의식했나",
+      "url": "https://zdnet.co.kr/view/?no=20261130175238",
+      "summary": "쿠팡이 'AI 에이전트'의 무단 접속을 금지하는 조치를 내놨다. 외부 AI 에이전트가 자동으로 쇼핑·결제를 처리하는 흐름에 대응하기 위한 것으로, 플랫폼 기업들의 AI 에이전트 정책 수립 움직임이 이어지고 있다.",
+      "source": "지디넷코리아",
+      "time": "11/30 17:52"
+    },
+    {
+      "category": "biz",
+      "title": "조준희 KOSA 회장 \"K-AI 풀스택 수출, 내년 상반기 성과 낼 것\"",
+      "url": "https://zdnet.co.kr/view/?no=20261130181036",
+      "summary": "국내 AI 업계가 정부와 함께 중동·동남아·남미를 중심으로 AI 모델부터 반도체까지 아우르는 'K-AI 풀스택' 수출을 추진하고 있다고 KOSA 회장이 밝혔다.",
+      "source": "지디넷코리아",
+      "time": "11/30 18:10"
+    },
+    {
+      "category": "policy",
+      "title": "EU, AI 기업 내부에 평가자 상주시키는 방식 논의 착수",
+      "url": "https://zdnet.co.kr/view/?no=20261130212807",
+      "summary": "EU 인공지능 사무국이 외부 평가자를 AI 기업 내부에 상주시켜 위험을 평가하는 방식에 대해 전문가 의견을 모으기 시작했다. 고위험 AI 시스템에 대한 감시 체계를 강화하는 취지다.",
+      "source": "지디넷코리아",
+      "time": "11/30 21:28"
+    },
+    {
+      "category": "tech",
+      "title": "화학연, 미지 물질 원자구조 스스로 찾아내는 AI 기술 개발",
+      "url": "https://zdnet.co.kr/view/?no=20261130222248",
+      "summary": "한국화학연구원이 KAIST 연구팀과 함께 미지 물질의 원자구조를 스스로 찾아내는 AI 기술을 개발했다. 신소재·신약 개발에 걸리는 시간을 획기적으로 단축할 수 있을 전망이다.",
+      "source": "지디넷코리아",
+      "time": "11/30 22:22"
+    },
+    {
+      "category": "tech",
+      "title": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
+      "url": "https://zdnet.co.kr/view/?no=20261201024532",
+      "summary": "아마존 CTO가 AI와 생물학의 결합으로 적은 전력으로 학습하는 컴퓨터가 나오고 AI 에이전트가 확산될 것이라고 2027년을 전망했다. 인간 지식을 흡수해 스스로 성장하는 AI 시대를 예고했다.",
+      "source": "지디넷코리아",
+      "time": "12/01 02:45"
+    },
+    {
+      "category": "robot",
+      "title": "엔비디아 \"피지컬 AI는 소프트웨어 중심으로\"…무인차·건설장비 상용화 가속",
+      "url": "https://zdnet.co.kr/view/?no=20261201072919",
+      "summary": "엔비디아는 자율주행차와 무인 건설장비 등 피지컬 AI가 소프트웨어 중심으로 실증을 넘어 상용화 단계에 들어서고 있다고 밝혔다. AI 기반 자율 장비 시장이 본격 성장할 것으로 전망된다.",
+      "source": "지디넷코리아",
+      "time": "12/01 07:29"
+    },
+    {
+      "category": "service",
+      "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+      "url": "https://zdnet.co.kr/view/?no=20261201074241",
+      "summary": "AWS가 AI 에이전트와 사람이 함께 문서를 작성하고 데이터를 분석하는 업무용 오피스를 공개했다. MS·구글과의 AI 오피스 경쟁이 본격화되면서 엔터프라이즈 AI 시장 판도 변화가 예상된다.",
+      "source": "지디넷코리아",
+      "time": "12/01 07:42"
+    },
+    {
+      "category": "tech",
+      "title": "AI와 인간의 협업을 효과적으로 돕는 새로운 모델",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "summary": "MIT 연구진이 AI 지원이 인간 성과를 향상시키거나 저하시킬 시점을 예측해 협업 방식을 개선하는 모델을 개발했다. AI-인간 협업의 최적 조건을 자동으로 파악해 생산성을 높일 수 있다.",
+      "source": "MIT News",
+      "time": "11/30 09:00"
+    },
+    {
+      "category": "tech",
+      "title": "다리오 길 미국 과학 차관 \"우리는 컴퓨팅 혁명의 한가운데 있다\"",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "summary": "2026 MIT 나노 서밋에서 다리오 길 미국 과학 차관이 AI 가속화와 교육의 미래에 대해 발언했다. AI가 가져오는 컴퓨팅 혁명이 과학·산업 전반을 근본적으로 바꾸고 있다고 강조했다.",
+      "source": "MIT News",
+      "time": "11/30 06:00"
+    },
+    {
+      "category": "tech",
+      "title": "구글 딥마인드 수장 \"제미나이4 개발에 AI 참여\"…재귀적 자기개선 확인",
+      "url": "https://www.etnews.com/20261130000308",
+      "summary": "구글 딥마인드 카바쿨루 SVP가 제미나이4 개발에 AI가 직접 참여했다고 밝혀 재귀적 자기개선(RSI)이 현실화되고 있음을 확인했다. AI가 AI를 개발하는 선순환 구조로 빅테크 간 기술 경쟁이 가속화될 전망이다.",
+      "source": "전자신문",
+      "time": "11/30 13:40"
+    },
+    {
+      "category": "chip",
+      "title": "\"GPU 1008장 45평에\"…네이버클라우드, '베라 루빈'에 맞춰 서버실 다시 짠다",
+      "url": "https://www.etnews.com/20261130000347",
+      "summary": "네이버클라우드가 엔비디아 차세대 AI 가속기 '베라 루빈' 도입에 맞춰 서버실 설계를 재편 중이다. GPU 1008장을 직접액체냉각(DLC) 방식으로 45평에 압축 배치해 기존 공랭 대비 공간을 대폭 절약한다.",
+      "source": "전자신문",
+      "time": "11/30 14:23"
+    },
+    {
+      "category": "genai",
+      "title": "[단독] 생성형 AI '뤼튼' 내년 1월 1일 서비스 종료",
+      "url": "https://www.etnews.com/20261130000398",
+      "summary": "뤼튼테크놀로지스가 국내 대표 생성형 AI 서비스 '뤼튼'을 2027년 1월 1일 종료 예정이다. 사업 무게중심이 AI 캐릭터 채팅 '크랙'으로 전환되며 범용 AI 대중화 비전에 변화가 불가피해졌다.",
+      "source": "전자신문",
+      "time": "11/30 15:18"
+    },
+    {
+      "category": "service",
+      "title": "AI 에이전트로 티켓·체험단 선점?…형평성 논란에 플랫폼 '빗장'",
+      "url": "https://www.etnews.com/20261130000307",
+      "summary": "AI 에이전트가 티켓 예매·이벤트 체험단 선점에 활용되자 무신사·코레일 등 플랫폼이 AI 접근을 차단하는 조치를 시행했다. 소비 기회 형평성 논란으로 AI 에이전트 이용 범위에 대한 가이드라인 마련 필요성이 부각됐다.",
+      "source": "전자신문",
+      "time": "11/30 15:39"
+    },
+    {
+      "category": "policy",
+      "title": "앤트로픽, 차세대 AI 모델 연기…아모데이 CEO, AI 속도 늦출 법안 촉구",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "앤트로픽이 보안·정렬 강화를 위해 차세대 모델 사전 훈련을 2027년 1월로 6주 연기했다. CEO 다리오 아모데이는 안전 조치 없는 프런티어 모델 개발을 막을 60~90일 대기 기간 법제화를 촉구했다.",
+      "source": "TechCrunch",
+      "time": "12/01 00:59"
+    },
+    {
+      "category": "chip",
+      "title": "엔비디아, 새 임원 채용·GPU 추적 요건으로 칩 수출 통제 강화",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "엔비디아가 보안·컴플라이언스 임원을 충원하고 비미국 클라우드 고객에게 GPU 위치 추적 소프트웨어 의무화를 추진한다. 의회 증언을 앞두고 수출 통제 강화에 나선 것으로 풀이된다.",
+      "source": "TechCrunch",
+      "time": "12/01 01:15"
+    },
+    {
+      "category": "genai",
+      "title": "오픈AI 최신 모델, 역사적 미스터리 풀었다…미래의 경고",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "오픈AI ChatGPT 6.2 Astra가 1808년 익명 스케치북 작가를 20분 만에 식별하는 데 성공했다. 역사 연구에서 AI 가능성을 입증하면서 동시에 초강력 AI 등장에 대한 경고로 해석된다.",
+      "source": "TechCrunch",
+      "time": "12/01 05:09"
+    },
+    {
+      "category": "tech",
+      "title": "AI가 이끈 화학 발견, '외계 과학'의 길을 가리키다",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Molecule.one과 구글이 AI로 새로운 화학 반응을 발견·실험하는 데 성공했다. AI가 환각 오류를 내기도 했지만 인간 화학자와 협력해 기존 방식을 뛰어넘는 AI 주도 과학의 가능성을 보여줬다.",
+      "source": "TechCrunch",
+      "time": "12/01 02:00"
+    },
+    {
+      "category": "biz",
+      "title": "앤트로픽 CEO, 안전 위해 차세대 AI 모델 6주 연기…고객 영향은?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers/",
+      "summary": "앤트로픽이 차세대 프런티어 모델 출시를 2027년 1월로 연기해 가중치 보안·신뢰성을 강화한다. 기업 고객들은 대체 모델 대비가 권장되며, 안전성을 우선하는 움직임이 업계에 파급될 전망이다.",
+      "source": "VentureBeat",
+      "time": "12/01 04:13"
+    }
+  ]
+}
