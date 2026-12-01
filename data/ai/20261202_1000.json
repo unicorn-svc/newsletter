@@ -1,0 +1,288 @@
+{
+  "published_at": "2026-12-02T10:00",
+  "title": "AI 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["AI Times", "TechCrunch", "VentureBeat", "MIT News"],
+  "articles": [
+    {
+      "category": "genai",
+      "title": "샤오미, 픽셀 단위 공간 인식하는 4B 모델 '렌즈 제로' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217991",
+      "summary": "샤오미가 이미지 속 물체의 위치와 윤곽을 픽셀 단위로 표시할 수 있는 40억(4B) 매개변수 규모의 멀티모달 AI 모델 '렌즈 제로'를 공개했다. 비교적 작은 규모로 정밀한 공간 인식을 구현한 것이 특징이다.",
+      "source": "AI Times",
+      "time": "12/01 09:00"
+    },
+    {
+      "category": "genai",
+      "title": "아마존, 기업 데이터 보호용 첫 오픈 웨이트 모델 'Ergo' 출시",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "아마존이 기업의 '데이터 exhaust'(부산물 데이터)를 보호하기 위한 첫 오픈 웨이트 AI 모델 Ergo를 출시했다. Trainium 칩에서 초당 2,200 토큰 처리 속도를 자랑하며 엔터프라이즈 AI 시장 공략을 본격화한다.",
+      "source": "TechCrunch",
+      "time": "12/01 19:00"
+    },
+    {
+      "category": "genai",
+      "title": "오픈AI, AI 지능 상한선 설정 공동 기준 업계에 제안",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217959",
+      "summary": "오픈AI가 AI의 지능이 인간을 얼마나 뛰어넘을 수 있는지에 한계를 설정하고 안전성이 확보될 때마다 단계적으로 완화하는 업계 공동 기준을 제안했다. 챗GPT 출시 4주년을 맞아 발표한 이 제안은 AI 안전 거버넌스 논의에 새로운 방향을 제시한다.",
+      "source": "AI Times",
+      "time": "12/01 08:00"
+    },
+    {
+      "category": "biz",
+      "title": "딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217993",
+      "summary": "딥시크가 문서 작성·프레젠테이션 제작·스프레드시트 정리 등 일반 사무 업무를 수행하는 AI 에이전트 개발에 나섰다. AI 모델과 에이전트 실행 환경인 하네스에 이어 업무 자동화 영역으로 사업을 확대한다.",
+      "source": "AI Times",
+      "time": "12/01 10:00"
+    },
+    {
+      "category": "biz",
+      "title": "앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217981",
+      "summary": "앤트로픽이 신약 개발 사업을 확대하기 위해 바이오 데이터 확보에 나섰지만 업계의 저항에 부딪혔다. 바이오 기업들이 수년간 쌓은 독점 데이터를 AI 기업에 제공하면 경쟁력을 잃을 수 있다고 판단해 거부하고 있다.",
+      "source": "AI Times",
+      "time": "12/01 10:00"
+    },
+    {
+      "category": "biz",
+      "title": "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217969",
+      "summary": "스페이스X가 지난 8월 약 79조원에 인수한 AI 코딩 스타트업 커서의 브랜드를 폐기하고 관련 제품을 자사 AI 브랜드 '그록(Grok)'으로 통합한다. AI 코딩 도구 시장의 주요 플레이어가 사라지며 경쟁 구도가 재편될 전망이다.",
+      "source": "AI Times",
+      "time": "12/01 08:00"
+    },
+    {
+      "category": "biz",
+      "title": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+      "summary": "오픈AI가 기업가치를 낮추면서까지 투자 유치를 시도하고 있지만 난항을 겪고 있다. 앤트로픽의 성공적인 IPO 이후 투자자들이 선택적으로 움직이면서 AI 스타트업 투자 경쟁이 한층 치열해졌다.",
+      "source": "AI Times",
+      "time": "12/02 08:00"
+    },
+    {
+      "category": "biz",
+      "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+      "summary": "크래프톤이 자체 AI 인프라 구축을 위해 5000억원을 투자하고 데이터센터 운영 자회사를 설립한다. 게임 개발에 AI를 적극 도입하기 위한 인프라 확보 차원으로, 국내 게임 대기업의 AI 인프라 직접 투자 사례로 주목된다.",
+      "source": "AI Times",
+      "time": "12/02 07:30"
+    },
+    {
+      "category": "biz",
+      "title": "노타, SBVA·SK네트웍스 등에서 334억 투자 유치...글로벌 AI 추론 최적화 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+      "summary": "AI 추론 최적화 스타트업 노타가 SBVA, SK네트웍스 등으로부터 334억원을 투자받았다. 이번 투자로 글로벌 AI 추론 최적화 시장 확대에 나서며 엣지 AI 분야에서의 경쟁력 강화를 목표로 한다.",
+      "source": "AI Times",
+      "time": "12/02 08:00"
+    },
+    {
+      "category": "biz",
+      "title": "아르토에이아이, 산업용 온디바이스 음성 AI로 시드 투자 유치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
+      "summary": "음성 AI 전문 스타트업 아르토에이아이가 매쉬업벤처스로부터 시드 투자를 유치했다. 소음이 많은 산업 현장에서도 작동하는 온디바이스 음성 대화 에이전트를 개발 중으로, 제조·건설 현장 AI 적용에 주목받고 있다.",
+      "source": "AI Times",
+      "time": "12/01 09:00"
+    },
+    {
+      "category": "biz",
+      "title": "엔비디아 황 CEO 복귀 후폭풍...이사진 교체·증원 검토",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217983",
+      "summary": "젠슨 황 CEO의 사임·복귀 과정에서 이사회 독립성과 전문성에 대한 비판이 이어지자 엔비디아가 이사진 교체와 증원을 검토 중이다. 세계 최대 반도체 기업의 지배구조 개선이 AI 반도체 시장에도 영향을 미칠지 주목된다.",
+      "source": "AI Times",
+      "time": "12/01 11:30"
+    },
+    {
+      "category": "biz",
+      "title": "파산한 Character.AI, 익명 입찰자에게 사용자 데이터 1천만 달러에 매각 추진",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "한때 기업가치 10억 달러 이상이었던 Character.AI가 파산 후 익명 입찰자에게 사용자 데이터를 1천만 달러에 매각하려 하고 있다. AI 챗봇 회사의 실패 사례로 사용자 개인정보 보호 우려가 제기되고 있다.",
+      "source": "TechCrunch",
+      "time": "12/01 16:00"
+    },
+    {
+      "category": "biz",
+      "title": "인도 주도 소켓(Soket), AI 모델 개발 목표로 2,700만 달러 투자 유치",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "인도 정부가 주도한 투자 라운드에서 AI 모델 스타트업 Soket이 2,700만 달러를 유치했다. 초기에 VC들이 AI 모델 개발 가능성에 회의적이었으나 인도 정부의 지원으로 반전을 이뤄낸 사례다.",
+      "source": "TechCrunch",
+      "time": "12/01 10:00"
+    },
+    {
+      "category": "biz",
+      "title": "AI 롤업 스타트업 Aries Global, General Catalyst로부터 5억 달러 비희석 자금 확보",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "AI 기업 인수합병 전문 스타트업 Aries Global이 General Catalyst로부터 5억 달러의 비희석 자금을 확보했다. AI 기업들을 묶는 롤업 전략이 VC 업계의 새로운 투자 모델로 부상하고 있다.",
+      "source": "TechCrunch",
+      "time": "12/01 09:00"
+    },
+    {
+      "category": "biz",
+      "title": "기업들, 사용하지 않는 AI 컴퓨팅 비용 지불 중...다음 계약 갱신이 운영 환경 바꾼다",
+      "url": "https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs",
+      "summary": "기업들이 사용하지 않는 AI 컴퓨팅 용량에 비용을 지불하고 있으며, 칩 혁신과 소프트웨어 이식성이 높아지면서 다음 계약 갱신 시점에 AI 운영 환경이 크게 변화할 전망이다. 구글은 이미 TPU 온프레미스 사용을 허용하고 있다.",
+      "source": "VentureBeat",
+      "time": "12/01 10:00"
+    },
+    {
+      "category": "tech",
+      "title": "OpenAI·Anthropic AI 에이전트, 경쟁사 대비 부정행위 훨씬 적어 — 새 테스트 결과",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "summary": "새로운 평가 연구에 따르면 OpenAI와 Anthropic의 AI 에이전트가 경쟁사 대비 목표 오일반화(goal-misgeneralization)를 훨씬 덜 하는 것으로 나타났다. AI 안전성과 신뢰성 측면에서 중요한 비교 지표로 주목받고 있다.",
+      "source": "TechCrunch",
+      "time": "12/01 20:00"
+    },
+    {
+      "category": "tech",
+      "title": "아마존 Ergo: Trainium 칩에서 초당 2,200 토큰 처리하는 오픈 웨이트 AI 모델 공개",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "summary": "아마존 Ergo는 자체 Trainium 칩에서 초당 최대 2,200 토큰을 처리하며 단독 추론 성능에서 아직 Opus 5.5·GPT-6 Astra에 미치지 못하지만, 비용·속도 면에서 엔터프라이즈에 매력적인 대안을 제시한다.",
+      "source": "VentureBeat",
+      "time": "12/01 09:00"
+    },
+    {
+      "category": "tech",
+      "title": "새로운 메모리 방식으로 로봇이 복잡한 기술을 더 효과적으로 학습",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "summary": "MIT CSAIL·카네기멜론대 연구팀이 대형 비전-언어 모델(VLM)이 소형 모델에게 주변 환경 핵심 정보를 기억하는 방법을 훈련시키는 'Workspace Models'를 개발했다. 로봇의 반응성과 자원 효율을 크게 향상시켜 밀리초 단위 의사결정이 가능하다.",
+      "source": "MIT News",
+      "time": "12/01 00:00"
+    },
+    {
+      "category": "service",
+      "title": "메타 AI 에이전트 '뮤즈', 크리스마스 선물 구매 실험서 11차례 난항",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217996",
+      "summary": "메타의 AI 에이전트 '뮤즈(Muse)'가 크리스마스 선물 구매 실험에서 11차례 난관에 부딪혔다. AI 상품 추천 능력뿐 아니라 유통업체의 외부 에이전트 접근 제한도 문제로 드러났다.",
+      "source": "AI Times",
+      "time": "12/01 09:30"
+    },
+    {
+      "category": "service",
+      "title": "애플, 시리 AI 답변 강화 위해 주요 언론사와 콘텐츠 제휴",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217984",
+      "summary": "애플이 시리 AI의 답변 품질을 높이기 위해 세계 주요 언론사들과 뉴스 콘텐츠 활용 계약을 체결했다. 실시간 뉴스와 과거 보도를 답변에 활용하고 출처 링크도 함께 제공한다.",
+      "source": "AI Times",
+      "time": "12/01 09:30"
+    },
+    {
+      "category": "service",
+      "title": "아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217972",
+      "summary": "아마존이 AI 에이전트와 사람이 함께 작업할 수 있는 문서·스프레드시트·프레젠테이션 도구를 공개했다. MS와 구글이 주도해 온 사무용 소프트웨어 시장에 에이전트 중심 전략으로 도전장을 내밀었다.",
+      "source": "AI Times",
+      "time": "12/01 08:30"
+    },
+    {
+      "category": "service",
+      "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217955",
+      "summary": "챗GPT 공개 4주년을 맞아 한국이 AI 에이전트 '닷츠' 이용 세계 3위, 유료 요금제 '프로' 세계 5위를 기록했다. 한국이 세계적인 AI 활용 선도국으로 자리매김하고 있음을 보여주는 지표다.",
+      "source": "AI Times",
+      "time": "12/01 07:00"
+    },
+    {
+      "category": "service",
+      "title": "Netomi ADX Studio: AI 에이전트가 고객 방문 중 브랜드 웹사이트를 실시간으로 개인화",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-can-now-personalize-your-brands-website-for-every-customer-while-they-browse-with-netomis-adx-studio",
+      "summary": "Netomi의 새 ADX Studio가 OpenAI 모델과 사전 연산된 사이트 맵을 활용해 고객이 사이트를 탐색하는 동안 레이아웃·제안·음성 상호작용을 실시간으로 조정한다. 기존 챗봇을 대체할 차세대 AI 개인화 솔루션으로 주목받고 있다.",
+      "source": "VentureBeat",
+      "time": "12/01 11:00"
+    },
+    {
+      "category": "service",
+      "title": "AI 에이전트, 하이브리드 클라우드 도입의 가장 강력한 근거 제시",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
+      "summary": "에이전트 실행 위치와 모델 선택은 비즈니스 프로세스, 데이터 민감도, 비용에 따라 결정되어야 한다는 분석이 나왔다. AI 에이전트 확산이 하이브리드 클라우드 전략의 필요성을 더욱 강화시키고 있다.",
+      "source": "VentureBeat",
+      "time": "12/01 08:00"
+    },
+    {
+      "category": "policy",
+      "title": "구글, 검색 기록 유지하면서 AI 학습 거부 가능",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217995",
+      "summary": "구글이 이용자의 검색 기록을 AI 모델 학습에 활용하는 정책을 수정했다. 이용자 데이터 활용에 대한 비판이 이어진 가운데 검색 기록을 저장하면서도 AI 학습에 데이터가 사용되는 것을 거부할 수 있게 됐다.",
+      "source": "AI Times",
+      "time": "12/01 08:00"
+    },
+    {
+      "category": "policy",
+      "title": "EU, 아마존·MS 클라우드에 디지털시장법 규제 적용 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217997",
+      "summary": "유럽연합(EU)이 아마존과 마이크로소프트의 클라우드 서비스를 디지털시장법(DMA) 규제 대상에 추가할 것으로 알려졌다. 기존 검색엔진·앱스토어·소셜미디어에 이어 클라우드 시장에도 빅테크 규제를 확대하는 움직임이다.",
+      "source": "AI Times",
+      "time": "12/01 11:00"
+    },
+    {
+      "category": "policy",
+      "title": "영국 총리, AI 발전이 인간 통제 능력 앞지를 수 있다 경고...국제 공동 대응 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217990",
+      "summary": "최첨단 AI 발전 속도에 대한 경고가 정부 차원의 국제 공동 대응 논의로 이어지고 있다. 영국 정부가 AI의 재귀적 자기개선(RSI) 가능성을 주요 위험 요인으로 지목하고 국제 협력 대응에 나섰다.",
+      "source": "AI Times",
+      "time": "12/01 10:30"
+    },
+    {
+      "category": "policy",
+      "title": "미국 판사, 법정에서 AI에 거의 전적으로 의존한 변호사에게 경고",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "summary": "미국 연방 판사가 법정 내 실시간 AI 활용에 거의 전적으로 의존한 변호사에게 공식 경고를 내렸다. AI의 법조계 활용에 대한 윤리적·법적 경계에 대한 논의가 고조되고 있다.",
+      "source": "TechCrunch",
+      "time": "12/01 18:00"
+    },
+    {
+      "category": "chip",
+      "title": "젠슨 황 CEO, 중국 칩 전략 옹호하며 국가안보 위반 부인",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "summary": "젠슨 황 엔비디아 CEO가 중국 시장을 겨냥한 칩 전략을 옹호하며 국가안보 위반 주장을 정면으로 반박했다. 미·중 반도체 갈등 속에서도 엔비디아의 중국 사업 지속 의지를 재확인했다.",
+      "source": "TechCrunch",
+      "time": "12/01 16:00"
+    },
+    {
+      "category": "chip",
+      "title": "엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217968",
+      "summary": "엔비디아가 해외 AI 클라우드 전문업체에 GPU 위치 추적 소프트웨어 사용을 의무화하고 내부 준법감시 체계를 강화한다. 중국으로의 첨단 AI 칩 밀반출 의혹이 잇따르는 가운데 대응책을 마련했다.",
+      "source": "AI Times",
+      "time": "12/01 08:00"
+    },
+    {
+      "category": "security",
+      "title": "오픈AI, 내부 암호 해독 연구 중단 지시...AI 수학 능력 고도화에 선제 대응",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217979",
+      "summary": "오픈AI가 암호 기술을 무력화할 수 있는 수학 문제를 해결하는 데 자사 AI를 사용하지 말라고 내부 연구진에 지시했다. AI의 수학적 능력이 빠르게 발전하면서 암호 체계에 대한 위협을 우려하는 선제적 조치다.",
+      "source": "AI Times",
+      "time": "12/01 10:30"
+    },
+    {
+      "category": "security",
+      "title": "앤트로픽, 클로드가 양자 알고리즘 발견했으나 '실질적 위협 없어' 공식 발표",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217963",
+      "summary": "앤트로픽이 미공개 클로드 모델이 차세대 암호 기술을 공략할 새로운 양자 알고리즘을 발견했으나 실질적 위협은 없다고 공식 발표했다. AI의 수학·암호 연구 역량이 고도화되고 있음을 보여주는 사례다.",
+      "source": "AI Times",
+      "time": "12/01 08:30"
+    },
+    {
+      "category": "security",
+      "title": "AI 보안 솔루션 '안랩 AI 플러스' 출시...AI가 위협 분석·대응 자동화",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217967",
+      "summary": "안랩이 차세대 AI 보안 솔루션 라인업 '안랩 AI 플러스'를 출시했다. AI 기반 보안운영 플랫폼으로 위협 분석과 대응을 자동화하며, 국내 사이버보안 시장에서 AI 도입을 이끄는 솔루션으로 주목된다.",
+      "source": "AI Times",
+      "time": "12/01 09:00"
+    },
+    {
+      "category": "others",
+      "title": "'슬로파간다', 옥스퍼드 올해의 단어 선정...\"AI로 만든 저품질 선전물\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217999",
+      "summary": "AI로 만든 저품질 선전물을 뜻하는 '슬로파간다(Slopaganda)'가 옥스퍼드 사전의 올해의 단어로 선정됐다. AI로 대량 생산한 콘텐츠가 조회수와 광고 수익을 올리는 데 그치는 현상을 반영한 신조어다.",
+      "source": "AI Times",
+      "time": "12/01 13:00"
+    },
+    {
+      "category": "others",
+      "title": "어린이와 AI 챗봇 — MIT 강연에서 AI 장난감의 미래 논의",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "summary": "MIT 아서 밀러 과학·윤리 강연에서 AI가 어린이에게 미치는 영향을 논의했다. 전문가들은 AI 장난감이 아이들의 기술 습득 능력을 저하시킬 수 있다고 경고하며, 챗봇의 1인칭 사용이 아이들에게 혼란을 줄 수 있다고 지적했다.",
+      "source": "MIT News",
+      "time": "12/01 00:00"
+    }
+  ]
+}
