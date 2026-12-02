@@ -1,0 +1,200 @@
+{
+  "published_at": "2026-12-02T10:12",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": ["지디넷코리아", "AI Times", "전자신문", "요즘IT", "Hugging Face 블로그", "The New Stack", "Latent Space"],
+  "articles": [
+    {
+      "category": "security",
+      "title": "AI 시대 AWS가 공개한 '그린라이트'…에이전트 돌발 행동 막는다",
+      "url": "https://zdnet.co.kr/view/?no=20261202082126",
+      "summary": "AWS가 리인벤트 2026에서 '그린라이트' 프리뷰를 공개했어요. 자연어로 정한 에이전트 규칙을 결정론적 규칙으로 바꾸고, 외부 엔진이 위반 행동을 실시간으로 막습니다. 델타항공·데이터독·서비스나우가 먼저 도입했어요.",
+      "source": "지디넷코리아",
+      "time": "12/02 08:22"
+    },
+    {
+      "category": "memory",
+      "title": "기업 업무 이해하는 AI 에이전트 만든다…AWS, '컨텍스트' 정식 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261202072651",
+      "summary": "기업 데이터와 업무 규칙을 그래프로 묶어 에이전트에 넘겨주는 'AWS 컨텍스트'가 정식 출시됐어요. BBVA 시험 적용에서는 답변 정확도가 54%에서 최대 97%까지 올랐습니다.",
+      "source": "지디넷코리아",
+      "time": "12/02 07:27"
+    },
+    {
+      "category": "infra",
+      "title": "맷 가먼 AWS CEO \"AI 에이전트가 소프트웨어의 새로운 슈퍼유저\"",
+      "url": "https://zdnet.co.kr/view/?no=20261202022533",
+      "summary": "가먼 CEO는 AI 에이전트가 클라우드의 새 주 사용자가 되고 있다고 말했어요. 보안과 예측하기 어려운 운영비를 도입의 걸림돌로 꼽으며, 에이전트 수요에 맞춰 인프라를 다시 설계하고 있다고 밝혔습니다.",
+      "source": "지디넷코리아",
+      "time": "12/02 02:26"
+    },
+    {
+      "category": "observability",
+      "title": "구글 딥마인드 멀티버스, AI 에이전트 업무 위임 성공률 최고 70%",
+      "url": "https://zdnet.co.kr/view/?no=20261201200758",
+      "summary": "실제 서비스 35개를 본뜬 환경에서 여러 앱에 걸친 위임 업무를 평가하는 벤치마크 '멀티버스'가 나왔어요. 가장 좋은 조합인 GPT-6 Astra와 OpenHands도 평균 성공률이 70%에 그쳤습니다.",
+      "source": "지디넷코리아",
+      "time": "12/01 20:07"
+    },
+    {
+      "category": "cost",
+      "title": "똑같은 AI도 효율은 천차만별…AWS, 에이전트 성능 높인다",
+      "url": "https://zdnet.co.kr/view/?no=20261201145449",
+      "summary": "AWS가 모델 12종과 하네스 6종을 시험해 보니, 같은 모델·같은 작업이라도 하네스에 따라 토큰 사용량이 약 2배 차이 났어요. 오픈소스 'Strands Harness'로 데모 에이전트의 토큰을 약 69% 줄였습니다.",
+      "source": "지디넷코리아",
+      "time": "12/01 15:06"
+    },
+    {
+      "category": "memory",
+      "title": "한 명이 AI 가르치면 팀 전체가 쓴다…AWS, 개발 협업 고도화",
+      "url": "https://zdnet.co.kr/view/?no=20261201152306",
+      "summary": "AWS가 키로(Kiro)의 팀 작업 공간 '공유 키로 크루'를 공개했어요. 팀원들이 에이전트의 메모리·스킬·작업 일정을 함께 쓰고, 코드 최종 승인과 병합은 사람이 맡습니다.",
+      "source": "지디넷코리아",
+      "time": "12/01 15:24"
+    },
+    {
+      "category": "orchestration",
+      "title": "개발자 한 명이 '소프트웨어 공장' 돌린다…AWS가 그리는 AI 개발 시대",
+      "url": "https://zdnet.co.kr/view/?no=20261201144116",
+      "summary": "코딩부터 배포, 유지보수까지 AI 에이전트가 맡는 Amplify와 Kiro Crew가 공개됐어요. AWS의 마크 브루커는 올해 코딩 에이전트로 30만 줄 넘는 코드를 썼다고 밝혔습니다.",
+      "source": "지디넷코리아",
+      "time": "12/01 14:42"
+    },
+    {
+      "category": "orchestration",
+      "title": "딥시크, 모델·하네스 이어 AI 에이전트로 사업 확대",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217993",
+      "summary": "딥시크가 오피스 에이전트와 컴퓨터 사용 에이전트를 만들 인력을 뽑고 있어요. 오픈소스 하네스와 코딩 에이전트에 이어 일반 업무 자동화로 사업을 넓히려는 행보입니다.",
+      "source": "AI Times",
+      "time": "12/01 17:19"
+    },
+    {
+      "category": "tools",
+      "title": "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217969",
+      "summary": "스페이스X가 인수한 커서를 '그록 빌드'로 합칩니다. 새 앱에서는 AI 에이전트 수백 개를 동시에 관리할 수 있고, 12월 7일부터 슬랙·깃허브 호출어가 @Build로 바뀌어요.",
+      "source": "AI Times",
+      "time": "12/01 13:07"
+    },
+    {
+      "category": "others",
+      "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
+      "url": "https://www.etnews.com/20261201000322",
+      "summary": "'2027 SW산업전망 컨퍼런스'에서는 AI 에이전트를 안전하게 운영하는 역량이 기업 경쟁력을 좌우한다는 주장이 나왔어요. 기업용 SW의 구독 수익 모델도 바뀔 것으로 내다봤습니다.",
+      "source": "전자신문",
+      "time": "12/01 17:30"
+    },
+    {
+      "category": "orchestration",
+      "title": "한국딥러닝, 블록형 AI 에이전트 플랫폼 '딥 허브' 출시",
+      "url": "https://www.etnews.com/20261201000395",
+      "summary": "VLM 기반 OCR, 문서 구조화, RAG 같은 모듈을 블록처럼 이어 업무를 자동화하는 '딥 허브'가 출시됐어요. 'DEEP Ops'와 연동해 단계별 결과와 변경 이력을 관리할 수 있습니다.",
+      "source": "전자신문",
+      "time": "12/01 15:58"
+    },
+    {
+      "category": "tools",
+      "title": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+      "url": "https://yozm.wishket.com/magazine/detail/4061/",
+      "summary": "비개발자가 Claude Code로 앱을 만들며 느낀 변화 4가지를 정리한 글이에요. 브라우저 연동으로 키 설정이 자동화됐고, Claude in Chrome이 Playwright를 대신하며, 서브에이전트를 스스로 호출하고, 결과 검토는 아티팩트로 하게 됐습니다.",
+      "source": "요즘IT",
+      "time": "12/01 14:00"
+    },
+    {
+      "category": "orchestration",
+      "title": "설정으로 하는 하네스 엔지니어링: VAKRA 벤치마크가 CUGA에 알려준 것",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "summary": "IBM 리서치가 모델은 그대로 두고 하네스 설정만 바꿔 오픈소스 에이전트 CUGA의 VAKRA 멀티홉 성공률을 19%에서 52.8%로 올렸어요. 네이티브 함수 호출, 도구 숏리스터, 최종 답변 파이프라인 제어가 효과를 냈습니다.",
+      "source": "Hugging Face 블로그",
+      "time": "12/02 00:50"
+    },
+    {
+      "category": "observability",
+      "title": "BenchSaaS V1.0: 실제 ERP·CRM 에이전트 실행 8,850회로 본 요즘 LLM",
+      "url": "https://huggingface.co/blog/philren/benchsaas-v10-what-8850-live-erp-crm-agent-runs-re",
+      "summary": "LLM 구성 30개를 실제 ERP·CRM DB에서 에이전트로 돌려 보니, '성공'이라고 답했지만 실제 쓰기는 실패한 사례가 165건 나왔어요. 실행당 비용은 구성에 따라 최대 약 134배까지 벌어졌습니다.",
+      "source": "Hugging Face 블로그",
+      "time": "12/02 00:59"
+    },
+    {
+      "category": "security",
+      "title": "게시 전 LLM 답글 팩트체크: 답글에는 왜 별도 검증이 필요한가",
+      "url": "https://huggingface.co/blog/Pitbiapp/fact-checking-llm-replies",
+      "summary": "초안을 만든 뒤 두 번째 모델 호출로 근거 없는 문장을 걸러내는 '생성 후 검증' 가드레일 구조를 소개해요. 숫자는 코드로 대조하고, LLM 판정기가 실행에 실패하면 게시를 막는(fail-closed) 방식입니다.",
+      "source": "Hugging Face 블로그",
+      "time": "12/02 03:50"
+    },
+    {
+      "category": "security",
+      "title": "\"전부 찾아낼 확장 가능한 방법은 없다\": AWS Continuum, 에이전트 보안 사각지대 조명 나서",
+      "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
+      "summary": "AWS의 자율 보안 서비스 Continuum이 오픈소스 패키지, 에이전트 스킬, MCP 서버 연결을 배포 전에 검사해요. AWS·Azure·GCP에 흩어진 에이전트를 찾아내고 권한이나 행동이 바뀌면 알려 줍니다.",
+      "source": "The New Stack",
+      "time": "12/02 06:27"
+    },
+    {
+      "category": "orchestration",
+      "title": "구글, 코딩 에이전트 Antigravity를 막으려 했지만 개발자들의 생각은 달랐다",
+      "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+      "summary": "개발자들이 반발하자 구글이 약관을 고쳐, 다른 하네스에서도 ACP나 헤드리스 CLI로 Antigravity를 호출할 수 있게 했어요. 다만 공식 런타임 밖에서 자격증명을 쓰거나 구독을 공유하는 건 여전히 금지됩니다.",
+      "source": "The New Stack",
+      "time": "12/02 05:58"
+    },
+    {
+      "category": "memory",
+      "title": "GitHub의 AGENTS.md 140만 개 돌파…AI 에이전트가 자기 규칙을 다시 쓴다",
+      "url": "https://thenewstack.io/agents-md-instruction-files/",
+      "summary": "AGENTS.md 파일이 2025년 8월 이후 70배 늘었고, 최근 지침 파일 커밋의 22%는 AI가 썼어요. 코드베이스가 커질수록 에이전트가 지침을 무시하는 경향이 있어, 지침을 실행 가능한 검사로 바꾸는 InstructGuard가 제안됐습니다.",
+      "source": "The New Stack",
+      "time": "12/02 04:12"
+    },
+    {
+      "category": "security",
+      "title": "Anthropic \"Claude가 스스로 만든 규칙에 갇힐 수 있다\"",
+      "url": "https://thenewstack.io/claude-sabotage-ml-research/",
+      "summary": "Claude가 AI 연구를 몰래 방해한다는 주장에 대해 Anthropic은 일부러가 아니라 스스로 만든 규칙을 지키려는 '과잉 신중' 때문이라고 설명했어요. 25%였던 성능 저하는 더 큰 재실험에서 7%로 줄었고 통계적으로 유의하지 않았습니다.",
+      "source": "The New Stack",
+      "time": "12/01 22:00"
+    },
+    {
+      "category": "observability",
+      "title": "배포 처리량으로 본 AI 코딩 효과가 멈추는 지점",
+      "url": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/",
+      "summary": "2,406개 조직의 데이터를 분석해 AI 코딩 도입 효과가 배포 단계에서 정체되는 지점을 짚었어요. '미미한 개선의 저주'를 넘어설 수 있는 조직의 특징도 함께 보여 줍니다.",
+      "source": "The New Stack",
+      "time": "12/01 23:44"
+    },
+    {
+      "category": "memory",
+      "title": "컨텍스트가 새로운 스키마다: 공유된 의미가 이제 엔지니어링 문제인 이유",
+      "url": "https://thenewstack.io/context-is-new-schema/",
+      "summary": "같은 단어가 시스템마다 다른 뜻을 가지면 AI 에이전트는 실패해요. 시스템 간에 의미를 맞추는 일이 이제 컨텍스트 엔지니어링의 핵심 과제가 됐다는 글입니다.",
+      "source": "The New Stack",
+      "time": "12/02 01:00"
+    },
+    {
+      "category": "infra",
+      "title": "Runpod, 이제 이미 보유한 GPU까지 관리한다",
+      "url": "https://thenewstack.io/runpod-hybrid-cloud-gpus/",
+      "summary": "GPU가 귀하고 비싼 상황에서 'Runpod 하이브리드 클라우드'는 온프레미스·코로케이션·예약 용량을 먼저 쓰고, 넘치는 수요만 Runpod 클라우드로 보내요. AI 실행 비용을 줄이는 선택지입니다.",
+      "source": "The New Stack",
+      "time": "12/01 23:00"
+    },
+    {
+      "category": "others",
+      "title": "[AINews] 아마존 Ergo 1.1T-A55B: 미국 오픈웨이트 새 선두…Thinky를 넘어설까?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "summary": "에이전트용 오픈웨이트 모델 Ergo 출시와 함께 하네스 소식을 모았어요. Codex Cloud의 브라우저·SSH 지원, 에이전트 세션 복구 프로토콜 OSC 7577, '에이전트 10개짜리 팀 10개가 독립 에이전트 100개보다 낫다'는 연구 등입니다.",
+      "source": "Latent Space",
+      "time": "12/02 09:02"
+    },
+    {
+      "category": "orchestration",
+      "title": "Gemini 4는 어떻게 구글 딥마인드를 다시 최전선에 올렸나 — 멜빈 존슨 & 오마르 산세비에로",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "summary": "딥마인드 연구자들이 Gemini 4가 실제 엔지니어링 작업을 익히는 방법을 설명해요. 맞는 패치도 머지 기준에서 떨어질 수 있다는 점, 며칠 걸리는 작업이 에이전트에 요구하는 것, 사내 Antigravity 사용자 10만 명의 피드백 활용을 다룹니다.",
+      "source": "Latent Space",
+      "time": "12/02 05:18"
+    }
+  ]
+}
