@@ -1,0 +1,272 @@
+{
+  "published_at": "2026-12-04T09:00",
+  "title": "AI 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["AI Times", "지디넷코리아", "전자신문", "TechCrunch", "VentureBeat", "MIT News"],
+  "articles": [
+    {
+      "category": "genai",
+      "title": "아마존 '에르고', 공개 직후 허깅페이스 인기 AI 모델 1위 올라",
+      "url": "https://zdnet.co.kr/view/?no=20261204044913",
+      "summary": "아마존이 공개한 자체 AI 모델 '에르고(Ergo)'가 발표 직후 허깅페이스 인기 모델 순위 1위에 올랐다. AWS 리인벤트 2026 행사에서 공개된 이 모델은 빠르게 개발자 커뮤니티의 관심을 끌었다.",
+      "source": "지디넷코리아",
+      "time": "12/04 04:50"
+    },
+    {
+      "category": "genai",
+      "title": "알리바바, 대화 중에도 업무 수행하는 전이중 음성 AI 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218079",
+      "summary": "알리바바가 실시간 음성 AI 모델 '큐원 오디오 3.1 라이브'를 공개했다. 대화를 이어가면서 백그라운드 모델이 복잡한 작업과 외부 도구 호출을 동시에 처리하는 전이중(Full-Duplex) 방식이 특징이다.",
+      "source": "AI Times",
+      "time": "12/03 17:25"
+    },
+    {
+      "category": "genai",
+      "title": "바이트댄스, 영상 생성 AI를 VR로 확대...새 헤드셋 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218080",
+      "summary": "바이트댄스 VR 브랜드 피코가 헤드셋 '피코 스페이스 프로'와 AI 영상 생성 모델 '시댄스 스페이스'를 중국에서 공개했다. 180도 입체 영상 생성을 지원하며 AI 영상 콘텐츠 영역을 XR로 확장한다.",
+      "source": "AI Times",
+      "time": "12/03 17:23"
+    },
+    {
+      "category": "genai",
+      "title": "MiniMax M4 출시: 비-엔비디아 칩에 최적화된 신규 프론티어 모델, 오픈 웨이트는 추후 공개",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "summary": "중국 AI 기업 MiniMax가 2.74조 파라미터 MoE 모델 M4를 공개했다. 1M 토큰 컨텍스트 지원, 금융·코딩 벤치마크에서 오픈 웨이트 모델 최고 점수를 기록했으며, 화웨이 Ascend 칩에서의 성능도 강조했다.",
+      "source": "VentureBeat",
+      "time": "12/04 04:49"
+    },
+    {
+      "category": "tech",
+      "title": "사카나 AI, 인간 뇌처럼 기억하고 적응하는 새 AI 아키텍처 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218071",
+      "summary": "사카나 AI가 뇌의 기억 방식에서 착안한 '연속 기억 머신(CMM)'과 '플라스틱 CTM' 두 아키텍처를 공개했다. 단기·장기 기억을 분리하고 추론 중에도 연결 강도를 바꿔 적응하는 것이 핵심이다.",
+      "source": "AI Times",
+      "time": "12/03 18:20"
+    },
+    {
+      "category": "tech",
+      "title": "AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218075",
+      "summary": "AI 에이전트가 살아 있는 쥐의 뇌 활동을 실시간 관찰하고 직접 실험을 설계해 단 3일 만에 뇌 활동과 행동을 예측하는 디지털 모델을 만들었다. 자율 과학 연구 가능성을 보여주는 사례다.",
+      "source": "AI Times",
+      "time": "12/03 17:58"
+    },
+    {
+      "category": "tech",
+      "title": "\"AI가 10년 내 암 정복\"...제약업계가 냉소적인 이유",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218060",
+      "summary": "앤트로픽 CEO 등이 AI가 10년 안에 암을 비롯한 많은 질병을 정복할 수 있다고 주장했다. 그러나 일라이 릴리 CEO 등 제약업계는 임상 검증 과정의 복잡성을 들며 가능성이 낮다고 반박하고 있다.",
+      "source": "AI Times",
+      "time": "12/04 07:00"
+    },
+    {
+      "category": "tech",
+      "title": "AI로 임신 합병증을 예측할 수 있을까?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "summary": "MIT 연구진이 카이저 퍼머넌트의 40만 건 이상 임신 데이터를 활용해 AI로 임신 합병증을 예측하는 모델을 연구했다. 꾸준한 혈압 측정이 예측 성능을 크게 높이며, 임신성 당뇨·자간전증 예측에 임상적 가능성을 확인했다.",
+      "source": "MIT News",
+      "time": "12/03 09:00"
+    },
+    {
+      "category": "tech",
+      "title": "기업용 AI로 미래 내다보기: 합성 데이터와 자동 피처 엔지니어링",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "summary": "MIT LIDS의 연구자가 10여 년간 기업 데이터에 AI를 적용한 연구를 소개했다. 자동 피처 엔지니어링 알고리즘 Deep Feature Synthesis는 금융 사기 탐지에서 오탐을 54% 줄였으며, 현재 AI 발전의 병목은 고품질 데이터라고 진단했다.",
+      "source": "MIT News",
+      "time": "12/03 09:00"
+    },
+    {
+      "category": "tech",
+      "title": "인간 뇌에서 해법 찾았다…AWS가 재설계한 AI 데이터센터 네트워크",
+      "url": "https://zdnet.co.kr/view/?no=20261204040314",
+      "summary": "AWS가 인간 뇌 신경망 구조에서 착안한 데이터센터 네트워크 기술을 개발했다. AI 에이전트 간 데이터 교환이 급증하는 환경에 대응하기 위해 기존 데이터센터 네트워크 아키텍처를 근본적으로 재설계했다.",
+      "source": "지디넷코리아",
+      "time": "12/04 04:04"
+    },
+    {
+      "category": "biz",
+      "title": "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218064",
+      "summary": "제프 딘이 공동 창업한 AI 스타트업 디스커버리 루프가 시드 투자로 12억달러(약 1.6조원)를 유치했다. AI의 재귀적 자기개선(RSI) 기술로 과학 연구를 자동화하는 것을 목표로 한다.",
+      "source": "AI Times",
+      "time": "12/03 17:15"
+    },
+    {
+      "category": "biz",
+      "title": "스노우플레이크, AI 수요에 3분기 매출 45% 성장…시간외 주가 10% 급등",
+      "url": "https://zdnet.co.kr/view/?no=20261203092215",
+      "summary": "스노우플레이크가 AI 서비스 수요에 힘입어 3분기 매출이 45% 성장했다. AI 에이전트를 새로운 성장 동력으로 제시했으며, 시간외 주가는 10% 상승했다.",
+      "source": "지디넷코리아",
+      "time": "12/03 11:01"
+    },
+    {
+      "category": "biz",
+      "title": "오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회...새 계약 체결",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218054",
+      "summary": "오픈AI가 스페이스X의 AI 코딩 도구 '그록 빌드'에 대한 모델 공급 중단 방침을 철회하고 새 계약을 체결했다. 기술 사용 보호 조항을 강화하는 대신 최신 모델 접근권을 넓혔다.",
+      "source": "AI Times",
+      "time": "12/03 16:49"
+    },
+    {
+      "category": "biz",
+      "title": "AI에서 가장 중요한 지표는 아직 빨간불이 아니다",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "엔비디아 스캔들 이후 AI 거품 붕괴 우려가 커졌지만 GPU 임대 가격은 대체로 안정적이다. B200 임대가는 3개월 전보다 올랐으며, 토큰 가격 하락과 GPU 임대가 사이의 격차가 주요 위험 요인으로 지목된다.",
+      "source": "TechCrunch",
+      "time": "12/04 04:59"
+    },
+    {
+      "category": "biz",
+      "title": "타이니 창업자 \"소프트웨어 산업은 끝났다\"...AI에 무너지는 구독 모델",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218076",
+      "summary": "캐나다 투자사 타이니의 공동 창업자가 AI가 소프트웨어 개발 비용과 진입장벽을 낮춰 구독 수익 모델까지 무너뜨린다고 주장했다. 기존 SaaS 비즈니스 모델 전반에 대한 경고로 주목받고 있다.",
+      "source": "AI Times",
+      "time": "12/03 16:05"
+    },
+    {
+      "category": "biz",
+      "title": "Automattic, WordPress용 AI 디자인 도구 'Miles' 인수",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "WordPress.com 모회사 Automattic이 AI 디자인 에이전트 도구 Miles를 인수했다. Miles는 텍스트 프롬프트나 기존 사이트를 바탕으로 디자인을 제안하고 블록 WordPress 테마로 내보낼 수 있다.",
+      "source": "TechCrunch",
+      "time": "12/03 23:20"
+    },
+    {
+      "category": "biz",
+      "title": "젊어진 SK, 반도체·AI 등 미래 사업 정조준…2027 임원인사·조직개편",
+      "url": "https://www.etnews.com/20261203000262",
+      "summary": "SK그룹이 2027년 조직개편과 임원인사를 확정했다. SK하이닉스는 글로벌 AI R&D 센터를 신설하고, SK텔레콤은 AI 데이터센터 사업 전담 조직을 만든다. 신규 선임 임원 112명 중 약 30%가 1980년대생이다.",
+      "source": "전자신문",
+      "time": "12/03 13:53"
+    },
+    {
+      "category": "service",
+      "title": "메타 AI 영상 제작 솔루션 '드림 렌더', 국내 시장 본격 진출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218072",
+      "summary": "메타의 AI 영상 제작 도구 '드림 렌더'가 국내 시장에 진출한다. 디지털 광고사 와이즈버즈가 국내 파트너로 합류해 마케팅과 신규 고객 확보를 맡는다.",
+      "source": "AI Times",
+      "time": "12/03 16:50"
+    },
+    {
+      "category": "service",
+      "title": "한국인 영어 발음 오류 잡는다…위버스브레인, 자체 음성 AI 기술 고도화",
+      "url": "https://zdnet.co.kr/view/?no=20261203190507",
+      "summary": "대화형 AI 기업 위버스브레인이 한국인의 영어 발화 특성에 맞춰 자체 발음평가 엔진을 고도화했다. 한국인이 주로 틀리는 발음 패턴을 학습해 보다 정확한 발음 교정 서비스를 제공한다.",
+      "source": "지디넷코리아",
+      "time": "12/03 19:05"
+    },
+    {
+      "category": "service",
+      "title": "AI 에이전트를 내장한 Arc 대안 웹 브라우저 'Dew' 출시",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Arc 브라우저가 12/22 서비스 종료를 앞두고 전 SigmaOS 창업자가 만든 Dew 브라우저가 출시됐다. 탭 정리와 리서치 AI 에이전트를 내장했으며, 현재 Apple Silicon Mac만 지원하고 월 500 AI 크레딧을 무료 제공한다.",
+      "source": "TechCrunch",
+      "time": "12/04 00:17"
+    },
+    {
+      "category": "service",
+      "title": "[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204072820",
+      "summary": "AWS 측은 AI 에이전트가 사람보다 10~100배 많은 데이터 조회 요청을 만든다고 설명하며, 데이터 분석 체계를 에이전트 중심으로 바꿔야 한다고 강조했다. AWS 리인벤트 2026 현장 인터뷰 내용이다.",
+      "source": "지디넷코리아",
+      "time": "12/04 07:33"
+    },
+    {
+      "category": "service",
+      "title": "[CAIO 포럼] 에이전틱 AI 시대, 책임·리더십 중요해진다…운영단 출범",
+      "url": "https://www.etnews.com/20261203000274",
+      "summary": "CAIO 포럼 송년 세미나에서 오픈AI 코리아 디렉터는 AI 성과를 사용량이 아닌 업무 완수율과 실질적 가치로 판단해야 한다고 말했다. 맥락·책임·리더십이 에이전틱 AI 시대의 핵심 역량이라고 강조했다.",
+      "source": "전자신문",
+      "time": "12/03 18:00"
+    },
+    {
+      "category": "policy",
+      "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+      "summary": "오픈AI, 앤트로픽, 구글 등 미국 주요 기술 기업 8곳이 공동성명을 내고, AI 발전이 기존 암호 체계를 위협할 수 있다며 NIST의 양자내성암호(PQC) 표준으로 신속히 전환할 것을 촉구했다.",
+      "source": "AI Times",
+      "time": "12/04 05:50"
+    },
+    {
+      "category": "policy",
+      "title": "EU, 'AI 딥페이크 앱' 퇴출…어기면 연매출 7% 과징금 폭탄",
+      "url": "https://zdnet.co.kr/view/?no=20261203224456",
+      "summary": "EU가 AI로 타인의 나체 이미지를 합성하는 '누디피케이션' 앱을 퇴출하는 조치를 발표했다. AI법에 근거한 이번 조치로 위반 시 연매출 7%에 해당하는 과징금을 부과할 예정이다.",
+      "source": "지디넷코리아",
+      "time": "12/03 22:44"
+    },
+    {
+      "category": "policy",
+      "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218078",
+      "summary": "앤트로픽의 전 연구원이 안전한 AI를 위해 경쟁에서 앞서야 한다는 회사 전략이 업계 전체의 개발 경쟁을 가속했다고 비판했다. IPO 전후 안전 강조와 기술 경쟁의 상충이 주요 쟁점이다.",
+      "source": "AI Times",
+      "time": "12/03 17:45"
+    },
+    {
+      "category": "chip",
+      "title": "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218083",
+      "summary": "젠슨 황 엔비디아 CEO가 미국 상원 은행위원회 공개 청문회에서 3시간 넘게 증언했다. AI 반도체 수출 관리 수준이 게임용 칩 기업에 불과하다는 비판과 함께 기업 지배구조를 두고 여야 의원들의 강한 압박을 받았다.",
+      "source": "AI Times",
+      "time": "12/04 06:57"
+    },
+    {
+      "category": "chip",
+      "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218065",
+      "summary": "텐센트, 알리바바, 바이트댄스가 내년 예산 일부를 엔비디아 칩과 해외 컴퓨팅 서비스에서 빼 중국산 칩 구매와 자체 반도체 개발에 투입할 것이라고 로이터가 보도했다. 미중 AI 반도체 경쟁이 심화되는 가운데 나온 움직임이다.",
+      "source": "AI Times",
+      "time": "12/03 17:35"
+    },
+    {
+      "category": "chip",
+      "title": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218070",
+      "summary": "오픈AI가 브로드컴과 공동 개발한 자체 AI 칩 '할라페뇨'의 300MW 규모 상용 배치를 추진한다고 보도됐다. SB에너지 데이터센터 설치를 논의 중이며, 엔비디아 의존도를 낮추려는 전략의 일환이다.",
+      "source": "AI Times",
+      "time": "12/03 15:15"
+    },
+    {
+      "category": "chip",
+      "title": "AI가 설계하는 AI 반도체…AWS '트레이니움' 최적화 속도",
+      "url": "https://zdnet.co.kr/view/?no=20261204033834",
+      "summary": "AWS가 자체 AI 반도체 트레이니움 개발에 AI 에이전트를 도입했다. 수개월 걸리던 회로 최적화 작업을 약 일주일로 줄였다고 설명하며, 반도체 설계 자동화의 새 가능성을 보여줬다.",
+      "source": "지디넷코리아",
+      "time": "12/04 03:39"
+    },
+    {
+      "category": "security",
+      "title": "AWS \"AI 확산 속 소프트웨어 공급망 침해 사고 3배 늘어\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204042328",
+      "summary": "AWS 최고정보보호책임자가 AI 확산으로 소프트웨어 공급망 침해 사고가 3배 늘었다고 밝혔다. AI 중심의 보안 대응 체계 필요성을 강조하며 AI 시대의 새로운 사이버 보안 위협을 경고했다.",
+      "source": "지디넷코리아",
+      "time": "12/04 04:24"
+    },
+    {
+      "category": "security",
+      "title": "[정보통신 미래모임] \"AI 에이전트, 사람처럼 관리해야\"…명령부터 실행까지 추적",
+      "url": "https://www.etnews.com/20261203000004",
+      "summary": "잉카인터넷 이사는 AI 에이전트가 기업의 새 보안 관리 대상이 됐다고 발표했다. OWASP 기준 4대 위협과 AIDR·EDR 결합 대응을 제시하고, 데이터 삭제나 외부 전송 같은 작업은 사람이 승인해야 한다고 강조했다.",
+      "source": "전자신문",
+      "time": "12/03 17:00"
+    },
+    {
+      "category": "robot",
+      "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261204035152",
+      "summary": "AI 스타트업 오디세이가 로봇팔, 휴머노이드, 자율주행차를 단일 AI 모델로 제어하는 월드 모델 기술을 AWS 행사에서 발표했다. 하나의 AI 모델로 다양한 로봇을 통합 제어하는 범용성이 핵심이다.",
+      "source": "지디넷코리아",
+      "time": "12/04 03:52"
+    },
+    {
+      "category": "robot",
+      "title": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218063",
+      "summary": "테슬라가 메모리 대역폭 문제로 차세대 자율주행 AI 칩 'AI4.5' 개발을 중단했다고 보도됐다. 기존 차량의 자율주행 업그레이드 계획에도 차질이 예상되며, 자율주행 기술 개발 전략 전면 재검토가 불가피해졌다.",
+      "source": "AI Times",
+      "time": "12/03 16:59"
+    }
+  ]
+}
