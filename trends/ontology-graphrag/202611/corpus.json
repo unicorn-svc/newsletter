@@ -1,0 +1,1442 @@
+{
+  "month": "2026-11",
+  "start": "2026-11-04",
+  "end": "2026-11-28",
+  "files": [
+    "20261104_1300.html",
+    "20261105_1010.html",
+    "20261106_1310.html",
+    "20261106_1520.html",
+    "20261111_1004.html",
+    "20261112_1400.html",
+    "20261113_1345.html",
+    "20261114_1019.html",
+    "20261116_0010.html",
+    "20261119_0014.html",
+    "20261122_0010.html",
+    "20261125_0009.html",
+    "20261128_0116.html"
+  ],
+  "fileCount": 13,
+  "articleCount": 83,
+  "uniqueArticleCount": 82,
+  "duplicateCount": 1,
+  "sources": {
+    "지디넷": 16,
+    "Neo4j 블로그": 18,
+    "AI Times": 5,
+    "arXiv": 26,
+    "Enterprise Knowledge": 3,
+    "Graphwise": 4,
+    "VentureBeat": 2,
+    "전자신문": 8
+  },
+  "categories": {
+    "온톨로지": 16,
+    "지식그래프": 3,
+    "시맨틱 레이어": 11,
+    "지식그래프·GraphRAG": 24,
+    "연구·논문": 19,
+    "도입 사례": 9
+  },
+  "articles": [
+    {
+      "category": "온톨로지",
+      "title": "[기고] 국방 AI체계, 온톨로지로 재구성해야",
+      "summary": "국방 AI가 정보를 단순 나열하는 데서 벗어나, 온톨로지로 부대·임무·감시자산의 관계를 구조화해야 한다는 기고문입니다. 새 상황이 작전 맥락에 미치는 영향을 재구성하고 단계적 PoC로 검증하라고 제안합니다. 사내 도메인 온톨로지 설계에 참고할 만합니다.",
+      "source": "지디넷",
+      "time": "11/04 11:31",
+      "url": "https://zdnet.co.kr/view/?no=20261104113128",
+      "date": "2026-11-04",
+      "newsletter": "20261104_1300.html",
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "newsletter": "20261104_1300.html"
+        },
+        {
+          "date": "2026-11-05",
+          "newsletter": "20261105_1010.html"
+        }
+      ],
+      "id": "A0001"
+    },
+    {
+      "category": "지식그래프",
+      "title": "Seamless graph intelligence for your Snowflake data estate: The Neo4j and Snowflake partnership",
+      "summary": "Neo4j와 Snowflake의 파트너십 소개 글입니다. Snowflake AI 데이터 클라우드 안에서 ETL 없이 지식그래프를 질의하고 그래프 분석을 실행할 수 있다고 합니다. 기존 데이터 웨어하우스 위에 GraphRAG를 얹으려는 기업에 참고가 됩니다.",
+      "source": "Neo4j 블로그",
+      "time": "11/04 01:41",
+      "url": "https://neo4j.com/blog/knowledge-graph/graph-intelligence-for-your-snowflake-data-estate/",
+      "date": "2026-11-04",
+      "newsletter": "20261104_1300.html",
+      "appearances": [
+        {
+          "date": "2026-11-04",
+          "newsletter": "20261104_1300.html"
+        }
+      ],
+      "id": "A0002"
+    },
+    {
+      "category": "온톨로지",
+      "title": "엔비디아, 기업 데이터 이해하는 '오토 온톨로지' 공개…AI 정확도 높인다",
+      "summary": "엔비디아가 기업 내부 데이터의 의미와 관계를 자동 분석해 AI 에이전트가 쓰게 해 주는 오픈소스 '오토 온톨로지'를 공개했다. DB 구조를 읽어 용어와 계산 기준을 연결하고 답의 근거(SQL 실행 과정)도 보여 준다. 온톨로지 생성 시간을 90% 줄였지만 정확도 개선 폭은 밝히지 않았다.",
+      "source": "AI Times",
+      "time": "11/04 14:55",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217004",
+      "date": "2026-11-05",
+      "newsletter": "20261105_1010.html",
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "newsletter": "20261105_1010.html"
+        }
+      ],
+      "id": "A0003"
+    },
+    {
+      "category": "지식그래프",
+      "title": "텍스트웨이, 대구 수성구 복지 AI 실증 나서",
+      "summary": "텍스트웨이가 대구 수성구에서 흩어진 복지 정보를 찾아 주는 AI를 시범 운영한다. 지식그래프 구축과 RAG 기술 검증을 맡았다. 답변마다 근거 문서와 조항을 보여 주고, 공식 근거가 없으면 답하지 않는다.",
+      "source": "지디넷",
+      "time": "11/04 22:28",
+      "url": "https://zdnet.co.kr/view/?no=20261104222750",
+      "date": "2026-11-05",
+      "newsletter": "20261105_1010.html",
+      "appearances": [
+        {
+          "date": "2026-11-05",
+          "newsletter": "20261105_1010.html"
+        }
+      ],
+      "id": "A0004"
+    },
+    {
+      "category": "온톨로지",
+      "title": "팔란티어, 창신과 손잡고 신발 제조에 AI 도입…한국 기업 시장 확대",
+      "summary": "팔란티어가 신발 제조사 창신과 손잡고 제품 개발부터 공장 생산까지 AI를 적용한다. 팔란티어의 강점인 온톨로지로 설비·제품·인력·업무 흐름을 연결해 AI가 데이터 의미를 이해하게 한다. 일정과 생산성 목표는 공개되지 않았다.",
+      "source": "지디넷",
+      "time": "11/06 11:40",
+      "url": "https://zdnet.co.kr/view/?no=20261106113951",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1310.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1310.html"
+        }
+      ],
+      "id": "A0005"
+    },
+    {
+      "category": "지식그래프",
+      "title": "에이전트 시대의 그래프 매개 거대언어모델 시스템: 추론, 지식, 검색, 실행, 조정",
+      "summary": "그래프가 LLM 시스템의 추론·지식 기반·검색·메모리·멀티에이전트 협업에서 어떤 역할을 하는지 분류한 서베이 논문이다. 그래프 연산을 기능별로 나누고 벤치마크와 비용까지 평가 틀로 정리했다. 메모리 유지와 복구는 과제로 남는다.",
+      "source": "arXiv",
+      "time": "11/05 00:00",
+      "url": "https://arxiv.org/abs/2611.05953",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1310.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1310.html"
+        }
+      ],
+      "id": "A0006"
+    },
+    {
+      "category": "온톨로지",
+      "title": "\"에이전트 AI 성공하고 싶어? 그럼 온톨로지부터 챙겨라\"",
+      "summary": "페르소나AI 대표는 기업에 데이터가 없는 게 아니라 데이터 사이의 관계와 의미가 정리되지 않은 게 문제라고 지적한다. 팔란티어처럼 온톨로지로 데이터를 연결하면 에이전트가 영향받는 매장과 재고 우선순위까지 판단할 수 있다고 설명했다.",
+      "source": "지디넷",
+      "time": "11/05 19:52",
+      "url": "https://zdnet.co.kr/view/?no=20261105194146",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0007"
+    },
+    {
+      "category": "온톨로지",
+      "title": "Neo4j 온톨로지 그래프 명세: 실용적이고 개방적인 AI 우선 접근",
+      "summary": "노드·관계·속성·제약을 YAML/JSON 한 파일에 정의하는 오픈소스 온톨로지 명세다. 같은 정의를 DB 제약, 데이터 보강, AI 에이전트 문맥에 함께 쓸 수 있고 RDFS·SHACL 대응 관계도 문서화돼 있다. 도메인 정의를 한곳에서 관리하는 데 참고할 만하다.",
+      "source": "Neo4j 블로그",
+      "time": "11/06 04:57",
+      "url": "https://neo4j.com/blog/developer/the-neo4j-ontology-graph-specification-a-pragmatic-open-ai-first-approach/",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0008"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "Semantic Layer Symposium 2026: AI 시대에 메타데이터 관리는 어떻게 바뀌는가",
+      "summary": "Enterprise Knowledge의 시맨틱 레이어 심포지엄 기조연설 요약이다. AI가 기업 데이터의 주요 소비자가 되면서 데이터 카탈로그도 AI 검색과 자동화를 지원하도록 달라져야 한다는 내용이다.",
+      "source": "Enterprise Knowledge",
+      "time": "11/06 05:56",
+      "url": "https://enterprise-knowledge.com/semantic-layer-symposium-2026-how-metadata-management-is-changing-in-the-era-of-ai/",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0009"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "대부분의 기업이 너무 늦게 배우는 AI 교훈 7가지",
+      "summary": "AI 파일럿이 운영 단계로 못 넘어가는 이유를 Graphwise AI Summit 사례로 정리했다. 비즈니스 문제 먼저 정의, 의미가 명확한 데이터 준비, 작게 시작해 확장, 지식 그래프로 답변 근거 검증 등을 꼽는다.",
+      "source": "Graphwise",
+      "time": "11/05 20:05",
+      "url": "https://graphwise.ai/blog/7-ai-lessons-most-companies-learn-too-late/",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0010"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "이질적인 인지·생의학 지식그래프에서 거대언어모델 벤치마킹: 다중 홉 추론과 환각 완화에서 그래프 그라운딩의 역할",
+      "summary": "LLM 5종을 지식그래프 5종의 다단계 질의로 평가했다. 지식그래프를 활용하면 모든 모델에서 환각이 줄었고, 도메인 특화 모델이 항상 앞서지는 않았다. LLM과 지식그래프를 결합한 하이브리드 구조의 가치를 보여준다.",
+      "source": "arXiv",
+      "time": "11/06 02:12",
+      "url": "https://arxiv.org/abs/2611.08315",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0011"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "구조와 의미의 연결: 트리플-텍스트 정렬을 통한 지식그래프 검증",
+      "summary": "지식그래프 트리플과 이를 자연어로 바꾼 문장을 함께 쓰는 검증기 GenVer를 제안한다. FB15k 기반 데이터셋에서 88.56~91.52%의 분류 정확도를 보였지만, 확신도 높은 오류도 남는다.",
+      "source": "arXiv",
+      "time": "11/05 19:19",
+      "url": "https://arxiv.org/abs/2611.07780",
+      "date": "2026-11-06",
+      "newsletter": "20261106_1520.html",
+      "appearances": [
+        {
+          "date": "2026-11-06",
+          "newsletter": "20261106_1520.html"
+        }
+      ],
+      "id": "A0012"
+    },
+    {
+      "category": "온톨로지",
+      "title": "지식 레이어 구축: 온톨로지로 데이터를 매핑하라",
+      "summary": "온톨로지 그래프로 조직 내 데이터 소스들이 어떻게 연결되는지 지도를 만든다. 에이전트는 쿼리를 쓰기 전에 이 지도를 읽으므로 소스별 구조를 프롬프트에 일일이 박아 넣지 않아도 된다.",
+      "source": "Neo4j 블로그",
+      "time": "11/10 23:00",
+      "url": "https://neo4j.com/blog/graph-database/build-a-knowledge-layer-map-your-data-with-an-ontology/",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0013"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "지식 레이어 구축: AI 에이전트가 성공하도록 공유 컨텍스트를 제공하라",
+      "summary": "AI 파일럿이 막히는 이유는 에이전트가 관계가 드러나지 않는 표 데이터만 보기 때문이라고 짚는다. 온톨로지, 기존 시스템을 그대로 조회하는 가상 그래프, 에이전트 기억용 메모리 그래프로 구성된 '지식 레이어'를 제안하는 5부작 시리즈의 첫 글이다.",
+      "source": "Neo4j 블로그",
+      "time": "11/10 23:00",
+      "url": "https://neo4j.com/blog/agentic-ai/build-a-knowledge-layer-give-your-ai-agents-the-shared-context-to-succeed/",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0014"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "PayPal, 모델 교체 없이 AI 어시스턴트 정확도를 43%에서 95%로 높였다고 밝혀",
+      "summary": "PayPal은 업무 지표 정의, 검증된 쿼리 패턴, 분석 절차를 모델 밖에 두고 에이전트에 제공해 정확도를 크게 올렸다. 지식은 모델과 분리해 두어야 다음 모델에도 이어 쓸 수 있다는 점이 핵심이다.",
+      "source": "VentureBeat",
+      "time": "11/11 05:46",
+      "url": "https://venturebeat.com/orchestration/paypal-says-its-ai-assistant-went-from-43-to-95-accuracy-without-changing-the-model",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0015"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "지식 레이어 구축: 기존 데이터를 컨텍스트로 바꾸라",
+      "summary": "Document Intelligence로 대출 신청서 같은 문서를 그래프로 바꾸고, Virtual Graph로 웨어하우스 테이블을 복사 없이 모델링하는 방법이다. 에이전트가 행이나 문서 조각을 뒤지지 않고 연결된 레코드에서 정확한 답을 찾는 과정을 보여준다.",
+      "source": "Neo4j 블로그",
+      "time": "11/10 23:00",
+      "url": "https://neo4j.com/blog/graph-database/build-a-knowledge-layer-turn-your-existing-data-into-context/",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0016"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "지식 레이어 구축: 컴포지트 데이터베이스로 데이터 소스를 연결하라",
+      "summary": "컴포지트 데이터베이스를 쓰면 여러 그래프(가상 그래프, 문서 그래프, 정책 그래프, 과거 결정)를 하나의 연결로 조회할 수 있다. 원본을 수정하지 않고 서로 다른 그래프의 레코드를 잇는 '섀도' 데이터베이스도 소개한다.",
+      "source": "Neo4j 블로그",
+      "time": "11/10 23:00",
+      "url": "https://neo4j.com/blog/graph-database/build-a-knowledge-layer-connect-your-data-sources-with-a-composite-database/",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0017"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "지식 레이어 구축: 선례에 근거해 의사결정하라",
+      "summary": "컨텍스트 그래프가 과거 결정과 그 근거가 된 정책 규칙을 기억해, 에이전트가 비슷한 사례를 찾아 인용하며 판단하게 해 준다. 시리즈 마지막 글로 대출 심사 에이전트 사례를 쓴다.",
+      "source": "Neo4j 블로그",
+      "time": "11/10 23:00",
+      "url": "https://neo4j.com/blog/agentic-ai/build-a-knowledge-layer-ground-decisions-in-precedent/",
+      "date": "2026-11-11",
+      "newsletter": "20261111_1004.html",
+      "appearances": [
+        {
+          "date": "2026-11-11",
+          "newsletter": "20261111_1004.html"
+        }
+      ],
+      "id": "A0018"
+    },
+    {
+      "category": "온톨로지",
+      "title": "데이터브릭스, 에이전트 '지니' 업그레이드…\"복잡한 업무 스스로\"",
+      "summary": "데이터브릭스가 AI 에이전트 '지니'를 업그레이드했어요. 기업 데이터 간 관계와 의미를 정리한 온톨로지를 기반으로 업무 맥락을 파악해 직원 설문 분석, 영업 부진 원인 정리 같은 복잡한 업무를 처리합니다. 사용 한도 설정·오픈웨이트 모델 전환으로 비용도 관리할 수 있어요.",
+      "source": "지디넷",
+      "time": "11/12 09:31",
+      "url": "https://zdnet.co.kr/view/?no=20261112092811",
+      "date": "2026-11-12",
+      "newsletter": "20261112_1400.html",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "newsletter": "20261112_1400.html"
+        }
+      ],
+      "id": "A0019"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "솔트룩스, 국가기록 검색에 AI 입힌다…맥락까지 파악",
+      "summary": "솔트룩스가 국가기록원에 맥락을 이해하는 AI 검색을 구축 중이에요. 기록물 약 2380만 건을 색인하고, 온톨로지 기반 지식그래프로 기관·정책·업무·기록물 관계를 연결해 원문 근거와 함께 답하며 환각을 줄입니다. 공공 GraphRAG 실증 사례로 참고할 만해요.",
+      "source": "지디넷",
+      "time": "11/12 11:21",
+      "url": "https://zdnet.co.kr/view/?no=20261112112011",
+      "date": "2026-11-12",
+      "newsletter": "20261112_1400.html",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "newsletter": "20261112_1400.html"
+        }
+      ],
+      "id": "A0020"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Relate by Neo4j 공개: AI 에이전트를 위한 임베디드 데이터베이스",
+      "summary": "Neo4j가 서버 없이 라이브러리·CLI·WebAssembly로 돌아가는 오픈소스 임베디드 그래프 DB 'Relate'를 출시했어요. Cypher/GQL을 지원하고, 'relate serve'로 스키마 조회·쿼리 실행을 MCP 도구로 노출해 에이전트가 바로 지식그래프를 쓸 수 있습니다.",
+      "source": "Neo4j 블로그",
+      "time": "11/11 21:00",
+      "url": "https://neo4j.com/blog/news/meet-relate-by-neo4j-an-embedded-database-for-ai-agents/",
+      "date": "2026-11-12",
+      "newsletter": "20261112_1400.html",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "newsletter": "20261112_1400.html"
+        }
+      ],
+      "id": "A0021"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Relate by Neo4j 해커톤 2026 개최: 임베디드 그래프 DB로 AI 에이전트 만들기",
+      "summary": "Neo4j가 Relate 출시에 맞춰 'Context, Connected'를 주제로 한 달간 온라인 해커톤을 Devpost에서 엽니다. 연결 데이터를 활용한 에이전트·앱·도구를 만드는 대회로, 우승작은 12월 17일 발표돼요. 그래프 기반 에이전트 실습 기회로 활용할 만합니다.",
+      "source": "Neo4j 블로그",
+      "time": "11/12 10:55",
+      "url": "https://neo4j.com/blog/graph-database/announcing-the-relate-by-neo4j-hackathon-2026-build-ai-agents-on-an-embedded-graph-database/",
+      "date": "2026-11-12",
+      "newsletter": "20261112_1400.html",
+      "appearances": [
+        {
+          "date": "2026-11-12",
+          "newsletter": "20261112_1400.html"
+        }
+      ],
+      "id": "A0022"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "시맨틱 레이어 심포지엄 2026: 일상 업무를 쉽게 — 신뢰할 수 있는 AI를 위한 어도비의 HR 지식 전략",
+      "summary": "어도비 HR 사례 발표 정리입니다. 문제는 정보 부족이 아니라 AI가 제대로 쓸 수 없는 콘텐츠였고, 콘텐츠·택소노미·거버넌스를 다시 설계해 신뢰할 수 있는 HR AI 서비스를 만들었다는 내용입니다.",
+      "source": "Enterprise Knowledge",
+      "time": "11/13 02:57",
+      "url": "https://enterprise-knowledge.com/semantic-layer-symposium-2026-making-the-everyday-effortless-adobes-hr-knowledge-strategy-for-ai-worth-trusting/",
+      "date": "2026-11-13",
+      "newsletter": "20261113_1345.html",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "newsletter": "20261113_1345.html"
+        }
+      ],
+      "id": "A0023"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "인포시즈, 서울대와 산업 도면 특화 AI모델 개발 나서",
+      "summary": "인포시즈가 서울대와 함께 산업 도면 속 심볼과 연결 관계를 그래프 데이터로 바꾸는 '이미지 투 그래프' 모델을 개발합니다. 첫 대상은 배관계장도(P&ID) 약 2만 장이며, 뽑아낸 그래프를 설계·설비 데이터와 엮어 AI 에이전트 업무 자동화에 활용할 계획입니다.",
+      "source": "AI Times",
+      "time": "11/12 14:37",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217311",
+      "date": "2026-11-13",
+      "newsletter": "20261113_1345.html",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "newsletter": "20261113_1345.html"
+        }
+      ],
+      "id": "A0024"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Neo4j 변경 데이터 캡처(CDC)로 AI 에이전트 오케스트레이션하기",
+      "summary": "그래프에 쓰기가 확정되면 CDC 이벤트로 멀티 에이전트 작업을 이어 실행하는 패턴입니다. 별도 메시지 브로커 없이 상태·이벤트·감사 기록을 한 그래프에 두고 Cypher로 조회할 수 있습니다. 단계당 약 750ms 지연과 엔터프라이즈 에디션 필요 등 한계도 함께 정리했습니다.",
+      "source": "Neo4j 블로그",
+      "time": "11/12 18:47",
+      "url": "https://neo4j.com/blog/developer/change-data-capture-to-orchestrate-agents/",
+      "date": "2026-11-13",
+      "newsletter": "20261113_1345.html",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "newsletter": "20261113_1345.html"
+        }
+      ],
+      "id": "A0025"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "꿈은 이루어진다: 안에서부터 지식 그래프 구축하기",
+      "summary": "Graphwise가 사내에서 쓰는 Google Workspace 애드온 'Smart Tags' 사례입니다. 문서·시트·슬라이드를 쓰는 동안 지식 그래프의 합의된 개념(정의·동의어)을 바로 태깅해, 고객 사례 같은 자료의 의미를 일관되게 유지하고 검색·AI 활용도를 높입니다.",
+      "source": "Graphwise",
+      "time": "11/12 19:39",
+      "url": "https://graphwise.ai/blog/dreams-do-come-true-building-a-knowledge-graph-from-the-inside-out/",
+      "date": "2026-11-13",
+      "newsletter": "20261113_1345.html",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "newsletter": "20261113_1345.html"
+        }
+      ],
+      "id": "A0026"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "대기업도 인정…케이엠에스랩, 'AI 풀스택' 들고 해외 간다",
+      "summary": "케이엠에스랩이 LLM 서빙 스택과 업무 플랫폼을 묶어 해외 진출에 나섭니다. 업무 플랫폼 'K-포탈 브레인위브'는 직원이 남긴 업무 기록에서 키워드·문서 간 연관성을 뽑아 개인별 지식그래프 '세컨드 브레인'을 만들며, 포스코 적용 사례가 소개됐습니다.",
+      "source": "지디넷",
+      "time": "11/13 12:47",
+      "url": "https://zdnet.co.kr/view/?no=20261113124317",
+      "date": "2026-11-13",
+      "newsletter": "20261113_1345.html",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "newsletter": "20261113_1345.html"
+        }
+      ],
+      "id": "A0027"
+    },
+    {
+      "category": "온톨로지",
+      "title": "기업 자동화의 '대전환'… AI 에이전트가 업무를 다시 설계한다",
+      "summary": "AX·하이퍼오토메이션 행사 발표 정리입니다. 하이퍼이지 'Skein OS'는 스키마·데이터·업무 로그에서 객체·속성·관계 후보를 자동 생성해 온톨로지를 만들고, 이에이트 'NAXiS'는 원천 시스템을 그대로 둔 채 개념·관계·규칙을 지식 계층으로 구성합니다. 에이전트는 승인된 온톨로지 경로만 따르게 합니다.",
+      "source": "전자신문",
+      "time": "11/13 15:33",
+      "url": "https://www.etnews.com/20261113000247",
+      "date": "2026-11-14",
+      "newsletter": "20261114_1019.html",
+      "appearances": [
+        {
+          "date": "2026-11-14",
+          "newsletter": "20261114_1019.html"
+        }
+      ],
+      "id": "A0028"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "질문 하나에 45분이 걸리던 답",
+      "summary": "결제 기업 아디옌 사례입니다. '이 서비스에 무엇이 의존하나'를 찾는 데 45분이 걸리자 서비스(약 3천 개)·코드(클래스 약 25만 개)·인프라 그래프를 각각 Neo4j DB로 만들고 컴포지트 DB로 묶어 Cypher 한 번에 조회합니다. 이 그래프가 AI 에이전트의 근거 데이터가 되면서 조회가 몇 초로 줄었습니다.",
+      "source": "Neo4j 블로그",
+      "time": "11/13 18:43",
+      "url": "https://neo4j.com/blog/genai/a-45-minute-answer-to-one-question/",
+      "date": "2026-11-14",
+      "newsletter": "20261114_1019.html",
+      "appearances": [
+        {
+          "date": "2026-11-14",
+          "newsletter": "20261114_1019.html"
+        }
+      ],
+      "id": "A0029"
+    },
+    {
+      "category": "온톨로지",
+      "title": "인핸스, 美 이어 日 시장 공략…글로벌 '에이전트OS' 사업 확대",
+      "summary": "인핸스가 흩어진 데이터와 업무 규칙을 온톨로지로 연결해 AI 에이전트가 업무를 끝까지 처리하게 하는 '에이전트OS'로 일본 진출을 검토합니다. GS칼텍스·IBK기업은행 등 적용 사례를 소개했고, 시리즈C 512억원을 온톨로지·업종별 팩 고도화에 씁니다.",
+      "source": "전자신문",
+      "time": "11/15 12:00",
+      "url": "https://www.etnews.com/20261113000230",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0030"
+    },
+    {
+      "category": "온톨로지",
+      "title": "북한 미사일 쏠까 묻자…코난 'AI 참모' 추리 시작됐다",
+      "summary": "코난테크놀로지가 국방 정보분석 플랫폼 'ARGO-X'를 시연했습니다. 온톨로지로 인물·시설·장비·사건의 관계를 정리해 연결 근거를 따라가며 분석하고, 문장마다 출처를 붙인 보고서를 만듭니다. 12월 상용 출시 예정입니다.",
+      "source": "지디넷",
+      "time": "11/13 14:49",
+      "url": "https://zdnet.co.kr/view/?no=20261113144328",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0031"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "케이엠에스랩, 'CES 혁신상' 지식관리 AI 플랫폼 공개…해외 공략 본격화",
+      "summary": "CES 2027 혁신상을 받은 '브레인위브'는 업무 메모와 회의 녹음으로 개인별 지식그래프를 만들어 동료·후임자에게 지식을 넘기고 통합 검색을 지원합니다. LLM을 온프레미스로 운영해 사내 데이터가 밖으로 나가지 않는 점을 강조했습니다.",
+      "source": "전자신문",
+      "time": "11/13 16:00",
+      "url": "https://www.etnews.com/20261113000265",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0032"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "아마존, 전 세계 상품 정보 통합 추진…AI 쇼핑 주도권 지킨다",
+      "summary": "아마존이 브랜드·타 유통사 데이터를 묶어 상품 간 차이와 관계를 파악하는 '월드 프로덕트 그래프'를 검토 중입니다. 대규모 상품 그래프로 AI 쇼핑 어시스턴트의 정확도를 높이고 외부 쇼핑 에이전트를 끌어들이려는 전략입니다.",
+      "source": "AI Times",
+      "time": "11/14 19:19",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217412",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0033"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "[기고] AI 시대, '검색되는 브랜드'에서 '추천되는 브랜드'로",
+      "summary": "AI 답변에 추천되려면 온톨로지로 브랜드·제품·기능·사용 상황의 관계를 정의하고 제품 사실과 근거를 지식그래프로 연결하라는 기고입니다. 확인된 사실과 AI 추론은 구분해야 하고, 내부 지식그래프를 외부 AI가 자동으로 쓰지는 않는다고 짚습니다.",
+      "source": "AI Times",
+      "time": "11/14 11:15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217392",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0034"
+    },
+    {
+      "category": "연구·논문",
+      "title": "AutoOntic: 지식그래프 구축을 위한 텍스트 기반 온톨로지 자동 유도",
+      "summary": "LLM이 스키마 없이 뽑은 GraphRAG용 그래프는 평면적이 되기 쉽습니다. AutoOntic은 엔티티 타입을 정규화해 타입 계층과 관계 제약까지 자동으로 만들어, 정리된 그래프로 검색 정확도 88%를 냈습니다. 코드도 공개됐습니다.",
+      "source": "arXiv",
+      "time": "11/13 09:00",
+      "url": "https://arxiv.org/abs/2611.15467",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0035"
+    },
+    {
+      "category": "연구·논문",
+      "title": "HeriKGQA: 문화유산 센서 데이터 기반의 근거 중심 지식그래프 질의응답",
+      "summary": "LLM은 질문 해석과 답변 문장만 맡고 계산은 온톨로지 기반 SPARQL이 처리하는 구조입니다. 실제 현장 5곳 데이터로 만든 500개 질문에서 정확도 99%를 기록해 기준선보다 18%p 높고 약 4배 빨랐습니다.",
+      "source": "arXiv",
+      "time": "11/13 09:00",
+      "url": "https://arxiv.org/abs/2611.15904",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0036"
+    },
+    {
+      "category": "연구·논문",
+      "title": "컨텍스트 그래프: AI-RAN에서 설명 가능한 멀티에이전트 의사결정 체인",
+      "summary": "여러 AI 에이전트의 결정·정책·측정값·알림을 하나의 그래프로 묶어 어떤 결정이 문제를 일으켰는지 추적합니다. 수만 노드 규모에서도 1ms 미만으로 질의되며, 에이전트 결정 이력을 그래프로 관리하는 패턴은 다른 분야에도 쓸 만합니다.",
+      "source": "arXiv",
+      "time": "11/13 09:00",
+      "url": "https://arxiv.org/abs/2611.16879",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0037"
+    },
+    {
+      "category": "연구·논문",
+      "title": "Causals: 인과 추론 연구를 위한 오픈 지식그래프",
+      "summary": "뉴스로 만든 노드 37만·엣지 127만 규모의 오픈 인과 지식그래프입니다. 사건·조직·원자재·금융상품을 잇고 인과 주장을 출처와 함께 구분해 LLM의 멀티홉 인과 추론 연구에 쓸 수 있으며, CC BY 4.0으로 공개됐습니다.",
+      "source": "arXiv",
+      "time": "11/13 09:00",
+      "url": "https://arxiv.org/abs/2611.16267",
+      "date": "2026-11-16",
+      "newsletter": "20261116_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-16",
+          "newsletter": "20261116_0010.html"
+        }
+      ],
+      "id": "A0038"
+    },
+    {
+      "category": "온톨로지",
+      "title": "[ZD SW 투데이] 몬드리안AI, 서울대 공대 AI 클라우드 플랫폼 공급",
+      "summary": "단신 묶음 중 솔트웨어가 '온톨로지 기반 AI 데이터 활용' 실습 워크숍을 열었다는 소식. 사내 데이터의 개념·관계·업무 규칙을 정의해 AI가 맥락을 이해하게 하는 전략을 소개했고, 온톨로지 초안 생성→검증→적용 전후 답변 비교 3단계로 문서 검색·SQL 생성·온톨로지 답변의 차이를 비교했어요.",
+      "source": "지디넷",
+      "time": "11/18 16:39",
+      "url": "https://zdnet.co.kr/view/?no=20261118150026",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0039"
+    },
+    {
+      "category": "온톨로지",
+      "title": "엔터프라이즈 AI를 위한 지식 계층: 도메인 온톨로지",
+      "summary": "'이탈' 같은 용어도 팀마다 뜻이 달라 AI 에이전트가 헷갈리는 문제를 다뤄요. Neo4j 그래프에 용어별 정의·책임자·규칙·유효기간을 담은 도메인 온톨로지를 두고, 자동 추출 용어는 사람이 승인해야 정식 등록되게 하는 거버넌스 설계와 MCP 서버 질의 예시를 소개해요.",
+      "source": "Neo4j 블로그",
+      "time": "11/17 17:57",
+      "url": "https://neo4j.com/blog/developer/the-knowledge-layer-for-enterprise-ai-domain-ontology/",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0040"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "MS, '마이크로소프트 IQ' 공개…\"사내 데이터 이해하고 실제 업무 수행\"",
+      "summary": "MS가 이그나이트 2026에서 사내 문서·데이터·정책을 AI 에이전트가 쓰도록 정리하는 'Microsoft IQ'를 공개했어요. Fabric IQ는 비즈니스 개체 관계와 규칙을, Foundry IQ는 비정형 데이터용 지식그래프를 제공하고, 깃허브 코파일럿의 온톨로지 참조와 Power BI 시맨틱 모델 커넥터도 미리보기로 나왔어요.",
+      "source": "지디넷",
+      "time": "11/18 08:36",
+      "url": "https://zdnet.co.kr/view/?no=20261118082628",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0041"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "리빙 컨텍스트 그래프: 엔터프라이즈 데이터 추론을 위한 지속적 의미 학습",
+      "summary": "데이터 웨어하우스는 그대로 두고, 업무 의미·관계·지표 정의를 담은 컨텍스트 그래프를 쿼리하면서 계속 학습해 쌓는 방식이에요. text-to-SQL에서 처음 보는 질문 정확도가 +22.6%p 올랐고, 그래프는 쿼리당 비용과 지연을 크게 줄여줬어요.",
+      "source": "arXiv",
+      "time": "11/16 09:00",
+      "url": "https://arxiv.org/abs/2611.20976",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0042"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Neo4j Virtual Graph 정식 출시(GA)",
+      "summary": "Neo4j Aura의 Virtual Graph가 구글 클라우드용으로 정식 출시됐어요(AWS·Azure 예정). Cypher를 SQL로 바꿔 Snowflake·Databricks·BigQuery·Iceberg에서 바로 실행해, 데이터 복사 없이 'ETL 없는 지식그래프'로 GraphRAG와 에이전트 근거 연결에 쓸 수 있어요. 지연·쓰기가 중요한 작업은 여전히 네이티브 Neo4j가 필요해요.",
+      "source": "Neo4j 블로그",
+      "time": "11/17 02:25",
+      "url": "https://neo4j.com/blog/news/neo4j-virtual-graph-is-now-generally-available/",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0043"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "망분리 발전소의 제어로직 LLM 어시스턴트 배포: 원천 권위와 제한된 검색에 대한 교훈",
+      "summary": "가스발전소 2곳에 온프레미스 지식그래프 어시스턴트를 배포한 실전 사례예요. PDF에서 VLM으로 추출하는 대신 원천 시스템의 정형 데이터를 버전 관리 KG(22만 노드)에 넣고, LLM은 의도 분류·설명만 맡기자 토큰 20배, 지연 3배가 줄었어요.",
+      "source": "arXiv",
+      "time": "11/16 09:00",
+      "url": "https://arxiv.org/abs/2611.20398",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0044"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "커지는 클러스터가 기준을 낮춘다: LLM 기반 점진적 개체 해소의 프로파일 누적 현상",
+      "summary": "LLM으로 개체를 병합할 때 클러스터가 커질수록 병합 기준이 느슨해져, 이름이 비슷한 다른 회사까지 잘못 합치는 현상을 밝혔어요. 한 번 틀리면 연쇄 오류가 생기므로, KG 구축 시 라벨 데이터로 임계값을 보정해야 해요.",
+      "source": "arXiv",
+      "time": "11/17 09:00",
+      "url": "https://arxiv.org/abs/2611.22485",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0045"
+    },
+    {
+      "category": "연구·논문",
+      "title": "Text-to-SQL 스키마 검색을 위한 적응형 엘보 그래프 탐색",
+      "summary": "테이블이 수백 개인 DB에서 질문마다 가져올 테이블 수를 자동으로 정하고, 외래키 그래프를 따라가 임베딩으론 놓치는 조인용 테이블까지 찾는 저비용 검색기예요. 같은 재현율에서 정밀도가 약 2배라 에이전트 검색 앞단에 쓰기 좋아요.",
+      "source": "arXiv",
+      "time": "11/16 09:00",
+      "url": "https://arxiv.org/abs/2611.20979",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0046"
+    },
+    {
+      "category": "연구·논문",
+      "title": "TUSI: 인용 근거 기반 그래프형 벤치마크",
+      "summary": "법 조문 7,261건으로 조문·개념을 잇는 법률 지식그래프를 만들고 인용이 필요한 QA 약 2천 문항을 담은 벤치마크예요. 그래프 관계를 활용한 검색이 일반 방식보다 재현율이 최대 8%p 높아, 서로 참조하는 규정 문서엔 구조 기반 검색이 유리함을 보여줘요.",
+      "source": "arXiv",
+      "time": "11/16 09:00",
+      "url": "https://arxiv.org/abs/2611.21823",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0047"
+    },
+    {
+      "category": "연구·논문",
+      "title": "사실이 바뀌면 어떤 결정이 깨지는가? 에이전트를 위한 의존성 인지 컨텍스트 그래프",
+      "summary": "에이전트가 읽은 기록에서 필드 단위 의존성 그래프를 뽑아, 사실이 바뀔 때 영향받는 결정만 다시 계산하는 방식이에요. 비용은 줄지만 의존성이 빠지면 정확도가 떨어질 수 있고, 모델에 따라 100%와 84.8%로 결과 차이가 컸어요.",
+      "source": "arXiv",
+      "time": "11/17 09:00",
+      "url": "https://arxiv.org/abs/2611.19859",
+      "date": "2026-11-19",
+      "newsletter": "20261119_0014.html",
+      "appearances": [
+        {
+          "date": "2026-11-19",
+          "newsletter": "20261119_0014.html"
+        }
+      ],
+      "id": "A0048"
+    },
+    {
+      "category": "온톨로지",
+      "title": "[제28회 공공솔루션마켓] 모비젠 \"온톨로지 기반 데이터 연결로 공공 AX 실현\"",
+      "summary": "모비젠 CTO가 공공 AX의 핵심으로 온톨로지를 꼽았어요. '그래피오' 플랫폼이 데이터를 가상화로 연결하고 출처·이력·권한을 관리하며, 현장 엔지니어가 '온톨로지 빌더'로 기관별 지식 체계를 만들고 데이터 변화에 따라 업무를 자동 실행하는 구조예요.",
+      "source": "전자신문",
+      "time": "11/19 17:00",
+      "url": "https://www.etnews.com/20261119000012",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0049"
+    },
+    {
+      "category": "온톨로지",
+      "title": "조직 맥락 지식이란 무엇이며, AI 에이전트에 어떻게 제공할까",
+      "summary": "에이전트가 조직이 어떻게 돌아가는지 몰라 추측한다는 문제를 6계층 '비즈니스 온톨로지' 그래프로 풀자는 글이에요. Neo4j Context Engine(비공개 프리뷰)이 Databricks·Snowflake에서 온톨로지를 만들고 사람이 승인하며, MCP로 GraphRAG 맥락을 제공해요.",
+      "source": "Neo4j 블로그",
+      "time": "11/21 04:03",
+      "url": "https://neo4j.com/blog/agentic-ai/contextual-organizational-knowledge/",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0050"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "새로운 엔터프라이즈 시맨틱 레이어 운영 모델이란? 왜 투자해야 하나",
+      "summary": "택소노미·온톨로지로 된 시맨틱 레이어를 한 번 만들고 끝내지 말고 '운영 프로그램'으로 돌려야 한다는 주장이에요. 역할, 도메인 온보딩, 모델 수명주기, 기술 연계, 거버넌스 5요소와 경영 후원·공동 예산·정의 분쟁 조정 기구가 전제 조건이에요.",
+      "source": "Enterprise Knowledge",
+      "time": "11/19 02:04",
+      "url": "https://enterprise-knowledge.com/what-is-the-new-enterprise-semantic-layer-operating-model-why-your-organization-should-invest-in-one/",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0051"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "디토닉 AI 데이터 플랫폼 D.Hub, '2026 차세대 세계일류상품' 선정",
+      "summary": "ERP·MES·SCM·CRM과 문서·영상·센서 데이터를 통합하는 D.Hub가 '온톨로지 기반 시맨틱 레이어'로 데이터의 의미와 숙련자의 판단 기준을 지식 자산으로 구조화해요. 데이터 리니지와 다중 에이전트 조율 기능도 갖췄어요.",
+      "source": "지디넷",
+      "time": "11/19 16:48",
+      "url": "https://zdnet.co.kr/view/?no=20261119164849",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0052"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "값 의미 계층(Value Semantics Layer): 에이전트형 AI를 위한 기계가 이해하는 데이터베이스",
+      "summary": "스키마·카탈로그·리니지를 넘어 데이터 값의 의미(분포, 관계, 단위, 정책 규칙)를 쿼리 플래너가 읽는 인프라로 저장하자는 제안이에요. 분석 단계가 타당한지 검사하는 데 쓰여, LLM 에이전트·text-to-SQL용 시맨틱 레이어 설계에 바로 참고할 수 있어요.",
+      "source": "arXiv",
+      "time": "11/19 09:00",
+      "url": "https://arxiv.org/abs/2611.23629",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0053"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Amazon S3 Tables에서 Neo4j Virtual Graph 사용해 보기",
+      "summary": "S3의 Iceberg 테이블을 복사 없이 그래프로 조회하는 실습 가이드예요. 사기 탐지 예제에서 1~3홉 송금 추적을 SQL 자기조인 대신 Cypher 패턴 하나로 끝내요. AWS는 아직 프리뷰이고, 네이티브 그래프보다 느리고 일부 Cypher는 지원하지 않아요.",
+      "source": "Neo4j 블로그",
+      "time": "11/20 04:08",
+      "url": "https://neo4j.com/blog/auradb/a-walkthrough-of-neo4j-virtual-graph-on-amazon-s3-tables/",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0054"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "코딩 에이전트는 코드를 읽을 수 있다. Relate by Neo4j로 히스토리까지 주자",
+      "summary": "git 히스토리를 임베디드 그래프 DB Relate에 넣어 MCP로 에이전트에 줬어요. FastAPI 커밋 8102개를 4.6초에 적재했고, 서로 import하지 않지만 함께 바뀌는 '숨은 결합'을 찾아냈어요. 그래프가 있을 때만 에이전트가 관련 모듈과 담당자를 찾았어요.",
+      "source": "Neo4j 블로그",
+      "time": "11/19 06:00",
+      "url": "https://neo4j.com/blog/developer/your-coding-agent-can-read-the-code-give-it-the-history-with-relate-by-neo4j/",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0055"
+    },
+    {
+      "category": "연구·논문",
+      "title": "KnowledgeClaw: 옴니모달 하이퍼그래프를 통한 에이전트형 지식 엔지니어링",
+      "summary": "5종류 원본 파일을 타입이 있는 지식 하이퍼그래프로 바꾸고, 수명주기 에이전트가 파일 변화에 맞춰 계속 갱신해요. 새 벤치마크 6개 과제 모두 1위(기존 최고 대비 +14.6점)였고 코드도 공개됐어요. 일회성 GraphRAG를 넘어 스스로 유지되는 사내 지식베이스 방향이에요.",
+      "source": "arXiv",
+      "time": "11/19 09:00",
+      "url": "https://arxiv.org/abs/2611.24294",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0056"
+    },
+    {
+      "category": "연구·논문",
+      "title": "LSP-RAG: 지식그래프 RAG를 위한 잠재 점수 관점",
+      "summary": "학습된 여러 '점수 관점'으로 후보 사실을 홉마다 골라, 큰 LLM 없이 작은 고정 모델(LLaMA2-7B 등)로도 멀티홉 그래프 검색을 해요. 더 큰 LLM을 쓰는 기존 검색기보다 낫다고 보고해, GraphRAG 검색 비용을 줄이는 데 참고할 만해요.",
+      "source": "arXiv",
+      "time": "11/20 09:00",
+      "url": "https://arxiv.org/abs/2611.25229",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0057"
+    },
+    {
+      "category": "연구·논문",
+      "title": "GenSPARQL: 불완전한 지식그래프를 위한 SPARQL의 생성형 확장",
+      "summary": "SPARQL에 LLM이 쿼리 실행 중 값을 생성해 채우는 연산자를 더하고, 유사도 매칭으로 그래프의 실제 엔터티에 다시 연결해요. LLM이 말한 엔터티의 83%를 매핑했고 오매칭은 1건뿐이었어요. 늘 빈틈이 있는 사내 KG를 쿼리 엔진 안에서 보완하는 방법이에요.",
+      "source": "arXiv",
+      "time": "11/20 09:00",
+      "url": "https://arxiv.org/abs/2611.26062",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0058"
+    },
+    {
+      "category": "도입 사례",
+      "title": "AWS, 미래에셋증권 금융 AI 구축 지원…상품 검색에 AI 에이전트 적용",
+      "summary": "미래에셋증권이 금융상품·기업의 개념과 관계를 정의한 온톨로지로 상품 정보와 공시·리서치 문서 약 1만3000건을 잇는 지식그래프를 만들었어요. Amazon Neptune·Bedrock 기반이고, 직원 450여 명이 써 봤으며 250문항 벤치마크에서 답변 품질이 약 84% 올랐어요.",
+      "source": "지디넷",
+      "time": "11/20 14:05",
+      "url": "https://zdnet.co.kr/view/?no=20261120140503",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0059"
+    },
+    {
+      "category": "도입 사례",
+      "title": "비아이매트릭스, AI 기반 토지 인허가 사전진단 서비스 개발…내년 1월 실증",
+      "summary": "법령·조례·용도지역·규제 조건의 관계를 구조화한 온톨로지 기반 지식그래프에 RAG를 붙여, AI가 인허가 가능 여부와 법적 근거까지 추적해요. 내년 1월 5개 지자체에서 시범운영을 시작하고, 준비 절차를 6단계에서 3단계로 줄이는 게 목표예요.",
+      "source": "전자신문",
+      "time": "11/19 10:55",
+      "url": "https://www.etnews.com/20261119000162",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0060"
+    },
+    {
+      "category": "도입 사례",
+      "title": "그 어떤 제약 문서에도 질문하고 모든 답의 근거를 추적할 수 있다면?",
+      "summary": "글로벌 제약사 CMC 문서 177개를 대상으로 한 PoC예요. 범용 어휘 대신 문서 표현으로 택소노미를 만들고 경량 온톨로지를 기존 사내 온톨로지와 SKOS로 연결한 뒤, 벡터 검색을 끈 GraphRAG 에이전트로 모든 답에 출처를 달았어요.",
+      "source": "Graphwise",
+      "time": "11/19 22:57",
+      "url": "https://graphwise.ai/blog/what-if-you-could-ask-pharma-documents-anything-and-trace-every-answer/",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0061"
+    },
+    {
+      "category": "도입 사례",
+      "title": "AI에게 더 많이 읽게 했더니 T-Mobile의 답변이 오히려 나빠졌다",
+      "summary": "T-Mobile은 롱컨텍스트도, 지식그래프도 느리거나 헷갈려서 결국 '고객 표현→처리 경로' 키-값 표로 바꿨어요. 반면 Uber는 컨텍스트 그래프로 테이블 찾기를 20분에서 38초로 줄였죠. GraphRAG가 언제 맞고 안 맞는지 보여주는 반면교사 사례예요.",
+      "source": "VentureBeat",
+      "time": "11/21 06:51",
+      "url": "https://venturebeat.com/orchestration/giving-its-ai-more-to-read-made-t-mobiles-answers-worse",
+      "date": "2026-11-22",
+      "newsletter": "20261122_0010.html",
+      "appearances": [
+        {
+          "date": "2026-11-22",
+          "newsletter": "20261122_0010.html"
+        }
+      ],
+      "id": "A0062"
+    },
+    {
+      "category": "온톨로지",
+      "title": "\"2027년 업무 경쟁력, 12월에 준비한다\" AI 실전교육 4종 개최",
+      "summary": "12월 AI 실습 교육 4종 중 17일 과정은 비개발자를 위한 '온톨로지 기반 지식체계 설계' 워크숍이에요. 온톨로지·지식그래프·GraphRAG의 차이와 역할을 실습으로 다뤄 사내 역량 강화에 참고할 만해요.",
+      "source": "전자신문",
+      "time": "11/24 10:18",
+      "url": "https://www.etnews.com/20261124000154",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0063"
+    },
+    {
+      "category": "시맨틱 레이어",
+      "title": "'2027 AX 성패, 맥락이 가른다'...컨텍스트 플랫폼 전략 세미나 12월 10일 개최",
+      "summary": "12월 10일 'AI가 우리 회사를 이해하게 만드는' 컨텍스트 플랫폼 세미나가 열려요. 메가존클라우드는 지식·메모리·도구·거버넌스 4계층 구조를, 빅스터는 기업 온톨로지 기반 시맨틱 레이어 설계를 시연하고 딜로이트·KT 등 구축 사례도 소개해요.",
+      "source": "전자신문",
+      "time": "11/24 13:25",
+      "url": "https://www.etnews.com/20261124000302",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0064"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "Neo4j GraphAware 솔루션, AWS 마켓플레이스 출시",
+      "summary": "그래프 기반 조사 플랫폼 GraphAware Hume 위의 정보 분석·금융범죄 분석 솔루션을 AWS 마켓플레이스에서 살 수 있게 됐어요. 고객 AWS 환경(GovCloud 포함)에 CloudFormation으로 배포해 Neo4j Enterprise와 연결해 써요.",
+      "source": "Neo4j 블로그",
+      "time": "11/23 18:40",
+      "url": "https://neo4j.com/blog/news/graphaware-solutions-aws-marketplace/",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0065"
+    },
+    {
+      "category": "연구·논문",
+      "title": "SuSi-RAG: 설비 유지보수를 위한 하이브리드 그래프 RAG",
+      "summary": "질문과 정비 기록을 서브그래프 유사도로 매칭하는 하이브리드 그래프 RAG예요. 보쉬 생산라인에서 8개월 넘게 1만 건 이상 실운영했고, 벡터 RAG 대비 top-1 검색 정확도 61.5%→96.2%, 답변 품질 44.9%→84.1%로 올랐어요.",
+      "source": "arXiv",
+      "time": "11/23 21:27",
+      "url": "https://arxiv.org/abs/2611.30588",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0066"
+    },
+    {
+      "category": "연구·논문",
+      "title": "프롬프트만이 아니라 지식을 캐시하라: LLM 에이전트의 행동 언어로서의 동적 Datalog",
+      "summary": "지식그래프 질의 에이전트에게 Datalog REPL을 줘서 앞서 도출한 관계를 다음 질문에 재사용하게 해요. 1,300만 개 사실 위 연속 질문에서 처리 시간이 줄고, SQL·Python 에이전트보다 출력 토큰도 적게 썼어요.",
+      "source": "arXiv",
+      "time": "11/23 04:20",
+      "url": "https://arxiv.org/abs/2611.29709",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0067"
+    },
+    {
+      "category": "연구·논문",
+      "title": "LLM이 데이터 모델을 추측할 때의 함정: Text-to-SQL의 팬아웃 오류를 막는 그레인 인식 가드와 벤치마크",
+      "summary": "일대다 조인에서 합계·건수가 중복 집계되는 '팬아웃' 오류는 스키마에 드러나지 않는 측정 단위(그레인) 정보 때문이에요. 이를 명시하면 오류를 줄일 수 있어 시맨틱 레이어 설계에 참고할 만해요.",
+      "source": "arXiv",
+      "time": "11/22 04:39",
+      "url": "https://arxiv.org/abs/2611.29009",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0068"
+    },
+    {
+      "category": "도입 사례",
+      "title": "\"AI 컨텍스트 창만 키워선 오답 못 줄여\"…정보 선별이 핵심",
+      "summary": "T모바일은 지식그래프가 느리고 고객 표현 해석이 약해 단순 조회 테이블로 바꿨지만, 우버는 지식그래프로 데이터 테이블 탐색을 20분에서 38초로 줄였어요. 과제에 맞는 정보 구조를 골라야 한다는 실무 교훈이에요.",
+      "source": "AI Times",
+      "time": "11/23 17:15",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217701",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0069"
+    },
+    {
+      "category": "도입 사례",
+      "title": "유럽 기관을 위한 신뢰할 수 있는 인텔리전스와 AI 구축: 흩어진 데이터에서 연결된 지식으로",
+      "summary": "유럽연합 집행위원회의 식품 안전·사기 조사 시스템 TraceMap이 Neo4j 지식그래프로 국경을 넘어 흩어진 정보를 연결한 사례예요. 데이터 거버넌스와 엔터티 해석(entity resolution)이 신뢰할 수 있는 AI의 핵심이라고 강조해요.",
+      "source": "Neo4j 블로그",
+      "time": "11/24 18:14",
+      "url": "https://neo4j.com/blog/government/trusted-ai-for-european-institutions/",
+      "date": "2026-11-25",
+      "newsletter": "20261125_0009.html",
+      "appearances": [
+        {
+          "date": "2026-11-25",
+          "newsletter": "20261125_0009.html"
+        }
+      ],
+      "id": "A0070"
+    },
+    {
+      "category": "온톨로지",
+      "title": "[기고] 에이전틱 AI 시대, '온톨로지'가 빈틈 메운다",
+      "summary": "S2W 박근태 CTO는 LLM이 인과관계와 조직의 암묵적 규칙을 몰라 기업 AI가 단순 업무에 머문다고 봅니다. 해법으로 개념·관계·제약을 구조화한 온톨로지를 제시하고, 비즈니스 문제에서 출발하고 자주 바뀌는 데이터는 RDB에 두라는 설계 원칙을 소개합니다.",
+      "source": "지디넷",
+      "time": "11/25 10:14",
+      "url": "https://zdnet.co.kr/view/?no=20261124223233",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0071"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "7800여 기업이 쓰는 더존비즈온 '원 AI'…정보통신산업진흥원장상 수상",
+      "summary": "더존비즈온 '원 AI'가 정보통신산업진흥원장상을 받았습니다. 눈여겨볼 부분은 세법·규정 조항 간 위계와 상호참조를 추론하는 자체 지식그래프 탐색 기술 '노바(NOVA)'로, 세법도우미에 적용되고 국내·일본에 특허를 출원했습니다.",
+      "source": "지디넷",
+      "time": "11/26 15:07",
+      "url": "https://zdnet.co.kr/view/?no=20261126150706",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0072"
+    },
+    {
+      "category": "지식그래프·GraphRAG",
+      "title": "지식그래프 기반 테이블 엔티티 조정(Reconciliation): 실험 결과",
+      "summary": "표의 행을 지식그래프 엔티티에 연결하는 학습 불필요 기법 Gated-RRF를 소개합니다. GraphDB·Elasticsearch·유사도 함수를 조합해 Wikidata 벤치마크 F1 0.89로 크로스인코더를 앞섰지만, 단일 스키마 데이터에선 지도학습이 더 나았습니다.",
+      "source": "Graphwise",
+      "time": "11/26 09:00",
+      "url": "https://graphwise.ai/blog/table-entity-reconciliation-over-knowledge-graphs-experimental-results/",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0073"
+    },
+    {
+      "category": "연구·논문",
+      "title": "지식베이스 경사하강법: 질의응답을 통한 자기 구조화 학습",
+      "summary": "질문과 기대 답변을 기준으로 지식베이스의 그래프 스키마를 스스로 고쳐 나가는 방법입니다. 수정안을 만들어 다시 구축해 보고 성능이 좋아질 때만 채택합니다. GraphRAG 스키마 설계를 자동으로 개선하는 데 참고할 만합니다.",
+      "source": "arXiv",
+      "time": "11/26 03:19",
+      "url": "https://arxiv.org/abs/2611.34841",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0074"
+    },
+    {
+      "category": "연구·논문",
+      "title": "CA-RAG: 구조적으로 충실한 장문 생성을 위한 제약 정렬 검색",
+      "summary": "규정 준수 문서처럼 필수 항목이 있는 장문을 만들 때, 검색 질의에 온톨로지 제약과 정책 지식그래프 관계를 더해 빠지는 근거를 줄입니다. Precision@6은 0.527에서 0.569로, Recall@6은 0.540에서 0.595로 올랐습니다.",
+      "source": "arXiv",
+      "time": "11/25 07:18",
+      "url": "https://arxiv.org/abs/2611.33497",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0075"
+    },
+    {
+      "category": "연구·논문",
+      "title": "RDF 지식그래프를 위한 SHACL 형상 기반 3-way 병합: 스키마가 충돌을 정의한다",
+      "summary": "여러 에이전트가 함께 고치는 운영 지식그래프에서 SHACL 규칙을 어긴 부분만 충돌로 보고 사람에게 넘깁니다. 기존 방식이 845번 묻던 것을 33번으로 줄였지만, 별칭 문제는 잡지 못하는 한계도 보여줍니다.",
+      "source": "arXiv",
+      "time": "11/26 03:34",
+      "url": "https://arxiv.org/abs/2611.34870",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0076"
+    },
+    {
+      "category": "연구·논문",
+      "title": "SmolLM2를 활용한 항공안전 지식 추출 평가: 제로샷부터 검색 기반 프롬프팅까지",
+      "summary": "항공사고 보고서 300건에서 소형 LLM으로 개념과 관계를 뽑아 프롬프팅 방식별로 비교했습니다. 관계 추출 F1이 6.95%(Qwen3-8B는 34.6%)에 그쳐, 지식그래프 구축에서 소형 모델의 병목은 관계 추출이라는 점을 보여줍니다.",
+      "source": "arXiv",
+      "time": "11/25 23:18",
+      "url": "https://arxiv.org/abs/2611.34432",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0077"
+    },
+    {
+      "category": "연구·논문",
+      "title": "예측한 것인가, 이미 알고 있던 것인가? 시간 지식그래프 오라클로 본 신약 표적 우선순위화 LLM 평가",
+      "summary": "LLM에 최신 생의학 지식그래프를 붙이자 예측 성능이 크게 올랐지만, 알고 보니 그래프에 미래 정답이 섞인 데이터 누수 때문이었습니다. 지식그래프 기반 검색을 평가할 땐 근거와 정답의 시점을 꼭 구분해야 한다는 교훈입니다.",
+      "source": "arXiv",
+      "time": "11/25 21:10",
+      "url": "https://arxiv.org/abs/2611.34247",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0078"
+    },
+    {
+      "category": "연구·논문",
+      "title": "FIG-MAC: 세분화된 영감 그래프 기반 다중 에이전트 협업을 통한 과학 가설 자동 생성",
+      "summary": "논문 속 의미 단위를 노드로 한 그래프를 만들고 온톨로지를 따라 추론 경로를 짜며, 벡터 검색 근거로 보강합니다. 여러 에이전트가 가설을 만들고 검증합니다. 그래프와 벡터를 섞는 하이브리드 검색 설계 예시로 참고할 만합니다.",
+      "source": "arXiv",
+      "time": "11/25 09:25",
+      "url": "https://arxiv.org/abs/2611.33563",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0079"
+    },
+    {
+      "category": "도입 사례",
+      "title": "티쓰리큐, '디지털트윈 컨퍼런스' 성료…\"제조지능 전략 제시\"",
+      "summary": "티쓰리큐가 공동 주관한 제조지능 컨퍼런스에서 메타데이터·온톨로지·지식그래프로 디지털트윈 모델을 만드는 방법론을 다뤘습니다. 제조 데이터를 AI가 쓰는 지식자산으로 바꾸는 메타데이터 자동화와 하이브리드 온톨로지 고도화 계획을 밝혔습니다.",
+      "source": "전자신문",
+      "time": "11/25 09:59",
+      "url": "https://www.etnews.com/20261125000140",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0080"
+    },
+    {
+      "category": "도입 사례",
+      "title": "인핸스, 국방 AI 역량 강화 돕는다…국방정보본부 자문기업 위촉",
+      "summary": "온톨로지 기반 에이전틱 AI 운영체제 '에이전트OS'를 운영하는 인핸스가 국방정보본부 AI 자문기업이 됐습니다. 장비·병력·임무 등 흩어진 군 데이터를 온톨로지로 연결해 지휘관 판단을 돕는 작전지원체계 경험을 바탕으로 데이터 표준화를 자문합니다.",
+      "source": "지디넷",
+      "time": "11/26 10:17",
+      "url": "https://zdnet.co.kr/view/?no=20261126101709",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0081"
+    },
+    {
+      "category": "도입 사례",
+      "title": "코난테크놀로지, 창원에 제조 AX 거점 구축…방산·제조기업 지원",
+      "summary": "코난테크놀로지가 12월 10일 경남에 제조 AX 기술센터를 열고 온톨로지 기반 지식 구축 세미나를 엽니다. 설비·부품·공정 정보를 온톨로지로 연결해 AI가 관계를 이해하게 하며, 영풍전자와 제조·방산용 온톨로지 AI 에이전트를 개발 중입니다.",
+      "source": "지디넷",
+      "time": "11/27 15:11",
+      "url": "https://zdnet.co.kr/view/?no=20261127151153",
+      "date": "2026-11-28",
+      "newsletter": "20261128_0116.html",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "newsletter": "20261128_0116.html"
+        }
+      ],
+      "id": "A0082"
+    }
+  ]
+}
