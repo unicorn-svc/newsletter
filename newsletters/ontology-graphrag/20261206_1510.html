@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>온톨로지와 GraphRAG 뉴스레터 | 2026년 12월 6일</title>
+  <style>
+    body{margin:0;background:#f3f6fb;color:#172033;font-family:Arial,"Noto Sans KR",sans-serif;line-height:1.65}
+    .wrap{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+    .hero{padding:36px 40px;border-radius:20px;background:linear-gradient(135deg,#172554,#2563eb);color:#fff;margin-bottom:32px}
+    .hero h1{margin:0 0 8px;font-size:26px;font-weight:800;letter-spacing:-0.5px}
+    .hero .meta{opacity:.8;font-size:14px}
+    .hero .stats{margin-top:18px;display:flex;gap:24px;flex-wrap:wrap}
+    .hero .stat{background:rgba(255,255,255,.12);border-radius:10px;padding:8px 18px;font-size:13px}
+    .hero .stat strong{font-size:20px;display:block;font-weight:800}
+    .cat-section{margin-bottom:36px}
+    .cat-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+    .cat-badge{padding:6px 18px;border-radius:30px;font-size:15px;font-weight:700;color:#fff;white-space:nowrap}
+    .cat-count{font-size:13px;color:#64748b}
+    .article-card{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.07);border-left:4px solid #e2e8f0;transition:box-shadow .2s}
+    .article-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.12)}
+    .article-title{font-size:15px;font-weight:700;margin:0 0 8px;line-height:1.45}
+    .article-title a{text-decoration:none}
+    .article-title a:hover{text-decoration:underline}
+    .article-summary{font-size:13.5px;color:#374151;margin:0 0 10px;line-height:1.6}
+    .article-meta{display:flex;gap:12px;font-size:12px;color:#94a3b8;align-items:center}
+    .article-meta .source{font-weight:600;color:#64748b}
+    .article-meta .time{background:#f1f5f9;border-radius:6px;padding:2px 8px}
+    footer{text-align:center;font-size:12px;color:#94a3b8;margin-top:40px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="meta">2026년 12월 6일 (일) 오후 3:10</div>
+    <h1>🕸️ 온톨로지와 GraphRAG 뉴스레터</h1>
+    <p style="margin:4px 0 0;opacity:.85;font-size:14px">전자신문 · 지디넷코리아 · Neo4j 블로그 · arXiv 종합</p>
+    <div class="stats">
+      <div class="stat"><strong>9</strong>기사</div>
+      <div class="stat"><strong>4</strong>개 소스</div>
+      <div class="stat"><strong>5</strong>개 카테고리</div>
+    </div>
+  </div>
+
+  <!-- ===== 온톨로지 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#db2777">🧬 온톨로지</span>
+      <span class="cat-count">1개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#db2777">
+      <div class="article-title">
+        <a href="https://www.etnews.com/20261203000246" target="_blank" style="color:#db2777">[AIx소프트웨이브 2026] &#34;속도 패권의 시대…韓, 협력형 AI 산업 생태계 키워야&#34;</a>
+      </div>
+      <div class="article-summary">달파 유선빈 공동대표는 기업 AI 에이전트 성능을 좌우하는 열쇠로 온톨로지를 꼽았습니다. 추론 엔진·GPU 한계로 에이전트가 받을 수 있는 맥락이 제한될 때, 데이터 간 관계를 정리한 온톨로지가 성능을 끌어올린다는 설명입니다.</div>
+      <div class="article-meta"><span class="source">전자신문</span><span class="time">12/03 17:00</span></div>
+    </div>
+  </div>
+  <!-- ===== 시맨틱 레이어 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#0891b2">🧱 시맨틱 레이어</span>
+      <span class="cat-count">1개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#0891b2">
+      <div class="article-title">
+        <a href="https://zdnet.co.kr/view/?no=20261204072820" target="_blank" style="color:#0891b2">[인터뷰] AWS &#34;AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때&#34;</a>
+      </div>
+      <div class="article-summary">AWS가 데이터의 위치·의미·업무별 활용법을 AI 에이전트에 알려주는 &#39;AWS Context&#39;를 소개했습니다. 맥락이 없으면 에이전트가 데이터를 파악하느라 토큰을 낭비한다는 점에서, 시맨틱 레이어 흐름과 맞닿은 서비스입니다.</div>
+      <div class="article-meta"><span class="source">지디넷코리아</span><span class="time">12/04 07:33</span></div>
+    </div>
+  </div>
+  <!-- ===== 지식그래프·GraphRAG ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#ca8a04">🔗 지식그래프·GraphRAG</span>
+      <span class="cat-count">1개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#ca8a04">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/news/document-intelligence-is-now-generally-available-build-a-knowledge-graph-from-your-documents-in-neo4j-aura/" target="_blank" style="color:#ca8a04">Document Intelligence 정식 출시: Neo4j Aura에서 문서로 지식 그래프 구축</a>
+      </div>
+      <div class="article-summary">Neo4j가 PDF·Word·텍스트 문서에서 코드 없이 지식 그래프를 만드는 기능을 정식 출시했습니다. 작업당 수천 개 문서, 표·이미지 추출, 엔티티 해소, API(베타)를 지원하고 원문 청크와 연결돼 GraphRAG에 바로 쓸 수 있습니다.</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/03 23:00</span></div>
+    </div>
+  </div>
+  <!-- ===== 연구·논문 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#4f46e5">📄 연구·논문</span>
+      <span class="cat-count">4개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.05414" target="_blank" style="color:#4f46e5">온톨로지-RAG: LLM 호출 없이 색인하는 주제-문서 온톨로지와 타입 기반 탐색으로 하는 멀티홉 추론</a>
+      </div>
+      <div class="article-summary">문서를 온톨로지로 변환하는 색인 단계에서 LLM을 한 번도 호출하지 않는 GraphRAG 방식입니다. 경량 모드 Recall@5 86.5%, 고정밀 모드 94.8%를 기록해 GraphRAG의 큰 색인 비용을 줄일 대안으로 주목됩니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/03 19:18</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.05915" target="_blank" style="color:#4f46e5">MESH: 기밀 AI 시스템을 위한 효율적이고 정확한 기업 정보 멀티홉 검색</a>
+      </div>
+      <div class="article-summary">사내 문서를 출처·사실 관계를 기억하는 연결 페이지로 색인하고, 에이전트가 부족한 근거만 골라 몇 번 검색하게 합니다. 기밀 VM·GPU 배포 구성까지 제시해 보안이 엄격한 기업 GraphRAG에 참고할 만합니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/04 00:30</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.05509" target="_blank" style="color:#4f46e5">PharmkGPT: 알츠하이머·섬망 분야의 신뢰할 수 있는 바이오의료 질의응답을 위한 지식그래프 강화 RAG 프레임워크</a>
+      </div>
+      <div class="article-summary">PubMed 초록 28만여 건으로 지식그래프를 만들어 RAG에 결합했고, 전문가 검토 1,045문항에서 정확도 95.6%로 HippoRAG2(88.4%)를 앞섰습니다. 근거 추적이 중요한 전문 도메인 KG-RAG 적용 사례입니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/03 20:30</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.05422" target="_blank" style="color:#4f46e5">GAPMem: 개인화 LLM 에이전트를 위한 경계 우선·그래프 제약 기반 선호 메모리 형성</a>
+      </div>
+      <div class="article-summary">에이전트가 기억하는 사용자 선호를 근거·적용 조건·충돌 관계와 함께 그래프로 관리하는 메모리 설계입니다. 저자도 소규모 탐색 연구라 밝힌 만큼, 그래프 기반 에이전트 메모리 아이디어 참고용으로 보면 좋습니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/03 19:25</span></div>
+    </div>
+  </div>
+  <!-- ===== 도입 사례 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#15803d">🏢 도입 사례</span>
+      <span class="cat-count">2개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#15803d">
+      <div class="article-title">
+        <a href="https://www.etnews.com/20261204000101" target="_blank" style="color:#15803d">보령, 美 AI 기업 &#39;케이론&#39; 전사 도입…글로벌 허가·규제 대응 속도</a>
+      </div>
+      <div class="article-summary">보령이 임상·허가·특허·커머셜 지식을 연결한 &#39;생명과학 지식 그래프(LKG)&#39; 기반 케이론 플랫폼을 전사 도입했습니다. 허가 변경 시 국가별 규제 영향 평가, 문서 초안 작성, 담당 부서 배정까지 자동화합니다.</div>
+      <div class="article-meta"><span class="source">전자신문</span><span class="time">12/04 10:39</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#15803d">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/government/law-enforcement-intelligence-analysis-seeing-beyond-the-individual-case/" target="_blank" style="color:#15803d">법 집행 정보 분석: 개별 사건 너머를 보다</a>
+      </div>
+      <div class="article-summary">사건 파일마다 흩어진 수사 정보를 엔티티 해소로 묶는 그래프 &#39;지식 계층&#39; 사례입니다. 2주 PoC에서 엔티티·관계 1억 7,500만 개를 통합해 용의자 4명과 사건 간 연결을 찾아냈다고 합니다(벤더 발표 기준).</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/05 00:19</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>온톨로지와 GraphRAG 뉴스레터 | 2026년 12월 6일 오후 3:10 | 전자신문 · 지디넷코리아 · Neo4j 블로그 · arXiv</p>
+  </footer>
+</div>
+</body>
+</html>

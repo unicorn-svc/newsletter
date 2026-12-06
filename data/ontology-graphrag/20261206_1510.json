@@ -1,0 +1,80 @@
+{
+  "published_at": "2026-12-06T15:10",
+  "title": "온톨로지와 GraphRAG 뉴스레터",
+  "emoji": "🕸️",
+  "sources": ["전자신문", "지디넷코리아", "Neo4j 블로그", "arXiv"],
+  "articles": [
+    {
+      "category": "ontology",
+      "title": "[AIx소프트웨이브 2026] \"속도 패권의 시대…韓, 협력형 AI 산업 생태계 키워야\"",
+      "url": "https://www.etnews.com/20261203000246",
+      "summary": "달파 유선빈 공동대표는 기업 AI 에이전트 성능을 좌우하는 열쇠로 온톨로지를 꼽았습니다. 추론 엔진·GPU 한계로 에이전트가 받을 수 있는 맥락이 제한될 때, 데이터 간 관계를 정리한 온톨로지가 성능을 끌어올린다는 설명입니다.",
+      "source": "전자신문",
+      "time": "12/03 17:00"
+    },
+    {
+      "category": "case",
+      "title": "보령, 美 AI 기업 '케이론' 전사 도입…글로벌 허가·규제 대응 속도",
+      "url": "https://www.etnews.com/20261204000101",
+      "summary": "보령이 임상·허가·특허·커머셜 지식을 연결한 '생명과학 지식 그래프(LKG)' 기반 케이론 플랫폼을 전사 도입했습니다. 허가 변경 시 국가별 규제 영향 평가, 문서 초안 작성, 담당 부서 배정까지 자동화합니다.",
+      "source": "전자신문",
+      "time": "12/04 10:39"
+    },
+    {
+      "category": "semantic_layer",
+      "title": "[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"",
+      "url": "https://zdnet.co.kr/view/?no=20261204072820",
+      "summary": "AWS가 데이터의 위치·의미·업무별 활용법을 AI 에이전트에 알려주는 'AWS Context'를 소개했습니다. 맥락이 없으면 에이전트가 데이터를 파악하느라 토큰을 낭비한다는 점에서, 시맨틱 레이어 흐름과 맞닿은 서비스입니다.",
+      "source": "지디넷코리아",
+      "time": "12/04 07:33"
+    },
+    {
+      "category": "kg",
+      "title": "Document Intelligence 정식 출시: Neo4j Aura에서 문서로 지식 그래프 구축",
+      "url": "https://neo4j.com/blog/news/document-intelligence-is-now-generally-available-build-a-knowledge-graph-from-your-documents-in-neo4j-aura/",
+      "summary": "Neo4j가 PDF·Word·텍스트 문서에서 코드 없이 지식 그래프를 만드는 기능을 정식 출시했습니다. 작업당 수천 개 문서, 표·이미지 추출, 엔티티 해소, API(베타)를 지원하고 원문 청크와 연결돼 GraphRAG에 바로 쓸 수 있습니다.",
+      "source": "Neo4j 블로그",
+      "time": "12/03 23:00"
+    },
+    {
+      "category": "case",
+      "title": "법 집행 정보 분석: 개별 사건 너머를 보다",
+      "url": "https://neo4j.com/blog/government/law-enforcement-intelligence-analysis-seeing-beyond-the-individual-case/",
+      "summary": "사건 파일마다 흩어진 수사 정보를 엔티티 해소로 묶는 그래프 '지식 계층' 사례입니다. 2주 PoC에서 엔티티·관계 1억 7,500만 개를 통합해 용의자 4명과 사건 간 연결을 찾아냈다고 합니다(벤더 발표 기준).",
+      "source": "Neo4j 블로그",
+      "time": "12/05 00:19"
+    },
+    {
+      "category": "research",
+      "title": "온톨로지-RAG: LLM 호출 없이 색인하는 주제-문서 온톨로지와 타입 기반 탐색으로 하는 멀티홉 추론",
+      "url": "https://arxiv.org/abs/2612.05414",
+      "summary": "문서를 온톨로지로 변환하는 색인 단계에서 LLM을 한 번도 호출하지 않는 GraphRAG 방식입니다. 경량 모드 Recall@5 86.5%, 고정밀 모드 94.8%를 기록해 GraphRAG의 큰 색인 비용을 줄일 대안으로 주목됩니다.",
+      "source": "arXiv",
+      "time": "12/03 19:18"
+    },
+    {
+      "category": "research",
+      "title": "MESH: 기밀 AI 시스템을 위한 효율적이고 정확한 기업 정보 멀티홉 검색",
+      "url": "https://arxiv.org/abs/2612.05915",
+      "summary": "사내 문서를 출처·사실 관계를 기억하는 연결 페이지로 색인하고, 에이전트가 부족한 근거만 골라 몇 번 검색하게 합니다. 기밀 VM·GPU 배포 구성까지 제시해 보안이 엄격한 기업 GraphRAG에 참고할 만합니다.",
+      "source": "arXiv",
+      "time": "12/04 00:30"
+    },
+    {
+      "category": "research",
+      "title": "PharmkGPT: 알츠하이머·섬망 분야의 신뢰할 수 있는 바이오의료 질의응답을 위한 지식그래프 강화 RAG 프레임워크",
+      "url": "https://arxiv.org/abs/2612.05509",
+      "summary": "PubMed 초록 28만여 건으로 지식그래프를 만들어 RAG에 결합했고, 전문가 검토 1,045문항에서 정확도 95.6%로 HippoRAG2(88.4%)를 앞섰습니다. 근거 추적이 중요한 전문 도메인 KG-RAG 적용 사례입니다.",
+      "source": "arXiv",
+      "time": "12/03 20:30"
+    },
+    {
+      "category": "research",
+      "title": "GAPMem: 개인화 LLM 에이전트를 위한 경계 우선·그래프 제약 기반 선호 메모리 형성",
+      "url": "https://arxiv.org/abs/2612.05422",
+      "summary": "에이전트가 기억하는 사용자 선호를 근거·적용 조건·충돌 관계와 함께 그래프로 관리하는 메모리 설계입니다. 저자도 소규모 탐색 연구라 밝힌 만큼, 그래프 기반 에이전트 메모리 아이디어 참고용으로 보면 좋습니다.",
+      "source": "arXiv",
+      "time": "12/03 19:25"
+    }
+  ]
+}
