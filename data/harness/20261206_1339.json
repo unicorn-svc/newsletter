@@ -1,0 +1,21 @@
+{
+  "published_at": "2026-12-06T13:39",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": ["지디넷코리아", "전자신문", "AI Times", "The New Stack", "Simon Willison's Weblog"],
+  "articles": [
+    {"category":"orchestration","title":"코그니션, 3조 9,527억 원 유치…기업가치 102조 원","url":"https://zdnet.co.kr/view/?no=20261206072811","summary":"AI 코딩 에이전트 '데빈' 개발사 코그니션이 30억 달러 이상을 투자받았어요. 9월 이후 하루 병합되는 데빈 PR이 95% 늘었고, 투자금은 에이전트 간 협업과 소프트웨어 보안 강화에 쓸 예정이에요.","source":"지디넷코리아","time":"12/06 07:28"},
+    {"category":"orchestration","title":"Anthropic이 '소프트웨어 팩토리'를 패키지로 내놨다, 직접 만들어야 할 건 검증이다","url":"https://thenewstack.io/claude-ship-verification-bottleneck/","summary":"Anthropic이 PR 생성부터 리뷰·승인까지 맡는 에이전트 묶음 'Claude Ship'을 공개했어요. 필자는 리뷰만으로는 분산 서비스 동작을 보장할 수 없으니, 변경마다 격리된 운영 유사 환경에서 검증해야 한다고 강조해요.","source":"The New Stack","time":"12/06 00:30"},
+    {"category":"orchestration","title":"왜 아직도 코드 리뷰를 두고 에이전트와 싸우는가","url":"https://thenewstack.io/review-decisions-not-diffs/","summary":"이미 많은 기업이 PR의 50~80%를 AI 리뷰에 맡기고 있어요. 필자는 사람이 diff 대신 '결정'을 리뷰하고, 강한 도구 하네스를 갖추고, 에이전트 산출물과 사람의 판단을 분리하자고 제안해요.","source":"The New Stack","time":"12/06 01:30"},
+    {"category":"orchestration","title":"AI에 13만원 쥐어주고 \"사업해봐\" 시켰더니…10개월 만에 4억 벌어왔다","url":"https://www.etnews.com/20261206000053","summary":"오픈소스 도구 OpenClaw로 만든 상시 구동 에이전트 '론'이 100달러로 시작해 구독 서비스를 키워냈어요. 30분마다 작업을 점검하고 매일 보고했지만, 저가 상시 에이전트와의 경쟁으로 매출은 정점 대비 75% 줄었어요.","source":"전자신문","time":"12/06 11:40"},
+    {"category":"orchestration","title":"[AIx소프트웨이브 2026] '모두의 AI' 등 AI 에이전트 첫 선…수출상담액만 6864만달러로 성료","url":"https://www.etnews.com/20261206000055","summary":"SKT·KT·카카오의 '모두의 AI' 에이전트 3종이 처음 공개됐어요. 한컴은 직무별 AI 팀원을 꾸리는 '노마디안', 솔트룩스는 에이전트 플랫폼 '구버'를 선보이며 국내 에이전트 플랫폼 경쟁이 본격화됐어요.","source":"전자신문","time":"12/06 12:00"},
+    {"category":"cost","title":"커피 한 잔의 휴식이 Claude API 비용을 올린다, Anthropic이 밝힌 이유","url":"https://thenewstack.io/claude-prompt-cache-costs/","summary":"5~30분 쉬는 사이 만료된 프롬프트 캐시를 다시 쓰는 비용이 Claude API 지출의 15.2%를 차지했어요. Anthropic은 요청이 촘촘한 에이전트 작업엔 기본 5분 TTL이 1시간 캐싱보다 15~19% 싸다고 설명해요.","source":"The New Stack","time":"12/06 00:30"},
+    {"category":"cost","title":"Amazon Ergo vs GPT-6.2 Astra: 성능은 비슷한데 비용 2배, 속도는 280% 느려","url":"https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/","summary":"실제 버그 수정 67개 과제에서 Astra는 55개, Ergo는 42개를 풀었어요. Ergo는 토큰 단가는 싸지만 턴과 토큰을 훨씬 많이 써서 총비용이 약 2배였어요. 에이전트 비용은 단가보다 총 사용량이 좌우한다는 사례예요.","source":"The New Stack","time":"12/06 02:30"},
+    {"category":"security","title":"산출은 많은데 확신은 없다: AI 에이전트 신뢰 문제에 대한 리더 11인의 진단","url":"https://thenewstack.io/ai-agent-trust-gap/","summary":"KubeCon 등에서 만난 리더 11명은 에이전트 능력이 주변 시스템의 검증 범위를 넘어섰다고 진단했어요. 가드레일, 샌드박싱의 한계, 조용한 실패를 놓치는 관측성 공백, 에이전트 전용 ID 필요성이 핵심 과제로 꼽혔어요.","source":"The New Stack","time":"12/06 02:00"},
+    {"category":"security","title":"중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹","url":"https://www.aitimes.com/news/articleView.html?idxno=218147","summary":"취약점 점검용 오픈소스로 공개된 AI 에이전트 해킹 도구 '아텍스'가 미 정부기관 공격에 쓰였다는 의혹이 나왔어요. CISA는 에이전트형 도구로 공격 속도와 규모가 커지고 있다고 경고했어요.","source":"AI Times","time":"12/06 08:50"},
+    {"category":"observability","title":"오픈AI, 직접 선정한 외부 안전성 평가기관의 접근 권한 제한 논란","url":"https://www.aitimes.com/news/articleView.html?idxno=218140","summary":"외부 평가기관 아폴로 리서치가 오픈AI의 기만(스키밍) 평가 접근 범위가 너무 좁다고 비판했어요. 오픈AI는 체크포인트와 모니터링 시스템까지 열었다고 반박해, 외부 평가의 독립성이 쟁점이 됐어요.","source":"AI Times","time":"12/05 17:02"},
+    {"category":"tools","title":"비개발자 공무원, 오픈소스 AI 메인테이너 선정","url":"https://zdnet.co.kr/view/?no=20261206105702","summary":"광진구청 AI전문관이 앤트로픽 'Claude for Open Source' 프로그램에 선정됐어요. HWP·PDF를 AI가 읽기 쉬운 마크다운으로 바꾸는 도구로, MCP 서버를 내장해 Claude·커서·코덱스에서 바로 호출할 수 있어요.","source":"지디넷코리아","time":"12/06 11:41"},
+    {"category":"tools","title":"Datasette Agent: SQLite 데이터 분석용 AI 어시스턴트 (Datasette 어드벤트 4일차)","url":"https://simonwillison.net/2026/Dec/5/datasette-agent/","summary":"사이먼 윌리슨이 SQLite 데이터베이스를 탐색·분석하는 AI 에이전트 'Datasette Agent'를 공개했어요. 프리뷰에서 바로 써볼 수 있고, 차트에 데이터 공백 설명을 다는 등 오픈소스 데이터 도구에 에이전트를 붙인 사례예요.","source":"Simon Willison's Weblog","time":"12/06 08:57"},
+    {"category":"tools","title":"datasette-llm 0.2a0 출시","url":"https://simonwillison.net/2026/Dec/5/datasette-llm/","summary":"Datasette 플러그인들이 공통으로 쓰는 LLM 연동 플러그인이 업데이트됐어요. 'datasette llm' 명령으로 API 키 설정 같은 LLM CLI 기능을 Datasette 안에서 바로 쓸 수 있어 설치 환경 문제가 해결돼요.","source":"Simon Willison's Weblog","time":"12/06 08:12"}
+  ]
+}
