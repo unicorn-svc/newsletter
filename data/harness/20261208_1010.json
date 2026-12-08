@@ -1,0 +1,19 @@
+{
+  "published_at": "2026-12-08T10:10",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": ["AI Times", "지디넷코리아", "요즘IT", "Simon Willison's Weblog", "The New Stack"],
+  "articles": [
+    {"category": "orchestration", "title": "기존 업무 시스템 그대로 AI 도입…한컴, '에이전틱 OS' 베타 출시", "url": "https://zdnet.co.kr/view/?no=20261208091943", "summary": "한컴이 그룹웨어·전자결재·ERP 같은 기존 시스템을 그대로 두고 AI 에이전트를 연결하는 '에이전틱 OS' 베타를 내놨어요. 되돌릴 수 없는 작업은 사람이 승인하고, 모든 실행 이력은 감사 기록으로 남아요.", "source": "지디넷코리아", "time": "12/08 09:20"},
+    {"category": "cost", "title": "구글, AI 에이전트 토큰 낭비 잡는 탐지 기능 공개", "url": "https://zdnet.co.kr/view/?no=20261207222917", "summary": "구글이 에이전트가 쓸모없는 출력에 토큰을 낭비하는 세션을 찾아내는 '토큰 오남용 탐지기'를 공개했어요. 통계로 먼저 거르고 제미나이가 다시 검토하는 2단계 방식으로 탐지율을 29%에서 76%로 높였고, ADK 2.1.0부터 기본 적용돼요.", "source": "지디넷코리아", "time": "12/07 22:29"},
+    {"category": "observability", "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러", "url": "https://www.aitimes.com/news/articleView.html?idxno=218190", "summary": "아티피셜 애널리시스의 코딩 에이전트 지수 v2.1에서 오픈AI·앤트로픽 모델에 작업을 나눠 맡기는 깃허브 코파일럿 퓨전이 60점으로 1위를 했어요. 작업당 비용은 약 4.13달러로, 오퍼스 5.5 기반 클로드 코드 구성의 3분의 1 수준이에요.", "source": "AI Times", "time": "12/07 16:20"},
+    {"category": "observability", "title": "FDE 일 95개를 AI에 맡겼더니 15개만 해결했다", "url": "https://yozm.wishket.com/magazine/detail/4073/", "summary": "실제 기업 납품 프로젝트로 만든 95개 과제(FDE-Gym)에 최신 에이전트를 돌려 보니 최고 모델도 15개만 해결했어요. 막힌 곳은 코드가 아니라 고객이 말하지 않은 규칙 찾기, 알아낸 것 반영하기, 누구에게 물을지 정하기였어요.", "source": "요즘IT", "time": "12/08 09:00"},
+    {"category": "security", "title": "Devin은 이제 코딩 에이전트에 그치지 않는다 — 소프트웨어 해킹까지 한다", "url": "https://thenewstack.io/cognition-devin-red-teaming/", "summary": "Cognition이 'Devin Red Teaming'을 내놨어요. 여러 자율 에이전트가 승인된 환경에서 실제 서비스를 침투 테스트하고, 찾은 취약점을 소스 코드까지 추적해 수정 PR을 올려요. 보안 연구원이 과정을 감독하고 재현 영상도 함께 제공돼요.", "source": "The New Stack", "time": "12/08 06:27"},
+    {"category": "security", "title": "AI 에이전트 경쟁 새 기준은 보안…페르소나AI 기술력 '시선'", "url": "https://zdnet.co.kr/view/?no=20261207152716", "summary": "에이전트의 오류는 오답에 그치지 않고 데이터 유출이나 시스템 장애로 번질 수 있어, 보안과 실행 안정성이 새 경쟁 기준이 되고 있어요. 페르소나AI는 2024년부터 하네스·루프 엔지니어링과 검증 게이트를 적용해 왔다고 밝혔어요.", "source": "지디넷코리아", "time": "12/07 15:27"},
+    {"category": "security", "title": "AI에게 내 계좌 맡길 수 있나…에이전틱 금융 넘어야 하는 '신뢰의 벽'", "url": "https://zdnet.co.kr/view/?no=20261207103728", "summary": "AI가 사용자 대신 거래하는 에이전틱 금융에는 인증정보 유출 같은 보안 위험이 따라요. 전문가들은 권한 통제를 모델 바깥에 둬야 한다고 강조해요. 1월부터 단계적 샌드박스가 시작되고, 에이전트 신원 확인(KYA)이 핵심이 될 전망이에요.", "source": "지디넷코리아", "time": "12/07 15:06"},
+    {"category": "infra", "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체", "url": "https://www.aitimes.com/news/articleView.html?idxno=218178", "summary": "AI가 만드는 코드가 늘면서 앤트로픽의 하루 코드 병합이 약 2,500건에서 3만 건 넘게 늘었어요. 그래서 핵심 저장소의 깃을 자체 시스템 '사이온'으로 바꿨는데, 기존 미러링 인프라보다 CPU·메모리를 약 200분의 1만 써요.", "source": "AI Times", "time": "12/07 13:03"},
+    {"category": "infra", "title": "AI 에이전트 시대 주도권 잡는다…AWS가 이끄는 생태계 대전환", "url": "https://zdnet.co.kr/view/?no=20261207134122", "summary": "AWS가 리인벤트 2026에서 AI 에이전트 중심 전략을 발표했어요. 베드록에서 오픈AI 협력을 넓히고 'AWS 컨텍스트'를 출시했으며, 에이전트 검증·보안 도구도 확대했어요. 데이터센터 구축 기간은 30개월에서 12개월로 줄였어요.", "source": "지디넷코리아", "time": "12/07 15:10"},
+    {"category": "tools", "title": "추론 표시와 OpenAI 엔드포인트 지원, Datasette 연동을 갖춘 LLM CLI 도구 (Datasette 어드벤트 7일차)", "url": "https://simonwillison.net/2026/Dec/7/llm/", "summary": "사이먼 윌리슨이 LLM CLI 0.32를 영상으로 소개했어요. 모델의 추론 토큰을 회색 글씨로 보여 주고 기록하며, 명령 하나로 OpenAI 호환 API 어디든 연결할 수 있어요. 로컬 Qwen 데모와 Datasette의 용도별 모델 관리 화면도 담겼어요.", "source": "Simon Willison's Weblog", "time": "12/08 08:57"},
+    {"category": "tools", "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시", "url": "https://www.aitimes.com/news/articleView.html?idxno=218175", "summary": "이스트소프트가 12월 14일 PC·웹용 설치형 AI 에이전트 '알비서' 베타를 내놔요. 이미 쓰는 AI 서비스를 연결하면 내장 브라우저를 움직여 조사·문서 작성·예약을 도와주고, 결제는 사용자가 최종 확인해요.", "source": "AI Times", "time": "12/07 12:11"}
+  ]
+}
