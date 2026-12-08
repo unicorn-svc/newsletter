@@ -51,6 +51,12 @@
       "emoji": "📌",
       "label": "기타",
       "color": "#9333ea"
+    },
+    {
+      "id": "mobility",
+      "emoji": "🚚",
+      "label": "자율주행·배송로봇",
+      "color": "#0d9488"
     }
   ]
 }
