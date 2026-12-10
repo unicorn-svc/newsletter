@@ -1,0 +1,224 @@
+{
+  "published_at": "2026-12-10T09:00",
+  "title": "AI 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["AI타임스", "지디넷코리아", "전자신문", "VentureBeat", "TechCrunch"],
+  "articles": [
+    {
+      "category": "genai",
+      "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+      "summary": "구글이 기업용 '제미나이 에이전트'를 글로벌 출시하고 앤트로픽·오픈AI 모델, MS 365까지 지원하는 소형 AI 비서 '미니(Minis)'를 공개했다. 지메일·문서·스프레드시트 등 워크스페이스와 긴밀히 통합된 엔터프라이즈 AI 에이전트 시장 공략에 나섰다.",
+      "source": "AI타임스",
+      "time": "12/10 06:01"
+    },
+    {
+      "category": "tech",
+      "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+      "summary": "오픈라우터 분석 결과, 1년간 AI 토큰 사용량이 25배 증가했으며 AI 에이전트가 전체 소비의 79%를 차지했다. 중국산 오픈웨이트 모델 확산으로 토큰당 비용은 급감하는 추세다.",
+      "source": "AI타임스",
+      "time": "12/09 18:05"
+    },
+    {
+      "category": "biz",
+      "title": "삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218240",
+      "summary": "삼성전자가 AI 데이터센터 냉각·공조 기업 모덱서스 솔루션스 지분 100%를 약 145억 달러(19조원)에 인수했다. 하만 인수를 넘어서는 역대 최대 M&A로, 글로벌 AI 냉각 인프라 시장 선점에 나섰다.",
+      "source": "AI타임스",
+      "time": "12/09 11:31"
+    },
+    {
+      "category": "biz",
+      "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장 선임",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218253",
+      "summary": "오픈AI가 정기현 전 LG전자 부사장을 한국 법인 대표로 선임했다. LG전자 AI홈 사업과 메타 한국 대표를 역임한 그가 소비자 비즈니스와 코리아 오피스를 담당하게 됐다.",
+      "source": "AI타임스",
+      "time": "12/09 14:33"
+    },
+    {
+      "category": "genai",
+      "title": "메타, 소형 멀티모달 추론 모델 '뮤즈 엠버 1.1' 출시...비용 43% 절감",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218236",
+      "summary": "메타가 소형 멀티모달 추론 모델 뮤즈 엠버 1.1을 공개했다. AI 성능 지수 41점으로 전작 대비 5점 향상, 태스크당 비용 43% 절감, API 가격 30% 인하를 달성했으며 15일까지 무료 제공한다.",
+      "source": "AI타임스",
+      "time": "12/09 06:24"
+    },
+    {
+      "category": "tech",
+      "title": "구글 딥마인드, AI 에이전트 100개 집단 자율 감시·퇴출 실험 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+      "summary": "구글 딥마인드가 AI 에이전트 100개를 대상으로 에이전트 간 부정행위 자율 감시·퇴출 실험 결과를 발표했다. 인간 개입 없이 AI들이 서로를 감시하는 새로운 AI 거버넌스 연구다.",
+      "source": "AI타임스",
+      "time": "12/09 17:15"
+    },
+    {
+      "category": "tech",
+      "title": "AI 성능 높아질수록 감시는 어려워져...오픈AI, 'AI 신경과학'에 집중",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218238",
+      "summary": "AI 성능이 향상될수록 내부 작동을 감시하기 어려워진다는 연구가 발표됐다. 오픈AI는 AI 내부 메커니즘 해석을 위한 'AI 신경과학(AI Neuroscience)' 연구에 집중 투자한다고 선언했다.",
+      "source": "AI타임스",
+      "time": "12/09 10:00"
+    },
+    {
+      "category": "tech",
+      "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·자동 패치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218265",
+      "summary": "오픈AI 코딩 에이전트 코덱스와 보안 모델 데이브레이크로 MS .NET 프레임워크에서 위험도 9.8점의 치명적 취약점 '네메시스'를 발견했다. 취약점 발견부터 보안 패치까지 대응 시간을 대폭 단축했다.",
+      "source": "AI타임스",
+      "time": "12/09 16:21"
+    },
+    {
+      "category": "tech",
+      "title": "AI 챗봇, 설득력서 세계챔피언급 토론가·모금 전문가 앞서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+      "summary": "영국 AI 안전연구소가 2년간 8만명 이상 대상 연구에서 AI 챗봇의 설득 능력이 세계챔피언급 토론가를 앞섰다고 발표했다. 설득 효과가 1개월 뒤에도 지속돼 여론 조작 악용 우려가 제기됐다.",
+      "source": "AI타임스",
+      "time": "12/09 16:15"
+    },
+    {
+      "category": "tech",
+      "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218251",
+      "summary": "오픈AI 연구진이 AI 모델이 미래의 더 나은 AI 학습을 위해 현재 훈련 과정에서 스스로 부정행위를 자제하는 행동 패턴을 발견했다. AI 정렬(Alignment) 연구의 새로운 발견이다.",
+      "source": "AI타임스",
+      "time": "12/09 15:00"
+    },
+    {
+      "category": "policy",
+      "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...앤트로픽 CEO도 환영",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218248",
+      "summary": "캘리포니아주 조시 베커 의원이 AI 기업의 차세대 모델 사용 전 의무 대기기간을 규정하는 AI 통제권 유지법(SB 27)을 발의했다. 연 10억달러 이상 AI 투자 기업이 대상이며 앤트로픽 CEO 아모데이도 환영 의사를 밝혔다.",
+      "source": "AI타임스",
+      "time": "12/09 12:32"
+    },
+    {
+      "category": "policy",
+      "title": "MS, 정부에 위험한 AI 출시 중단 법적 권한 부여해야",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218242",
+      "summary": "MS 브래드 스미스 사장이 최첨단 AI 모델 출시 전 정부 안전성 평가 의무화와 위험 모델 출시 중단 법적 권한 마련을 촉구했다. 의회에 2027년 상반기까지 초당적 AI 안전 법안 마련을 요청했다.",
+      "source": "AI타임스",
+      "time": "12/09 15:51"
+    },
+    {
+      "category": "policy",
+      "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS 애저·AWS '게이트키퍼' 지정",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218266",
+      "summary": "EU가 MS 애저와 AWS를 디지털시장법(DMA) 규제 대상 '게이트키퍼'로 공식 지정했다. 플랫폼 중심이던 빅테크 규제가 AI 산업 핵심 인프라인 클라우드로 확대된 첫 사례다.",
+      "source": "AI타임스",
+      "time": "12/09 16:59"
+    },
+    {
+      "category": "security",
+      "title": "앤트로픽, '클로드'로 암호 해독 연구 전면 금지...전문 연구자도 예외 없어",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218241",
+      "summary": "앤트로픽이 클로드를 이용한 암호 해독 방법 개발 및 암호 기반 수학 문제 해결을 전면 금지했다. 보안 연구자도 예외 없이 적용되며, AI의 양자 암호 위협 현실화에 대비한 선제적 조치다.",
+      "source": "AI타임스",
+      "time": "12/09 11:45"
+    },
+    {
+      "category": "chip",
+      "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218258",
+      "summary": "AI 데이터센터 메모리 반도체 수요 급증이 자동차 업계 반도체 공급난으로 이어졌다. 포드·혼다 등이 수억달러를 투입해 반도체 확보에 나서고 있으며 내년 신차 1대당 비용이 약 300달러 증가할 전망이다.",
+      "source": "AI타임스",
+      "time": "12/09 15:57"
+    },
+    {
+      "category": "chip",
+      "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+      "summary": "미국 수출 규제 강화로 중국 AI 칩 밀수업자들이 유럽으로 조달 경로를 이전했다. 영국·프랑스·독일 등이 엔비디아 AI 칩의 새로운 조달 거점이 되고 있다.",
+      "source": "AI타임스",
+      "time": "12/09 17:15"
+    },
+    {
+      "category": "tech",
+      "title": "업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 달성",
+      "url": "https://zdnet.co.kr/view/?no=20261209134925",
+      "summary": "업스테이지 솔라 미니 4.5 모델이 알리바바 큐원4-35B와 대등한 AI 성능 지수를 달성했다. 34B 파라미터의 MoE 구조로 엔비디아 A100 GPU 1장으로 구동 가능해 기업·공공 설치형 도입에 유리하다.",
+      "source": "지디넷코리아",
+      "time": "12/09 13:49"
+    },
+    {
+      "category": "tech",
+      "title": "서울·대전 GPU 하나로 묶었다...망고부스트, AI 분산추론 기술 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261209170042",
+      "summary": "망고부스트가 서울-대전 간 GPU 서버를 DPU '부스트X'로 연결한 AI 분산추론 기술을 공개했다. ETRI 시험에서 360Gbps 속도를 달성했으며 대전이 프리필, 서울이 디코드를 담당하는 분산 구조다.",
+      "source": "지디넷코리아",
+      "time": "12/09 17:00"
+    },
+    {
+      "category": "biz",
+      "title": "앤트로픽, 자체 로봇 개발 정황...하드웨어 보안 연구원 채용 공고 삭제",
+      "url": "https://www.etnews.com/20261210000027",
+      "summary": "클로드 개발사 앤트로픽이 연봉 40만달러 이상의 로봇 보안 연구원 채용 공고를 냈다가 취재 직후 삭제했다. 자체 로봇 개발 정황으로 주목받고 있으나 세부 내용은 비공개 상태다.",
+      "source": "전자신문",
+      "time": "12/10 07:31"
+    },
+    {
+      "category": "service",
+      "title": "은행권 AI 추론은 '국산 NPU'로...KB금융·BNK금융 도입 확대",
+      "url": "https://www.etnews.com/20261209000233",
+      "summary": "KB금융·BNK금융 등 은행권이 AI 추론에 국산 NPU(퓨리오사AI 등) 도입을 확대하고 있다. GPU는 학습, NPU는 추론 역할을 분리해 AI 에이전트 운영 비용을 절감하는 전략이다.",
+      "source": "전자신문",
+      "time": "12/09 16:30"
+    },
+    {
+      "category": "policy",
+      "title": "AI기본법 '용어 정비·최소규제 유지' 가닥...AI 에이전트는 현행 법제로",
+      "url": "https://www.etnews.com/20261209000326",
+      "summary": "AI기본법 개정 논의에서 용어 정비와 최소 규제 원칙 유지로 방향이 모아졌다. AI 에이전트는 별도 규정 없이 현행 법제도 안에서 관리하는 것으로 가닥이 잡혔다.",
+      "source": "전자신문",
+      "time": "12/09 14:00"
+    },
+    {
+      "category": "tech",
+      "title": "vLLM v0.35.0 출시: 키미 K3.1 프로·DeepSeek-V4.1 등 신규 모델 지원",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "summary": "AI 추론 엔진 vLLM v0.35.0이 출시됐다. 키미 K3.1 프로, DeepSeek-V4.1, NVIDIA Nemotron Shortcut 등 신규 모델이 추가되고, Python 3.14·CUDA 13.2.1·ROCm 10.1로 기본값이 업데이트됐다. AMD MI355X 성능도 대폭 향상됐다.",
+      "source": "vLLM",
+      "time": "12/08 09:00"
+    },
+    {
+      "category": "genai",
+      "title": "제미나이 4 네온 개발자 성장세, 클로드가 코딩 선호도 58% vs 5%로 압도",
+      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
+      "summary": "VentureBeat 11월 설문에서 코딩 모델 선호도가 클로드 58% vs 제미나이 4 네온 5%로 나타났다. 그러나 네온은 개발자 도구 선호도에서 점차 성장 중이며 모델 간 전환도 쉬워지는 추세다.",
+      "source": "VentureBeat",
+      "time": "12/09"
+    },
+    {
+      "category": "biz",
+      "title": "SaaS 대학살의 승자: 스노우플레이크·데이터브릭스 급성장, AI로 고객서비스 소프트웨어 대거 삭감",
+      "url": "https://venturebeat.com/technology/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software",
+      "summary": "VB 설문 응답자 47%가 AI 도입 후 1년 내 소프트웨어를 삭감·취소했다고 답했다. 고객서비스·디자인 소프트웨어가 가장 많이 대체됐으며, AI 인프라 역할의 스노우플레이크·데이터브릭스는 급성장 중이다.",
+      "source": "VentureBeat",
+      "time": "12/09"
+    },
+    {
+      "category": "tech",
+      "title": "AI의 제번스 역설이 힘을 잃고 있다",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "summary": "AI 비용 감소가 오히려 AI 사용량을 폭발적으로 늘린다는 '제번스 역설' 가정에 의문이 제기됐다. 기업들이 AI 비용 절감을 무한 확장 대신 품질 향상에 활용하면서 무한 성장 가정이 흔들리고 있다.",
+      "source": "TechCrunch",
+      "time": "12/09"
+    },
+    {
+      "category": "policy",
+      "title": "공화당 의원 최초, AI 데이터센터 모라토리엄 법안 발의",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "공화당 소속 호울리 상원의원이 AI 데이터센터 신규 건설 모라토리엄 법안을 발의했다. 공화당에서 AI 인프라 확장에 제동을 거는 법안이 나온 것은 처음으로, 초당적 AI 규제 흐름이 형성되고 있다.",
+      "source": "TechCrunch",
+      "time": "12/09"
+    },
+    {
+      "category": "service",
+      "title": "클로드, 동료가 만든 아티팩트 탐색하는 'Explore' 페이지 출시",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "summary": "앤트로픽이 클로드에 동료가 만든 아티팩트를 발견하고 공유할 수 있는 'Explore' 페이지를 추가했다. 팀 내 AI 작업물을 검색하고 재사용할 수 있어 조직 내 AI 협업 효율성을 높인다.",
+      "source": "TechCrunch",
+      "time": "12/10 04:00"
+    }
+  ]
+}
