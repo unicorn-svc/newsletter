@@ -1,0 +1,184 @@
+{
+  "published_at": "2026-12-11T09:13",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["로봇신문", "헬로티", "전자신문", "지디넷코리아", "The Robot Report"],
+  "articles": [
+    {
+      "category": "humanoid",
+      "title": "中 갤봇, '학습 성능' 높인 휴머노이드 로봇 신제품 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50047",
+      "summary": "중국 갤봇이 여러 로봇 몸체에 적응하는 실물 강화학습 알고리즘을 넣은 신제품을 공개했습니다. 복잡한 춤 동작을 맞추는 시간이 수 주에서 10분 이내로 줄었고, 산업용 로봇은 500곳 넘는 현장에서 누적 100만 시간 이상 자율 작업을 했다고 밝혔습니다.",
+      "source": "로봇신문",
+      "time": "12/11 00:37"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 하이퍼핸즈, 두바이서 로봇핸드 신제품 'F1' 출시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50048",
+      "summary": "중국 하이퍼핸즈가 두바이 GITEX에서 줄(텐던)로 움직이는 로봇핸드 F1을 선보였습니다. 사람 손을 본뜬 37자유도에 핀 없는 관절로 정밀도 저하를 줄였고, 100만 회 작동이 가능하며 텐던은 3분 안에 교체할 수 있습니다.",
+      "source": "로봇신문",
+      "time": "12/11 00:34"
+    },
+    {
+      "category": "humanoid",
+      "title": "삼성전자 휴머노이드, 갤럭시 공급망 접목…2030년 자체 수요 3000대 전망",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50046",
+      "summary": "iM증권은 삼성전자가 CES 2027에서 휴머노이드 사업 진출을 공식화하고 연구용·제조용 두 기종을 공개할 것으로 내다봤습니다. 갤럭시 부품 공급망 활용이 차별점이며, 2030년 내부 수요는 3000대로 추산했습니다.",
+      "source": "로봇신문",
+      "time": "12/10 14:03"
+    },
+    {
+      "category": "physical_ai",
+      "title": "블랙 포레스트 랩스, 미믹 로보틱스 인수",
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "summary": "이미지·영상 AI 'FLUX'로 알려진 독일 블랙 포레스트 랩스가 스위스 로봇 스타트업 미믹 로보틱스를 인수했습니다. 미믹은 로봇 사업부로 운영되고 60여 명이 합류하며, 공동 개발한 FLUX-mimic은 이미 아우디 공장 로봇에 쓰이고 있습니다.",
+      "source": "The Robot Report",
+      "time": "12/11 06:46"
+    },
+    {
+      "category": "physical_ai",
+      "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속",
+      "url": "https://www.etnews.com/20261210000175",
+      "summary": "퀄컴이 산업·임베디드 IoT 플랫폼을 앞세워 로보틱스 생태계를 넓히고 있습니다. 로봇이 기기 안에서 바로 AI 연산을 하는 피지컬 AI 시장을 키우려 하며, 국내 대기업·스타트업과의 협업도 늘리고 있습니다.",
+      "source": "전자신문",
+      "time": "12/10 16:00"
+    },
+    {
+      "category": "physical_ai",
+      "title": "[봇규의 헬로BOT] 피지컬 AI발 ‘파워’ 게임 ② | 로봇은 일하고 싶다! AI 인프라는 로봇 시대를 감당할 수 있겠습니까?",
+      "url": "https://www.hellot.net/news/article.html?no=117093",
+      "summary": "AI 데이터센터 전력 수요 급변이 전력망을 불안하게 만들 수 있다는 점을 짚은 기획 기사입니다. 로봇 연산을 외부 서버로 옮기면 통신 지연이 작업 성공률에 영향을 주며, 반도체·배터리·전력설비를 갖춘 한국엔 기회라고 분석합니다.",
+      "source": "헬로티",
+      "time": "12/10 18:00"
+    },
+    {
+      "category": "physical_ai",
+      "title": "로이드케이-비스캣, 피지컬 AI·기업용 AI 플랫폼 연계 기술협력 MOU 체결",
+      "url": "https://www.hellot.net/news/article.html?no=117084",
+      "summary": "로이드케이와 피지컬 AI 기업 비스캣이 기술협력 MOU를 맺었습니다. 기업용 AI 업무 플랫폼과 현장 로봇 운영 기술을 이어 MES·ERP와 로봇 간 데이터 연동을 검토하고, 스마트 제조용 공동 솔루션도 추진합니다.",
+      "source": "헬로티",
+      "time": "12/10 14:48"
+    },
+    {
+      "category": "physical_ai",
+      "title": "모레, AI 인프라 넘어 국방 피지컬 AI로 사업 확장",
+      "url": "https://zdnet.co.kr/view/?no=20261210134231",
+      "summary": "모레가 무인이동체의 자율 운용·협업을 돕는 AI 소프트웨어 'MORIC'으로 국방·공공안전 피지컬 AI 시장에 나섭니다. 무인항공기 기업 프리뉴와 솔루션 개발·사업화 협약을 맺었습니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 13:42"
+    },
+    {
+      "category": "physical_ai",
+      "title": "딥엑스, 'CES 2027'서 피지컬 AI 상용화 성과· 2나노 차세대 칩 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261210093204",
+      "summary": "초저전력 AI 반도체 기업 딥엑스가 내년 1월 CES 2027에서 피지컬 AI 분야 글로벌 상용화 성과와 2나노 공정 기반 차세대 AI 반도체를 선보일 예정입니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 10:58"
+    },
+    {
+      "category": "industrial",
+      "title": "코윈로보틱스, 반도체 Wafer 이송 로봇 사업 본격화",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50055",
+      "summary": "코윈로보틱스가 국내 반도체 제조사 협력사 등록 평가를 마치고 웨이퍼 이송 AMR과 모바일 매니퓰레이터로 반도체 로봇 사업에 본격 나섭니다. 2027년 공급 확대가 목표이며, 중국 유아이봇과도 협력하고 있습니다.",
+      "source": "로봇신문",
+      "time": "12/11 01:18"
+    },
+    {
+      "category": "industrial",
+      "title": "유엔디로보틱스 이철수 대표, ‘2026 신기술실용화 촉진대회’서 은탑산업훈장 수훈",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50054",
+      "summary": "유엔디로보틱스 이철수 대표가 스위칭 마그네틱 기술 상용화와 로봇 툴링 장비 국산화 공로로 은탑산업훈장을 받았습니다. 자동차 라인에서 220kg급 자동 툴체인저 검증을 마쳤고 유럽·북미 진출도 넓히고 있습니다.",
+      "source": "로봇신문",
+      "time": "12/10 23:57"
+    },
+    {
+      "category": "industrial",
+      "title": "빅웨이브로보틱스, 디트로이트 거점으로 美 공략 본격화",
+      "url": "https://zdnet.co.kr/view/?no=20261210144748",
+      "summary": "여러 종류의 로봇을 한곳에서 관제하는 솔루션 기업 빅웨이브로보틱스가 미국 디트로이트를 거점으로 북미 시장 공략에 나섭니다. 한국에서 검증한 피지컬 AI 솔루션으로 로봇 수요가 몰린 지역을 노립니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 15:31"
+    },
+    {
+      "category": "service",
+      "title": "큐렉소 '큐비스-조인트 THA', 서울부민병원서 로봇 인공고관절 수술 100례 달성",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50040",
+      "summary": "큐렉소의 인공고관절 수술로봇이 서울부민병원 도입 약 10개월 만에 100번째 수술을 마쳤습니다. 감염·탈구·재수술 사례가 없었고, 3차원 수술 계획과 실시간 위치 추적 기능이 강점으로 꼽힙니다.",
+      "source": "로봇신문",
+      "time": "12/10 11:03"
+    },
+    {
+      "category": "service",
+      "title": "[영상] 만화 캐릭터 닮은 로봇 집사 등장…\"가격 2600만원\"",
+      "url": "https://zdnet.co.kr/view/?no=20261210101418",
+      "summary": "미국 뉴욕의 튜스데이랩스가 네 가지 기능을 갖춘 가정용 로봇 집사 '복셀 시리즈-1'을 공개했습니다. 만화 캐릭터를 닮은 외형이 눈길을 끌며, 가격은 약 2600만원입니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 10:41"
+    },
+    {
+      "category": "service",
+      "title": "푸두로보틱스 4족보행 로봇, 해발 3860m 중국 빙하 탐사 지원",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50044",
+      "summary": "푸두로보틱스의 4족보행 로봇 '푸두 D5'가 해발 3860m 넘는 중국 고산 빙하 탐사에 투입됐습니다. 장비와 얼음 시료를 나르고 빙하 동굴 내부를 촬영해 연구진의 부담을 덜었습니다.",
+      "source": "로봇신문",
+      "time": "12/10 11:37"
+    },
+    {
+      "category": "mobility",
+      "title": "아마존, 美 텍사스서 4족 보행 배송로봇 실증…라스트마일 자동화 추진",
+      "url": "https://www.hellot.net/news/article.html?no=117071",
+      "summary": "아마존이 텍사스 오스틴에서 4족 보행 배송로봇을 소규모로 시험 운영합니다. 배송 차량에서 집 앞까지 물건을 옮기며 평지는 바퀴로, 계단은 다리로 이동합니다. 아마존이 인수한 스위스 기업 리버가 개발했습니다.",
+      "source": "헬로티",
+      "time": "12/10 12:27"
+    },
+    {
+      "category": "mobility",
+      "title": "올해 드론배송 6550회·총 거리 2만8748km…핵심부품 23종 국산화",
+      "url": "https://zdnet.co.kr/view/?no=20261210092417",
+      "summary": "올해 드론배송은 6550회로 지난해보다 25%, 배송거리는 2만8748km로 49% 늘었습니다. 기술개발로 모터·배터리 등 핵심부품 23종도 국산화했다고 국토교통부가 밝혔습니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 09:24"
+    },
+    {
+      "category": "business",
+      "title": "티로보틱스, 美 ESS 시장서 잇단 대규모 수주…포드에너지향 누적 수주액 약 360억원",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50051",
+      "summary": "티로보틱스가 미국 포드에너지에서 약 133억원 규모 무인지게차를 추가 수주해 누적 수주액이 약 360억원이 됐습니다. 일부 물량은 미국 현지에서 생산해 북미 ESS 공장 자동화 시장을 공략합니다.",
+      "source": "로봇신문",
+      "time": "12/10 16:46"
+    },
+    {
+      "category": "business",
+      "title": "테라다인 로보틱스, 협동로봇 특허 침해로 중국 두봇 제소",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "summary": "테라다인 로보틱스가 중국 협동로봇 기업 두봇과 유럽 유통사들을 유럽 통합특허법원에 제소했습니다. 유니버설 로봇 관련 유럽 특허 2건 침해 주장으로, 8월 JAKA 소송에 이은 올해 두 번째 특허 소송입니다.",
+      "source": "The Robot Report",
+      "time": "12/11 01:27"
+    },
+    {
+      "category": "policy_event",
+      "title": "미국, 중국산 로봇 규제 휴머노이드 넘어 AMR·AGV까지 확대",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50045",
+      "summary": "미국 국방수권법 단일안에 우려국산 지상 로봇의 국방부 구매 금지 조항이 담겼습니다. 대상이 휴머노이드에서 4족보행·AMR·AGV까지 넓어졌고 2027년 12월 시행이 예상돼, 한국이 대체 공급처로 주목받을 수 있습니다.",
+      "source": "로봇신문",
+      "time": "12/10 12:07"
+    },
+    {
+      "category": "policy_event",
+      "title": "KIET “산단 피지컬 AI 공동 학습 시급…데이터 기준 없으면 해외 테스트베드 전락”",
+      "url": "https://www.etnews.com/20261210000497",
+      "summary": "산업연구원은 산업단지 중소·중견기업이 피지컬 AI 로봇을 함께 학습시켜 제조 AI 전환의 돌파구를 열어야 한다고 제언했습니다. 참여 보상과 데이터 소유 기준이 없으면 제조 노하우가 해외 빅테크로 넘어갈 수 있다고 경고했습니다.",
+      "source": "전자신문",
+      "time": "12/10 17:35"
+    },
+    {
+      "category": "policy_event",
+      "title": "KIRIA-경북대, 로봇산업 육성 및 미래혁신인재 양성 업무협약",
+      "url": "https://www.etnews.com/20261211000019",
+      "summary": "한국로봇산업진흥원과 경북대가 업무협약을 맺고 로봇·AI 융합 인재 교육과정을 함께 운영해 취업까지 잇기로 했습니다. 피지컬 AI·휴머노이드·AI팩토리 분야 기술개발과 실증, 사업화도 함께 추진합니다.",
+      "source": "전자신문",
+      "time": "12/11 09:09"
+    }
+  ]
+}
