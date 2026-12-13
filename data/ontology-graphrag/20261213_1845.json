@@ -1,0 +1,72 @@
+{
+  "published_at": "2026-12-13T18:45",
+  "title": "온톨로지와 GraphRAG 뉴스레터",
+  "emoji": "🕸️",
+  "sources": ["지디넷코리아", "AI Times", "HyperFRAME Research", "arXiv"],
+  "articles": [
+    {
+      "category": "case",
+      "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법",
+      "url": "https://zdnet.co.kr/view/?no=20261210182524",
+      "summary": "데이원컴퍼니 'AX FAILURE CON'에서 온톨로지 구축 실패 원인을 공유했어요. 외부 업체에 맡기면 업데이트가 멈추고, 전사 단위로 크게 만들면 유지보수가 버거워진다는 것. 팀 단위로 작게 시작하고 실무자가 직접 지식을 고치는 승인 체계가 핵심이라고 강조했습니다.",
+      "source": "지디넷코리아",
+      "time": "12/10 18:33"
+    },
+    {
+      "category": "ontology",
+      "title": "인핸스, '에이전트OS' GS인증 1등급…공공조달 진출 속도",
+      "url": "https://zdnet.co.kr/view/?no=20261211141524",
+      "summary": "조직의 데이터와 업무 규칙을 온톨로지로 구조화해 AI 에이전트 업무를 돕는 인핸스 '에이전트OS'가 GS인증 1등급을 받았어요. 원가 분석·행정 자동화 등 제조·금융·국방에 적용 중이며, 망분리 환경도 지원해 공공·국방 공급을 늘릴 계획입니다.",
+      "source": "지디넷코리아",
+      "time": "12/11 14:15"
+    },
+    {
+      "category": "ontology",
+      "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+      "summary": "제조 AX에 필요한 구조를 제안한 기고예요. 문서를 VLM으로 구조화하고, 온톨로지로 품목·검사특성·규격 관계를 정의한 뒤, 컨텍스트 그래프로 판단 근거와 예외 승인 이력을 연결하라고 합니다. 하네스 엔지니어링·회귀 테스트와 함께 돌아가는 순환 구조가 핵심이에요.",
+      "source": "AI Times",
+      "time": "12/12 17:01"
+    },
+    {
+      "category": "semantic_layer",
+      "title": "AWS, 기업 지식을 AI 스택의 공유 레이어로 만들다",
+      "url": "https://hyperframeresearch.com/2026/12/10/aws-makes-enterprise-knowledge-a-shared-layer-of-its-ai-stack/",
+      "summary": "정식 출시된 AWS Context를 분석한 글이에요. S3·Aurora·SharePoint·Salesforce 등을 비즈니스 개념과 관계로 엮은 컨텍스트 그래프로 만들고, 에이전트가 MCP로 꺼내 씁니다. 공유 레이어는 중복 작업을 줄이지만 정의 하나가 틀리면 여러 에이전트가 동시에 틀릴 수 있다고 경고해요.",
+      "source": "HyperFRAME Research",
+      "time": "12/11 01:10"
+    },
+    {
+      "category": "research",
+      "title": "화학 분야를 위한 지식-컨텍스트 프로토콜(KCP)",
+      "url": "https://arxiv.org/abs/2612.16751",
+      "summary": "온톨로지를 검색·질의·추론 도구와 묶어 MCP 기반 '카트리지'로 제공하는 KCP를 제안했어요. 어떤 온톨로지 사실을 근거로 썼는지 추적할 수 있고, 화학 문제 440개·모델 9종 평가에서 정확도가 확실히 올랐습니다. 온톨로지+MCP 그라운딩의 좋은 참고 사례예요.",
+      "source": "arXiv",
+      "time": "12/10 22:28"
+    },
+    {
+      "category": "research",
+      "title": "분류체계 기반 합성 학습으로 후보자-직무 검색 성능 향상: ESCO 파인튜닝 연구",
+      "url": "https://arxiv.org/abs/2612.17026",
+      "summary": "유럽 직업·스킬 분류체계 ESCO로 합성 학습쌍 10만 건을 만들어 임베딩 모델을 파인튜닝했어요. 벡터 검색 결과를 LLM 심사위원 5명이 평가한 결과 상위 20건 관련도가 기존보다 높았습니다. 분류체계·온톨로지로 검색 품질을 끌어올리는 실무형 사례예요.",
+      "source": "arXiv",
+      "time": "12/11 01:17"
+    },
+    {
+      "category": "research",
+      "title": "TGSA: LLM을 활용한 텍스트 속성 그래프의 위상 기반 제로샷 노드 분류",
+      "url": "https://arxiv.org/abs/2612.16821",
+      "summary": "레이블 없이 LLM으로 그래프 노드를 분류하는 방법이에요. 클래스마다 여러 프로토타입을 만들고 그래프 구조로 레이블 의미를 다듬습니다. 지식그래프 구축 시 엔티티 자동 분류·타이핑에 응용할 수 있어요.",
+      "source": "arXiv",
+      "time": "12/10 23:22"
+    },
+    {
+      "category": "research",
+      "title": "DL-Lite에서 일관성 갱신 의미론 하의 Horn 포함 관계를 이용한 계획(확장판)",
+      "url": "https://arxiv.org/abs/2612.17000",
+      "summary": "에이전트가 행동하면서 DL-Lite 온톨로지를 갱신할 때 생기는 모호성을 우선순위 기반 갱신 의미론으로 해결하고, 이를 PDDL로 다항 시간 변환하는 방법을 제시했어요. 온톨로지 기반 에이전트의 상태 관리를 뒷받침하는 이론 연구입니다.",
+      "source": "arXiv",
+      "time": "12/11 01:06"
+    }
+  ]
+}
