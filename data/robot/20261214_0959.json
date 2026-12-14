@@ -1,0 +1,160 @@
+{
+  "published_at": "2026-12-14T09:59",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["로봇신문", "헬로티"],
+  "articles": [
+    {
+      "category": "humanoid",
+      "title": "佛 완더크래프트 산업용 휴머노이드 로봇 '캘빈', 2시간 연속 작업서 화물 2톤 운반",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50064",
+      "summary": "프랑스 완더크래프트의 산업용 휴머노이드 '캘빈'이 120분 동안 한 번도 실패하지 않고 화물 2톤을 옮겼습니다. 적재 위치 오차는 1cm 미만으로, 반짝 성능보다 오래 일해도 흔들리지 않는 신뢰성을 보여줬습니다.",
+      "source": "로봇신문",
+      "time": "12/13 21:40"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 '로봇 두뇌' 인력난에...2년차 연봉 천정부지",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50067",
+      "summary": "중국에서 휴머노이드의 '두뇌'인 AI 알고리즘 인재 쟁탈전이 벌어져, 2년차 연구원 연봉이 300만 위안을 넘는 사례까지 나왔습니다. 반면 유니트리 휴머노이드 평균 가격은 크게 내려갔습니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:09"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 주하이 에어쇼서 군사용 휴머노이드 로봇 공개…실전 배치까지는 상당한 시간 필요",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50082",
+      "summary": "중국 노린코가 주하이 에어쇼에서 군사용 휴머노이드를 공개했습니다. 다만 높은 비용, 짧은 배터리, 데이터 부족 탓에 실전 배치는 멀었고 당분간은 비전투 분야 활용이 현실적이라는 평가입니다.",
+      "source": "로봇신문",
+      "time": "12/13 23:47"
+    },
+    {
+      "category": "physical_ai",
+      "title": "美 아마존, 로봇 파운데이션 모델 'FAR-1' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50068",
+      "summary": "아마존이 620억 파라미터 규모의 로봇 파운데이션 모델 'FAR-1'을 공개했습니다. 시각 인식과 공간 이해를 하나로 묶은 모델로, 물류 로봇 약 500대에 이미 적용했고 내년엔 10배로 늘릴 계획입니다.",
+      "source": "로봇신문",
+      "time": "12/13 21:59"
+    },
+    {
+      "category": "physical_ai",
+      "title": "美 리플렉션 로보틱스, 정밀 제조용 로봇 파운데이션 모델 'RM-1' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50081",
+      "summary": "엔비디아·메타 출신이 세운 리플렉션 로보틱스가 정밀 조립용 파운데이션 모델 'RM-1'을 내놓고 1200만 달러 시드 투자를 받았습니다. 사람이 한 번 시범을 보이면 로봇이 따라 배우는 방식입니다.",
+      "source": "로봇신문",
+      "time": "12/13 23:37"
+    },
+    {
+      "category": "physical_ai",
+      "title": "日 후지쯔, 다중 로봇 통합 운영하는 '피지컬 AI 플랫폼' 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50088",
+      "summary": "후지쯔가 '고즈치 피지컬 OS' V1.0을 개발했습니다. 제조사가 서로 다른 로봇 여러 대를 한 시스템에서 관리하고, 사람과 안전하게 협업하도록 공간 지능과 다중 로봇 협조 제어를 담았습니다.",
+      "source": "로봇신문",
+      "time": "12/14 08:58"
+    },
+    {
+      "category": "physical_ai",
+      "title": "[헬로즈업] \"휴머노이드 쇼는 끝났다\"… 2027년 스마트팩토리 바꿀 '피지컬 AI' 5대 실전 경로",
+      "url": "https://www.hellot.net/news/article.html?no=117122",
+      "summary": "제조 현장의 관심이 휴머노이드 시연에서 협동로봇+AMR 결합, 자연어 에이전틱 AI, 촉각 센싱 같은 실전형 피지컬 AI로 옮겨가고 있다는 분석입니다. UR 생태계 파트너의 75%가 이미 피지컬 AI를 상용화했습니다.",
+      "source": "헬로티",
+      "time": "12/13 20:49"
+    },
+    {
+      "category": "industrial",
+      "title": "일본 유통 기업 '이온', 텔레이그지스턴스와 제휴해 '리퀴드 오토메이션' 추진",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50071",
+      "summary": "일본 이온의 물류 자회사가 텔레이그지스턴스와 손잡고 물류센터 자동화에 나섭니다. 로봇을 고정 설비가 아니라 물동량에 따라 옮겨 쓰는 '리퀴드 오토메이션' 방식으로 신규·기존 센터에 모두 적용합니다.",
+      "source": "로봇신문",
+      "time": "12/13 21:56"
+    },
+    {
+      "category": "industrial",
+      "title": "美 노블 머신즈, 차세대 산업현장용 범용 로봇 '모비' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50076",
+      "summary": "노블 머신즈가 건설·물류·제조 현장에서 쓰는 범용 로봇 '모비'를 공개했습니다. 현장에서 스스로 배우는 개방형 플랫폼을 내세웠고, 첫 출하는 2027년 2분기 예정입니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:50"
+    },
+    {
+      "category": "industrial",
+      "title": "덴마크 알로그, 오토스토어 포트와 연계 24시간 자동 피킹 코봇팔 선봬",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50078",
+      "summary": "덴마크 알로그가 AI 비전, 자동 툴 교체, 협동로봇팔을 합친 피킹 플랫폼을 선보였습니다. 오토스토어 창고의 포트를 24시간 무인으로 돌아가는 피킹 스테이션으로 바꿔줍니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:59"
+    },
+    {
+      "category": "industrial",
+      "title": "ARM연구소, 美 방위산업 리쇼어링 노력에 로봇·피지컬AI 도입",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50079",
+      "summary": "미국 ARM연구소가 약 9000만 달러를 들여 국방부 직영 군수공장 현대화 프로젝트 10건을 지원합니다. 앞으로 2년간 12개 생산 현장에 로봇과 피지컬 AI를 들이고 인력도 함께 키웁니다.",
+      "source": "로봇신문",
+      "time": "12/13 23:15"
+    },
+    {
+      "category": "service",
+      "title": "中 저장대-홍콩성시대, 먹을 수 있는 자율구동 로봇 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50066",
+      "summary": "중국 연구팀이 쿠키 골격과 젤라틴 막으로 스스로 움직이는 '먹을 수 있는 로봇'을 만들었습니다. 재난 현장에서 이동한 뒤 비상식량으로도 쓸 수 있으며, 연구 결과는 네이처 커뮤니케이션즈에 실렸습니다.",
+      "source": "로봇신문",
+      "time": "12/13 21:48"
+    },
+    {
+      "category": "service",
+      "title": "美 AMC 로보틱스, CES 2027서 바퀴형 4족보행 로봇·AI 로봇팔 선보인다",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50084",
+      "summary": "AMC 로보틱스가 CES 2027에서 점검·보안용 바퀴형 4족보행 로봇 '카이로'와 AI 로봇팔 '노바암'을 공개합니다. 카이로는 2027년 1분기 상용 판매가 목표입니다.",
+      "source": "로봇신문",
+      "time": "12/14 00:18"
+    },
+    {
+      "category": "mobility",
+      "title": "美 텐서, 베트남 빈패스트 공장서 엔비디아 기반 자율차 생산개시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50075",
+      "summary": "피지컬 AI 기업 텐서가 베트남 빈패스트 공장에서 엔비디아 플랫폼 기반 레벨4 자율주행차 '로보카' 양산을 시작했습니다. 첫 고객 인도는 내년 초입니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:43"
+    },
+    {
+      "category": "business",
+      "title": "美 버로, 애그테크 로봇 일변도 탈피",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50077",
+      "summary": "농업용 이동로봇 기업 버로가 3000만 달러 규모 시리즈 C 투자를 받았습니다. 이 자금으로 유럽 진출, 시뮬레이션 강화, 딜러망 확대에 나서 농업을 넘어 여러 산업용 플랫폼으로 변신합니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:55"
+    },
+    {
+      "category": "business",
+      "title": "글로벌 병원 물류로봇 시장, 2030년 59억6000만달러 전망",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50083",
+      "summary": "병원 물류로봇 시장이 2026년 30억2000만 달러에서 2030년 59억6000만 달러로 연평균 18.5% 커질 전망입니다. 의료 인력 부족과 스마트 병원 확산이 성장을 이끕니다.",
+      "source": "로봇신문",
+      "time": "12/14 00:14"
+    },
+    {
+      "category": "business",
+      "title": "美 테라다인 로보틱스, 中 두봇 상대 협동로봇 특허소송 제기",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50085",
+      "summary": "테라다인 로보틱스가 유니버설 로봇(UR)의 협동로봇 특허를 침해했다며 중국 두봇을 유럽 통합특허법원에 제소했습니다. 협동로봇 시장의 미·중 경쟁이 법정으로 번졌습니다.",
+      "source": "로봇신문",
+      "time": "12/14 00:32"
+    },
+    {
+      "category": "business",
+      "title": "가트너 \"2027년 글로벌 스마트 로봇 시장 540억 달러…전년대비 28.6% 성장\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50087",
+      "summary": "가트너는 2027년 기업용 스마트 로봇 매출이 540억 달러에 이를 것으로 내다봤습니다. 시장의 중심이 단일 기능 로봇에서 휴머노이드·4족보행·협동로봇 같은 다기능 로봇으로 옮겨간다는 분석입니다.",
+      "source": "로봇신문",
+      "time": "12/14 08:53"
+    },
+    {
+      "category": "policy_event",
+      "title": "中 최초 심해 로봇 연구소 설립, 의미는?",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50069",
+      "summary": "하얼빈공업대학이 중국 최초의 심해 로봇 전문 연구소를 열었습니다. 심해·해양 로봇과 자원 탐사 기술을 연구하며, 중국 15차 5개년 계획의 심해 전략과 맞물려 있습니다.",
+      "source": "로봇신문",
+      "time": "12/13 22:07"
+    }
+  ]
+}
