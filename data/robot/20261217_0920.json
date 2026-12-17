@@ -1,0 +1,166 @@
+{
+  "published_at": "2026-12-17T09:20",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": [
+    "로봇신문",
+    "헬로티",
+    "전자신문",
+    "The Robot Report",
+    "IEEE Spectrum"
+  ],
+  "articles": [
+    {
+      "category": "physical_ai",
+      "title": "투모로 로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔 1.0' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50145",
+      "summary": "로봇 소프트웨어 설치부터 데이터 수집, AI 모델 학습·배포, 로봇 운영까지 한 곳에서 처리하는 플랫폼입니다. 현재 RB-Y1과 AI 워커를 지원하고, 무료 플랜은 로봇 2대까지 등록할 수 있습니다.",
+      "source": "로봇신문",
+      "time": "12/16 17:36"
+    },
+    {
+      "category": "humanoid",
+      "title": "알에스오토메이션, 에이전틱 로보틱스 기반 휴머노이드 100대 직무 작업 스킬 구현 추진",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50132",
+      "summary": "휴머노이드 100대 직무를 대상으로 한국형 개방형 로봇 스킬 라이브러리(K-MORSL) 구축을 추진합니다. AI 에이전트의 작업 계획과 실시간 모션제어를 결합해 결과를 피드백하며 학습하는 체계가 목표입니다.",
+      "source": "로봇신문",
+      "time": "12/16 10:37"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 유니트리, 휴머노이드 로봇 스킬 라이브러리 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50143",
+      "summary": "중국 유니트리가 휴머노이드 로봇의 기능을 쉽게 개발할 수 있는 프레임워크를 공개했습니다. 개발자들이 로봇 스킬을 만들고 공유하기 쉬워질 것으로 기대됩니다.",
+      "source": "로봇신문",
+      "time": "12/16 23:17"
+    },
+    {
+      "category": "humanoid",
+      "title": "美 애질리티 로보틱스, 'CES 2027'서 차세대 휴머노이드 로봇 '디짓 5' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50133",
+      "summary": "애질리티 로보틱스가 내년 1월 6~9일 미국 라스베이거스에서 열리는 CES 2027에 참가해 차세대 휴머노이드 '디짓 5'를 선보입니다.",
+      "source": "로봇신문",
+      "time": "12/16 11:01"
+    },
+    {
+      "category": "humanoid",
+      "title": "화인로보틱스, 릴리오와 휴머노이드 물류·제조 실증 추진",
+      "url": "https://www.etnews.com/20261216000412",
+      "summary": "피지컬 AI 스타트업 릴리오와 '릴리오 데모데이 2026'을 열고 휴머노이드 물류 작업을 시연했습니다. 휴머노이드 두 대에 릴리오 브레인 소프트웨어를 탑재해 물체 인식, 작업 계획, 물품 이송을 보여줬습니다.",
+      "source": "전자신문",
+      "time": "12/16 17:10"
+    },
+    {
+      "category": "humanoid",
+      "title": "[AW 2027 프리뷰] 에이딘로보틱스, 힘·촉각 센싱 기반 휴머노이드 자동화 솔루션 선보인다",
+      "url": "https://www.hellot.net/news/article.html?no=117237",
+      "summary": "에이딘로보틱스가 AW 2027에서 2세대 로봇핸드 '에이딘 핸드 젠2'와 양팔 휴머노이드 원격조작·데이터 수집 솔루션을 선보입니다. 피지컬 AI 학습용 데이터 변환 기능도 강조했습니다.",
+      "source": "헬로티",
+      "time": "12/16 17:50"
+    },
+    {
+      "category": "humanoid",
+      "title": "[AW 2027 프리뷰] 맥슨모터코리아, 차세대 로봇 위한 고효율 액추에이터 선보인다",
+      "url": "https://www.hellot.net/news/article.html?no=117235",
+      "summary": "맥슨모터코리아가 AW 2027에서 기능 안전을 적용한 통합형 로봇 관절 모듈과 초소형 서보 드라이브 '나노 플러스'를 전시합니다. 휴머노이드와 사족보행 로봇 등에 적용할 수 있습니다.",
+      "source": "헬로티",
+      "time": "12/16 17:27"
+    },
+    {
+      "category": "humanoid",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids (탁구 로봇, 휴머노이드의 돌파구)",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "summary": "홍콩대와 키네틱스 연구팀이 온보드 카메라만으로 탁구를 치는 휴머노이드 'SMASH'를 선보였습니다. 외부 센서 없이도 동작해 휴머노이드 도입 비용을 크게 낮출 수 있다는 평가입니다.",
+      "source": "IEEE Spectrum",
+      "time": "12/17 00:00"
+    },
+    {
+      "category": "industrial",
+      "title": "에이딘로보틱스, 한국항공우주산업과 항공기 날개 표면가공 로봇 자동화로 중기부 장관상(최우수상) 수상",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50128",
+      "summary": "KAI와 함께한 항공기 날개 폴리싱 자동화 과제로 오픈이노베이션 경진대회 최우수상을 받았습니다. 7축 힘제어 시스템으로 숙련공 약 12시간 작업을 7시간 안에 마치며, 현재 현장 테스트 중입니다.",
+      "source": "로봇신문",
+      "time": "12/16 10:33"
+    },
+    {
+      "category": "industrial",
+      "title": "현대자동차, \"기아 미국 조지아주 공장에서 활약하는 스팟\" 영상 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50136",
+      "summary": "기아 조지아 공장이 보스턴 다이내믹스 스팟 2대를 도장 공장에 투입해 매일 546개 지점을 점검합니다. 팬 모터 온도 상승을 미리 감지해 2~3시간 라인 중단을 막았고 다른 공정으로 확대를 검토 중입니다.",
+      "source": "로봇신문",
+      "time": "12/16 12:08"
+    },
+    {
+      "category": "industrial",
+      "title": "ABB 로보틱스, '옴니코어 로봇 드라이버' 출시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50151",
+      "summary": "ABB 로보틱스가 옴니코어 로봇 드라이버를 출시하며 피지컬 AI 개발자의 로봇 접근성 확대에 나섰습니다.",
+      "source": "로봇신문",
+      "time": "12/17 00:45"
+    },
+    {
+      "category": "industrial",
+      "title": "中 하이 로보틱스, 로봇 계약대수 3개월 만에 2배 돌파 비결",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50149",
+      "summary": "하이 로보틱스의 '하이클라이머' 계약 대수가 11월 말 기준 2만 대를 돌파했습니다. 3개월 만에 두 배로 늘어난 성장 비결을 소개합니다.",
+      "source": "로봇신문",
+      "time": "12/17 00:02"
+    },
+    {
+      "category": "mobility",
+      "title": "美 보스턴 다이내믹스, '베호'와 제휴해 4족 보행 로봇 배송 시장 진출",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50137",
+      "summary": "보스턴 다이내믹스가 AI 배송 플랫폼 베호(Veho)와 제휴해 4족 보행 로봇을 활용한 라스트마일 배송 시장에 진출합니다. 그동안 산업 현장 중심이던 활용처가 배송으로 넓어집니다.",
+      "source": "로봇신문",
+      "time": "12/16 12:31"
+    },
+    {
+      "category": "service",
+      "title": "상인 떠난 밤, AI 로봇이 전통시장 불씨 찾는다…버넥트, 서울 화재순찰로봇 공급",
+      "url": "https://www.etnews.com/20261216000387",
+      "summary": "버넥트가 서울시 소방재난본부에 화재순찰로봇과 통합관제시스템을 약 10억 6,000만 원 규모로 공급합니다. 영업이 끝난 전통시장을 야간·휴일에 순찰하며 화재 징후를 감지합니다.",
+      "source": "전자신문",
+      "time": "12/17 06:00"
+    },
+    {
+      "category": "physical_ai",
+      "title": "위플로, 피지컬 AI 기반 제조 혁신 사업 확대…국회의원 표창 수상",
+      "url": "https://www.hellot.net/news/article.html?no=117229",
+      "summary": "AI 진단 기업 위플로 김의정 대표가 피지컬 AI 산업 발전 공로로 표창을 받았습니다. 전북 피지컬 AI 사업본부 구축, 미국 서비스 허브 개소 등 사업 확대 내용을 담았습니다.",
+      "source": "헬로티",
+      "time": "12/16 16:54"
+    },
+    {
+      "category": "physical_ai",
+      "title": "KIRO, 휴머노이드 제어부터 AI 물체 인식까지… 제조업 재직자 맞춤 교육과정 공동 기획",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50127",
+      "summary": "KIRO와 경북IT융합산업기술원의 '경북 AX-로봇 얼라이언스'가 AI 협업 부문 3위를 했습니다. 제조 대기업 재직자를 위한 휴머노이드·AI 특화 교육과정을 프로젝트 기반 실습으로 기획했습니다.",
+      "source": "로봇신문",
+      "time": "12/16 10:32"
+    },
+    {
+      "category": "business",
+      "title": "브릴스, 700만불 수출의 탑 수상…북미·유럽 로봇 시장 공략 가속",
+      "url": "https://www.hellot.net/news/article.html?no=117222",
+      "summary": "로봇 모듈화 플랫폼 기업 브릴스가 '2026 인천 무역의 날'에서 700만불 수출의 탑을 받았습니다. 미국 미시간 법인과 슬로바키아 합작법인 추진 계획도 소개했습니다.",
+      "source": "헬로티",
+      "time": "12/16 15:56"
+    },
+    {
+      "category": "business",
+      "title": "Agility Robotics expects $183M in expenses in 2026, with \"negligible\" revenue (애질리티 로보틱스, 2026년 비용 1억 8,300만 달러 예상…매출은 미미)",
+      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "summary": "애질리티 로보틱스는 2026년 신규 고객 시설 8곳과 배치 계약을 맺었고, 10월 투자자의 날 이후에만 5곳을 추가했습니다. 다만 올해 비용은 약 1억 8,300만 달러, 매출은 미미할 것으로 전망했습니다.",
+      "source": "The Robot Report",
+      "time": "12/17 08:35"
+    },
+    {
+      "category": "business",
+      "title": "The best of times, the worst of times: robotics investing in 2026 (2026년 로봇 투자, 최고이자 최악의 시기)",
+      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "summary": "2026년 로봇 투자액이 대형 투자 라운드에 힘입어 사상 최대인 약 600억 달러에 이르렀습니다. 반면 엑시트(투자 회수)는 드물고 공개 시장은 부진해 투자자들의 고민이 이어집니다.",
+      "source": "The Robot Report",
+      "time": "12/17 05:37"
+    }
+  ]
+}
