@@ -1,0 +1,17 @@
+{
+  "published_at": "2026-12-18T10:15",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": ["AI Times", "Latent Space", "Hugging Face 블로그"],
+  "articles": [
+    {"category":"tools","title":"앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대","url":"https://www.aitimes.com/news/articleView.html?idxno=218571","summary":"앤트로픽과 Arm이 AI 에이전트가 로봇·공장 설비 등 물리 장비를 공통 인터페이스로 제어하는 '모델 하드웨어 표준(MHS)'을 개발 중입니다. MCP의 하드웨어판 격으로, 운영자가 접근 권한과 허용 작업을 정하고 각 장치가 자체 안전 기준으로 명령을 수행합니다.","source":"AI Times","time":"12/17 16:02"},
+    {"category":"tools","title":"대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류","url":"https://www.aitimes.com/news/articleView.html?idxno=218554","summary":"시에라와 메타가 주도하는 개방형 AI 에이전트 규격 '포피'에 국내 기업 20여 곳이 설계 파트너로 참여합니다. 탐색·세션·로그인·연속성·채널 연동 5개 요소로 구성되며, 에이전트는 비밀번호 없이 하나의 인증 토큰으로 여러 채널의 업무를 잇습니다.","source":"AI Times","time":"12/17 13:21"},
+    {"category":"cost","title":"AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'","url":"https://www.aitimes.com/news/articleView.html?idxno=218568","summary":"메타가 내년 1월부터 직군별로 동일한 월간 AI 사용 예산을 배정하는 토큰 예산제를 도입합니다. 계약직과 AI 에이전트의 사용 비용도 관리 대상이며, 커진 AI 비용 부담을 관리하려는 조치입니다. 사용 여부는 인사 평가에 반영하지 않습니다.","source":"AI Times","time":"12/17 15:09"},
+    {"category":"cost","title":"\"AI는 싸졌는데 기업 비용은 왜 늘까\"...노타, '2027 추론 경제 리포트' 발간","url":"https://www.aitimes.com/news/articleView.html?idxno=218552","summary":"노타가 모델 단가는 내려가도 기업 AI 운영비가 느는 이유를 분석했습니다. 에이전트가 업무 하나에 모델을 여러 번 호출하고 재시도해 비용이 커진다고 보며, 토큰 단가보다 업무 완료 총비용과 성공률로 평가하라고 제안합니다.","source":"AI Times","time":"12/17 13:24"},
+    {"category":"others","title":"앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업","url":"https://www.aitimes.com/news/articleView.html?idxno=218555","summary":"코딩 에이전트 클로드 코드에 실시간 음성 대화 기능이 베타로 추가됐습니다. 프로·맥스·울트라·팀 요금제의 웹과 데스크톱 앱에서 쓸 수 있고 CLI는 미지원입니다. 화면 공유 시 이메일·API 키 등 민감 정보를 가리는 '브로드캐스트 모드'도 베타로 나왔으나 모두 감지하지는 못할 수 있습니다.","source":"AI Times","time":"12/17 18:23"},
+    {"category":"others","title":"Top 5 AI Software Development Trends of 2026 (2026년 AI 소프트웨어 개발 5대 트렌드)","url":"https://latent.space/p/top-5-ai-dev-trends-2026/","summary":"백그라운드 코딩 에이전트, 사람 코드리뷰 병목, 취약점 급증, 토큰 사용량 상한과 엔지니어당 비용 증가, SaaS의 오픈소스 재구현 등 5가지 트렌드를 정리했습니다. 에이전트 자율화로 엔지니어 역할이 계획·리뷰·평가로 옮겨 간다고 분석합니다.","source":"Latent Space","time":"12/18 00:00"},
+    {"category":"cost","title":"Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (에이전트의 모델 핸드오프를 위한 NVIDIA Nemotron 3.5 Decision 파인튜닝)","url":"https://huggingface.co/blog/nvidia/nemotron-decide-handoff","summary":"코딩 에이전트가 고성능 모델에서 저비용 모델로 작업을 넘길 시점을 예측하도록 파인튜닝했습니다. Terminal-Bench 2.1에서 API 비용 44.2% 절감(해결률 비슷), DeepSWE 1.1에서 39.0% 절감(해결률 2.95%p 하락)입니다.","source":"Hugging Face 블로그","time":"12/18 07:51"},
+    {"category":"infra","title":"Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Granite Switch 4.1.2: 프런티어 모델 보강)","url":"https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2","summary":"IBM이 라우팅용 Decision 어댑터를 재학습해 정확도를 높였습니다. 라우팅 중앙값은 약 3.65초로 Claude 기반 라우터(8.5초)보다 빨랐고, 질의 명확화·환각 탐지·인용 생성 기능을 담은 MCP 서버도 제공합니다.","source":"Hugging Face 블로그","time":"12/18 02:52"},
+    {"category":"observability","title":"Introducing Oppi: A Pi plugin optimized for the harness leaderboard (Oppi 소개: 하네스 리더보드에 최적화된 Pi 플러그인)","url":"https://huggingface.co/blog/harness-hub/introducing-oppi-a-pi-plugin-optimized-for-the-har","summary":"리더보드 에이전트 궤적을 분석해 Pi의 도구 4개와 시스템 프롬프트를 교체하는 400줄짜리 플러그인입니다. Pi의 평균 해결률이 50.4%에서 53.6%로 올라 공동 1위가 됐지만, 채점 과제 궤적 기반이라 일반화되지 않을 수 있습니다.","source":"Hugging Face 블로그","time":"12/18 01:27"}
+  ]
+}
