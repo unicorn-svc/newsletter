@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>온톨로지·GraphRAG 뉴스레터 | 2026년 12월 19일</title>
+  <style>
+    body{margin:0;background:#f3f6fb;color:#172033;font-family:Arial,"Noto Sans KR",sans-serif;line-height:1.65}
+    .wrap{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+    .hero{padding:36px 40px;border-radius:20px;background:linear-gradient(135deg,#172554,#2563eb);color:#fff;margin-bottom:32px}
+    .hero h1{margin:0 0 8px;font-size:26px;font-weight:800;letter-spacing:-0.5px}
+    .hero .meta{opacity:.8;font-size:14px}
+    .hero .stats{margin-top:18px;display:flex;gap:24px;flex-wrap:wrap}
+    .hero .stat{background:rgba(255,255,255,.12);border-radius:10px;padding:8px 18px;font-size:13px}
+    .hero .stat strong{font-size:20px;display:block;font-weight:800}
+    .cat-section{margin-bottom:36px}
+    .cat-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+    .cat-badge{padding:6px 18px;border-radius:30px;font-size:15px;font-weight:700;color:#fff;white-space:nowrap}
+    .cat-count{font-size:13px;color:#64748b}
+    .article-card{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.07);border-left:4px solid #e2e8f0;transition:box-shadow .2s}
+    .article-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.12)}
+    .article-title{font-size:15px;font-weight:700;margin:0 0 8px;line-height:1.45}
+    .article-title a{text-decoration:none}
+    .article-title a:hover{text-decoration:underline}
+    .article-summary{font-size:13.5px;color:#374151;margin:0 0 10px;line-height:1.6}
+    .article-meta{display:flex;gap:12px;font-size:12px;color:#94a3b8;align-items:center}
+    .article-meta .source{font-weight:600;color:#64748b}
+    .article-meta .time{background:#f1f5f9;border-radius:6px;padding:2px 8px}
+    footer{text-align:center;font-size:12px;color:#94a3b8;margin-top:40px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="meta">2026년 12월 19일 (토) 오전 12:10</div>
+    <h1>🧬 온톨로지·GraphRAG 뉴스레터</h1>
+    <p style="margin:4px 0 0;opacity:.85;font-size:14px">Neo4j 블로그 · arXiv 종합</p>
+    <div class="stats">
+      <div class="stat"><strong>10</strong>기사</div>
+      <div class="stat"><strong>2</strong>개 소스</div>
+      <div class="stat"><strong>5</strong>개 카테고리</div>
+    </div>
+  </div>
+
+  <!-- ===== 온톨로지 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#db2777">🧬 온톨로지</span>
+      <span class="cat-count">3개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#db2777">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.26294" target="_blank" style="color:#db2777">검증 가능한 에이전틱 보안 운영을 위한 온톨로지 기반 정책 컴파일러</a>
+      </div>
+      <div class="article-summary">규정 조항·조직 결정을 조건부 작업·스킬·증적에 연결하는 온톨로지 기반 정책 컴파일러. 보안 통제 5종 실험으로 누락 의무를 추적합니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/16 19:18</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#db2777">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.25869" target="_blank" style="color:#db2777">FinDO: 퀀트 리서치 에이전트를 위한 시점 기준 금융 의사결정 온톨로지</a>
+      </div>
+      <div class="article-summary">시장·가설·실험·의사결정을 시점 기준으로 통합한 금융 온톨로지. 퀀트 에이전트의 팩터 생성과 종목 탐색에서 효과를 확인했습니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/16 13:26</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#db2777">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.26276" target="_blank" style="color:#db2777">온톨로지 매핑을 통한 FAIR 사이버 위험 시나리오 자동 도출</a>
+      </div>
+      <div class="article-summary">3계층 온톨로지로 FAIR 사이버 위험 시나리오를 도출하는 AZOWL 플랫폼. 사고 26건 재현과 131건 표본으로 커버리지를 분석합니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/16 19:06</span></div>
+    </div>
+  </div>
+  <!-- ===== 시맨틱 레이어 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#0891b2">🧱 시맨틱 레이어</span>
+      <span class="cat-count">1개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#0891b2">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.28376" target="_blank" style="color:#0891b2">대규모 데이터베이스를 위한 AI 기반 Text-to-SQL 시스템</a>
+      </div>
+      <div class="article-summary">테이블 68개·컬럼 1,078개 규모 ERP용 Text-to-SQL. 검수된 비즈니스 용어집, 하이브리드 검색, 결정적 SQL 컴파일로 구성됩니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/17 19:48</span></div>
+    </div>
+  </div>
+  <!-- ===== 지식그래프·GraphRAG ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#ca8a04">🔗 지식그래프·GraphRAG</span>
+      <span class="cat-count">3개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#ca8a04">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/agentic-ai/customer-context-graph/" target="_blank" style="color:#ca8a04">고객 컨텍스트 그래프: AI 에이전트에게 고객 360도 시야 제공하기</a>
+      </div>
+      <div class="article-summary">고객의 대화·주문·과거 AI 판단을 관계로 잇는 컨텍스트 그래프로 에이전트가 이력을 탐색하게 하는 방법과 Cypher 예시를 다룹니다.</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/18 07:47</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#ca8a04">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/graph-database/introducing-neo4j-graph-analytics-for-self-managed-deployments/" target="_blank" style="color:#ca8a04">자체 운영 환경을 위한 Neo4j Graph Analytics 소개</a>
+      </div>
+      <div class="article-summary">Enterprise Edition 비공개 프리뷰로, GDS 워크로드를 별도 워커 컴퓨트로 분리해 운영 쿼리와 경합하지 않게 합니다.</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/18 19:09</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#ca8a04">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/developer/graph-traversal-with-decisions/" target="_blank" style="color:#ca8a04">결정을 포함한 그래프 순회</a>
+      </div>
+      <div class="article-summary">Cypher 순회 중 ai.text.predicate 같은 결정 함수로 GraphRAG 컨텍스트에 넣을 노드를 고르고 BFS로 최적화하는 방법을 보여줍니다.</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/17 18:09</span></div>
+    </div>
+  </div>
+  <!-- ===== 연구·논문 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#4f46e5">📄 연구·논문</span>
+      <span class="cat-count">2개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.26456" target="_blank" style="color:#4f46e5">산업 정비를 돕는 에이전트를 위한 개입 시나리오·의사결정의 지식그래프 기반 메모리</a>
+      </div>
+      <div class="article-summary">정비 기술자의 현장 노하우를 지식그래프 기반 에이전트 메모리로 구조화하는 연구 계획. 기업 지식 자산화에 참고됩니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/16 21:15</span></div>
+    </div>
+    <div class="article-card" style="border-left-color:#4f46e5">
+      <div class="article-title">
+        <a href="https://arxiv.org/abs/2612.26198" target="_blank" style="color:#4f46e5">Text2SPARQL 2026에서 ARUQULA 개선 vs 처음부터 재구축: 적다고 아직 더 낫진 않다</a>
+      </div>
+      <div class="article-summary">RDF 지식그래프용 자연어-SPARQL 변환 챌린지에 낸 LLM 에이전트 2종(기존 개선 vs LangGraph 재작성)의 엔지니어링 사후 분석입니다.</div>
+      <div class="article-meta"><span class="source">arXiv</span><span class="time">12/16 18:14</span></div>
+    </div>
+  </div>
+  <!-- ===== 도입 사례 ===== -->
+  <div class="cat-section">
+    <div class="cat-header">
+      <span class="cat-badge" style="background:#15803d">🏢 도입 사례</span>
+      <span class="cat-count">1개 기사</span>
+    </div>
+
+    <div class="article-card" style="border-left-color:#15803d">
+      <div class="article-title">
+        <a href="https://neo4j.com/blog/graphaware/facial-fingerprints-from-match-to-investigative-lead/" target="_blank" style="color:#15803d">얼굴 지문: 매칭에서 수사 단서로</a>
+      </div>
+      <div class="article-summary">얼굴 임베딩 매칭에 지식그래프의 공동 출현 인물·기기·연락처 맥락을 더해 수사 단서로 추적하는 방식을 설명합니다.</div>
+      <div class="article-meta"><span class="source">Neo4j 블로그</span><span class="time">12/17 01:02</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>온톨로지·GraphRAG 뉴스레터 | 2026년 12월 19일 오전 12:10 | Neo4j 블로그 · arXiv</p>
+  </footer>
+</div>
+</body>
+</html>
