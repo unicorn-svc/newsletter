@@ -1,0 +1,184 @@
+{
+  "published_at": "2026-12-22T09:13",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["로봇신문", "전자신문", "지디넷코리아", "헬로티", "Robohub"],
+  "articles": [
+    {
+      "category": "business",
+      "title": "올해 로봇 벤처투자 600억 달러 돌파 전망",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50222",
+      "summary": "F-프라임 캐피털 분석에 따르면 올해 미주·유럽·이스라엘 로봇 기업 벤처투자가 약 600억 달러로 작년의 3배 수준이 될 전망입니다. 투자의 약 84%가 2억5천만 달러 이상 대형 라운드였지만, M&A·IPO 등 회수 시장은 부진했습니다.",
+      "source": "로봇신문",
+      "time": "12/22 08:10"
+    },
+    {
+      "category": "humanoid",
+      "title": "아마존, 가정용 휴머노이드 시장 진출...파우나 '스프라우트' 상용화 속도낸다",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50223",
+      "summary": "아마존이 인수한 파우나 로보틱스가 키 약 1.07m의 가정용 소형 휴머노이드 '스프라우트' 상용화에 속도를 냅니다. 엔비디아·디즈니·MIT 등에 수백 대를 공급했지만, 실제 가정 보급엔 가격 인하와 기능 안정화가 과제로 꼽힙니다.",
+      "source": "로봇신문",
+      "time": "12/22 08:10"
+    },
+    {
+      "category": "humanoid",
+      "title": "中 유니트리, 올해 3분기 누적 휴머노이드 1만1200대 출하…글로벌 시장 선두",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50210",
+      "summary": "ABI리서치에 따르면 유니트리가 1~3분기 2족 휴머노이드 1만1200대(점유율 약 30.5%)를 출하해 애지봇을 제치고 1위에 올랐습니다. 같은 기간 전 세계 출하량은 약 3만6700대로 추정됩니다.",
+      "source": "로봇신문",
+      "time": "12/21 09:17"
+    },
+    {
+      "category": "humanoid",
+      "title": "日 아비타, 도쿄도청에서 휴머노이드 로봇 실증…방문객 안내 업무 수행",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50224",
+      "summary": "일본 아비타가 도쿄도 피지컬 AI 실증사업에 선정돼 도쿄도청 1층에 휴머노이드 'N2H'를 배치했습니다. 다국어 대화와 몸짓으로 방문객을 안내하고, 어려운 문의는 직원 창구로 연결합니다.",
+      "source": "로봇신문",
+      "time": "12/22 08:36"
+    },
+    {
+      "category": "humanoid",
+      "title": "이여우-인피니언, 휴머노이드용 관절 부품 공동 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50220",
+      "summary": "중국 로봇 관절 기업 이여우(EYOU)가 인피니언과 전략 협약을 맺고 휴머노이드용 차세대 관절 모듈을 함께 개발합니다. 칩과 관절을 함께 설계해 출력 밀도를 높이고 소형화·통합을 추진합니다.",
+      "source": "로봇신문",
+      "time": "12/21 22:36"
+    },
+    {
+      "category": "humanoid",
+      "title": "서울대 김성우 교수팀, NIPA와 휴머노이드 학습용 데이터셋 공개",
+      "url": "https://www.etnews.com/20261221000284",
+      "summary": "서울대 연구팀이 NIPA와 함께 국내 최대 휴머노이드 학습 데이터셋 'SNU MOTIF'를 공개했습니다. 모션캡처 카메라 40대로 손가락까지 담은 전신 동작 약 65시간·7천여 개를 수집하고, 동작마다 자연어 설명을 붙였습니다.",
+      "source": "전자신문",
+      "time": "12/21 14:31"
+    },
+    {
+      "category": "physical_ai",
+      "title": "앤트로픽-암, AI 에이전트와 로봇 연결 표준 개발…피지컬 AI 생태계 확대",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50208",
+      "summary": "암과 앤트로픽이 AI 에이전트가 여러 제조사 장치를 찾아 작업을 요청할 수 있는 공통 인터페이스 '모델 하드웨어 표준(MHS)'을 로봇·제조·피지컬 AI로 넓힙니다. 운영자가 에이전트 작업 범위를 제한하는 보안 제어도 포함됩니다.",
+      "source": "로봇신문",
+      "time": "12/21 09:17"
+    },
+    {
+      "category": "physical_ai",
+      "title": "모디전스비전, 싱가포르 NODAL과 맞손…로봇·피지컬 AI 글로벌 협력 강화",
+      "url": "https://www.etnews.com/20261221000307",
+      "summary": "모디전스비전이 싱가포르 3D 모션캡처 기업 NODAL과 MoU를 맺었습니다. 멀티카메라 모션캡처와 3D 공간 인식 기술을 결합해 로봇 학습용 사람 동작 데이터 활용을 함께 평가합니다.",
+      "source": "전자신문",
+      "time": "12/21 15:11"
+    },
+    {
+      "category": "industrial",
+      "title": "가트너 \"전세계 창고 로봇 투자, 지정학적 위험에 직면\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50207",
+      "summary": "가트너 설문에서 공급망 리더들은 향후 2년간 창고 로봇 등 피지컬 AI 투자를 평균 약 30% 늘릴 계획이라고 답했습니다. 다만 지정학·규제 리스크가 투자 결정에 크게 작용하고, 로봇이 '좌초 자산'이 될 위험도 경고했습니다.",
+      "source": "로봇신문",
+      "time": "12/21 14:06"
+    },
+    {
+      "category": "industrial",
+      "title": "CJ대한통운, 가상공간서 설비·인력·로봇 재현해 물류 최적화 추진",
+      "url": "https://www.hellot.net/news/article.html?no=117312",
+      "summary": "CJ대한통운이 설비·인력·로봇 운영을 가상공간에 구현하는 물류센터 시뮬레이션 '테시브 센터 심'을 개발했습니다. 로봇 종류·위치·속도를 바꿔 최적 운영안을 찾고, 휴머노이드 도입 효과도 미리 검증할 수 있습니다.",
+      "source": "헬로티",
+      "time": "12/21 11:13"
+    },
+    {
+      "category": "industrial",
+      "title": "中 첫 '용접 로봇 판매 허브' 출범, ABB 참여",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50219",
+      "summary": "중국 선전에 첫 용접 로봇 글로벌 DTC센터가 문을 열었고 ABB로봇 등이 공동 설립에 참여했습니다. 실물 시연, 용접 테스트, 운영·유지보수 교육으로 중소기업의 용접 자동화를 돕습니다.",
+      "source": "로봇신문",
+      "time": "12/21 22:32"
+    },
+    {
+      "category": "industrial",
+      "title": "아비만로보틱스, 'AI 제조 자동화' 확대…양팔 로봇·빈피킹 사업화 추진",
+      "url": "https://www.etnews.com/20261221000161",
+      "summary": "사출 취출로봇 기업 아비만로보틱스가 바퀴형 양팔 로봇과 AI 빈피킹 사업화에 나섭니다. 3D 카메라로 부품을 인식·분류하는 시연을 마쳤고, 자체 제어기에 AI 비전과 생산 데이터를 결합합니다.",
+      "source": "전자신문",
+      "time": "12/22 04:00"
+    },
+    {
+      "category": "industrial",
+      "title": "케이엔로보틱스, 디든로보틱스와 로봇자동화 기술협력 맞손",
+      "url": "https://www.etnews.com/20261221000393",
+      "summary": "케이엔로보틱스와 디든로보틱스가 제조 현장 로봇 자동화 협약을 맺었습니다. 용접 무인화 난제인 곡면 용접과 액세스홀 종방향 용접 로봇을 함께 시연할 계획입니다.",
+      "source": "전자신문",
+      "time": "12/21 18:45"
+    },
+    {
+      "category": "mobility",
+      "title": "뉴빌리티, 국내 기업 최초 美 대학 4곳서 로봇 배달 상용화… K-현장 기반 공간지능, 미국으로 확장",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50212",
+      "summary": "뉴빌리티가 미국 캠퍼스 배달 사업자 로봇닷컴에 자율주행 배달로봇 '뉴비' 50대를 공급해 4개 주 대학에서 상용화했습니다. 국내 로봇 기업의 미국 대학 실외 배달로봇 상용 공급은 처음입니다.",
+      "source": "로봇신문",
+      "time": "12/21 11:37"
+    },
+    {
+      "category": "service",
+      "title": "메디인테크, 시리즈C 438억원 투자 유치…내시경 넘어 수술로봇 개발",
+      "url": "https://www.etnews.com/20261221000254",
+      "summary": "AI 로봇 내시경 기업 메디인테크가 시리즈C 438억원을 유치해 누적 투자 약 722억원이 됐습니다. 북미·유럽 임상과 인허가, 치료·수술용 로봇 개발에 투자금을 씁니다.",
+      "source": "전자신문",
+      "time": "12/21 13:51"
+    },
+    {
+      "category": "service",
+      "title": "에니아이, DI동일서 200억원 투자 유치",
+      "url": "https://zdnet.co.kr/view/?no=20261221153651",
+      "summary": "조리로봇 기업 에니아이가 DI동일로부터 약 200억원을 유치해 시리즈A 누적 약 453억원을 확보했습니다. 한·미 AI·로봇 R&D에 쓰고, 양사는 로봇 제조 법인 'DI로보틱스'를 세웁니다.",
+      "source": "지디넷코리아",
+      "time": "12/21 15:37"
+    },
+    {
+      "category": "service",
+      "title": "코스모로보틱스, 생애주기별 재활로봇으로 사회공헌…경기도지사 표창",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50221",
+      "summary": "웨어러블 재활로봇 기업 코스모로보틱스가 영유아부터 성인까지 생애주기별 재활로봇 라인업을 완성한 공로로 경기도지사 표창을 받았습니다. 핵심부품 국산화율은 82%입니다.",
+      "source": "로봇신문",
+      "time": "12/21 23:20"
+    },
+    {
+      "category": "service",
+      "title": "세계 챔피언도 압도당한다?…中 배드민턴 로봇의 실력",
+      "url": "https://www.etnews.com/20261221000373",
+      "summary": "중국 배드민턴 로봇 '위룽 1호'가 전 세계 1위 선수와 시범 경기에서 첫 게임을 21대4로 이겼지만, 선수가 2대1로 역전승했습니다. 시각 인식으로 셔틀콕 궤적을 예측해 받아치며 훈련 파트너로 주목받았습니다.",
+      "source": "전자신문",
+      "time": "12/22 06:00"
+    },
+    {
+      "category": "policy_event",
+      "title": "정부, 피지컬 AI 실증랩 만든다…내년 1월 가이드라인 1.0 배포",
+      "url": "https://zdnet.co.kr/view/?no=20261221125615",
+      "summary": "정부가 휴머노이드 등 로봇이 실제 작업 환경에서 데이터를 쌓는 실증랩을 구축합니다. 피지컬 AI 얼라이언스는 현장 데이터 기준 가이드라인 초안을 공개했고, 내년 1월 1.0 배포가 목표입니다. 참여 기관은 490곳으로 늘었습니다.",
+      "source": "지디넷코리아",
+      "time": "12/21 13:32"
+    },
+    {
+      "category": "policy_event",
+      "title": "씨메스로보틱스, 피지컬 AI 발전 유공 핵심기술 개발분야 부총리 표창",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50218",
+      "summary": "김현우 씨메스로보틱스 CTO가 피지컬 AI 발전 유공자 포상에서 부총리 겸 과기정통부 장관 표창을 받았습니다. 시상은 피지컬 AI 얼라이언스 총회와 함께 열렸고 5개 분야 22명이 수상했습니다.",
+      "source": "로봇신문",
+      "time": "12/21 16:46"
+    },
+    {
+      "category": "others",
+      "title": "이탈리아 IIT, 양팔 장착 4족 보행 로봇 '키온' 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50209",
+      "summary": "이탈리아기술원(IIT)이 양팔을 단 모듈형 4족 보행로봇 '키온'을 개발했습니다. 10kg 짐을 싣고 진흙·바위 지형을 통과했고, 양팔로 15kg 바벨을 들어 올렸습니다. 재난·물류·점검 활용이 기대됩니다.",
+      "source": "로봇신문",
+      "time": "12/21 09:17"
+    },
+    {
+      "category": "others",
+      "title": "로봇 뒤의 인간 이야기: 지능형 로봇 뒤에 숨은 연구자의 의심",
+      "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+      "summary": "영국 UK-RAS 팟캐스트 에피소드로, 킹스칼리지런던 샨 루오 교수가 촉각 센싱·비전·로봇 인지 연구 여정을 들려줍니다. 초기 연구자에게 연구비 확보, 거절과 임포스터 증후군 대처 요령도 조언합니다.",
+      "source": "Robohub",
+      "time": "12/21 22:11"
+    }
+  ]
+}
