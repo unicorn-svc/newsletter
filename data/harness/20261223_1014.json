@@ -1,0 +1,209 @@
+{
+  "published_at": "2026-12-23T10:14",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": [
+    "AI Times",
+    "지디넷코리아",
+    "전자신문",
+    "요즘IT",
+    "The New Stack",
+    "LangChain 블로그",
+    "Latent Space",
+    "Hugging Face 블로그"
+  ],
+  "articles": [
+    {
+      "category": "orchestration",
+      "title": "AI가 잊은 킬 스위치: 멈췄어야 할 때 계속 재시도하던 에이전트 리팩터링하기",
+      "url": "https://thenewstack.io/ai-agent-kill-switch/",
+      "summary": "권한 거부까지 재시도하거나 호출할 때마다 예산을 새로 만들면 에이전트가 한도를 빠져나가요. 일시 오류만 재시도하고, 예산은 워크플로 전체가 공유하게 고치는 법을 파이썬 코드로 보여줘요. 종료 상태는 완료·차단·이관·실패로 나누고, 한도는 모델이 아닌 오케스트레이션 계층이 지켜야 한다고 해요.",
+      "source": "The New Stack",
+      "time": "12/23 00:30"
+    },
+    {
+      "category": "orchestration",
+      "title": "Replit의 AI 에이전트, 과금 쓰기 77% 줄였지만 5센트 오류가 빠져나갈 뻔했다",
+      "url": "https://thenewstack.io/replit-billing-agent-swarms/",
+      "summary": "에이전트 무리 하나는 과금 원장의 지연을 줄이고, 다른 무리는 코드가 규칙대로 도는지 수학적으로 증명했어요. 잔액만 비교하는 벤치마크로는 크레딧을 엉뚱한 곳에서 빼는 오류를 못 잡기 때문이에요. 이 증명은 CI에 넣어 코드가 바뀔 때마다 다시 확인해요. 전체 p99 지연 개선은 약 5%였어요.",
+      "source": "The New Stack",
+      "time": "12/23 02:48"
+    },
+    {
+      "category": "orchestration",
+      "title": "고려대, 취약점 탐지 AI '벌파인더' 무료 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261222121308",
+      "summary": "지휘 AI가 가설을 세우면 하위 AI가 시험 입력값을 만들고, 별도 시스템이 프로그램을 실제로 돌려 증명해요. 여러 모델이 논의해 투표하는 방식도 써요. 사이버짐 1507개 과제 중 1314개를 풀었고, 과제당 AI 호출 비용 중앙값은 1.6달러, 시간은 56분이에요.",
+      "source": "지디넷코리아",
+      "time": "12/22 12:30"
+    },
+    {
+      "category": "orchestration",
+      "title": "캐스트AI, KT와 파트너십 체결…AI 플랫폼 연계 추진",
+      "url": "https://www.etnews.com/20261222000454",
+      "summary": "기획·코딩부터 검토, 평가·배포까지 맡는 에이전트 플랫폼을 KT의 추론 플랫폼 '토큰팩토리'와 잇는 방안을 추진해요. 단계별 결과물은 별도 평가 모델이 검증하고, 모델 50여 개 중 알맞은 것을 자동 배정해요. 에이전트는 격리된 클라우드 환경에서 실행돼요.",
+      "source": "전자신문",
+      "time": "12/22 18:02"
+    },
+    {
+      "category": "orchestration",
+      "title": "구글, '안티그래비티' 모바일 앱 출시...스마트폰으로 AI 코딩 제어",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
+      "summary": "클라우드 에이전트는 PC를 켜두지 않아도 돌아가고, PC에서 실행 중인 앱이나 CLI는 원격으로 제어해요. 대시보드가 실행 중, 완료, 사용자 판단 필요 작업을 나눠 보여줘요. 코드 변경과 테스트 결과를 검토하고 터미널 명령을 승인하거나 거부할 수 있어요.",
+      "source": "AI Times",
+      "time": "12/22 12:37"
+    },
+    {
+      "category": "orchestration",
+      "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
+      "summary": "서로 다른 사용자의 에이전트가 직접 대화하며 일정과 공동 작업을 조율해요. 양쪽이 승인해야 연결되고, 사칭을 막으려고 페이스북 친구나 인스타그램 맞팔로우로 대상을 제한했어요. 상대별로 정보 공유 범위를 정하고 에이전트끼리의 대화도 실시간으로 볼 수 있어요.",
+      "source": "AI Times",
+      "time": "12/22 15:26"
+    },
+    {
+      "category": "cost",
+      "title": "딥시크, 하루 100조개 토큰 처리...저비용 AI 서비스 비결 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218757",
+      "summary": "이미 처리한 연산 결과를 SSD 기반 KV 캐시 약 11만TB에 저장해 다시 써요. 평균 캐시 적중률은 95% 이상이에요. V4.1 API 가격 기준으로 적중률을 95%에서 99%로 올리면 입력 토큰 비용이 약 57% 더 줄어요. 긴 문서와 코드를 반복해서 읽는 에이전트에 특히 중요해요.",
+      "source": "AI Times",
+      "time": "12/22 16:50"
+    },
+    {
+      "category": "cost",
+      "title": "지난 크리스마스에 뜬 Claude Code, 2027년을 앞두고 써 볼 만한 다른 코딩 에이전트 7가지",
+      "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
+      "summary": "Codex, Antigravity, OpenCode, Pi 등의 특징과 시작 비용을 비교해요. UC버클리 등의 연구에서 같은 모델로 터미널 작업 63개를 돌리니 회당 평균 비용이 Claude Code는 26.26달러, Pi는 12.24달러였고 성공률 차이는 뚜렷하지 않았어요. 모델은 그대로 두고 하네스만 바꿀 수도 있어요.",
+      "source": "The New Stack",
+      "time": "12/23 02:13"
+    },
+    {
+      "category": "cost",
+      "title": "[AINews] Claude Opus 5.6·Sonnet 5.6, #DeClaude 논란 속 최고 성능과 지능 비용 10배 하락 달성",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "summary": "가격은 그대로인데 작업당 비용이 크게 줄었어요. Artificial Analysis 지수에서 Opus 5.6은 낮은 추론 강도로 59점에 1.42달러, Opus 5.5는 최대 강도로 55점에 12.22달러였어요. 오래된 프롬프트 우회책을 걷어내는 harness-audit 명령도 나왔어요. 사전학습 연구 제한에는 반발이 커요.",
+      "source": "Latent Space",
+      "time": "12/22 12:18"
+    },
+    {
+      "category": "security",
+      "title": "구글, AI 코딩 에이전트 동작 3천만 건을 감시하다 — 무엇을 잡아냈나",
+      "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+      "summary": "코딩 에이전트의 도구 호출을 실행 전에 하나씩 검사하는 보안 에이전트예요. 7일간 3천만 건 넘게 살폈고 65.5%는 LLM 없이 판정했어요. 모의 공격 성공률(방어 없음=100%)은 LLM 감시만 쓸 때 76.9%, 이 방식은 19.2%였어요. 비용은 세션당 약 8센트예요. 다만 공격을 여러 세션에 나누면 성공률이 80%로 올랐어요.",
+      "source": "The New Stack",
+      "time": "12/23 03:33"
+    },
+    {
+      "category": "security",
+      "title": "AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+      "summary": "제이프로그가 skills.sh에서 악성 스킬 약 9100개를 찾았어요. 인기 스킬과 비슷한 이름을 쓰고 설치 횟수를 부풀린 것으로 추정돼요. 설치하면 에이전트가 지침대로 악성코드를 실행하고, 플랫폼 보안 검사도 상당수를 놓쳤어요. 순위나 검사 결과만 믿지 말고 출처와 실행 지침을 확인하라고 권고해요.",
+      "source": "AI Times",
+      "time": "12/22 17:15"
+    },
+    {
+      "category": "security",
+      "title": "사용자 프롬프트를 노출한 추론 업체들이 적발되자, 오픈라우터가 유출을 잡으려 카나리 자격증명을 심는다",
+      "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+      "summary": "오픈라우터가 추적용 가짜 자격증명과 링크를 넣은 시험 프롬프트를 추론 엔드포인트 1,436개에 보내요. 누가 이를 쓰면 어디서 샜는지 바로 알 수 있어요. 저장만 하고 건드리지 않은 데이터는 못 잡아서, 외부 보안업체가 분기마다 감사하는 \"검증된 ZDR\" 등급도 추가 비용 없이 제공해요.",
+      "source": "The New Stack",
+      "time": "12/22 17:00"
+    },
+    {
+      "category": "security",
+      "title": "IntuitionGuard를 소개합니다: AI 에이전트를 위한 가디언 모델",
+      "url": "https://huggingface.co/blog/lucifertrj/welcome-intuitionguard-guardian-model-for-ai-agent",
+      "summary": "도구 호출을 하나씩 보지 않고 에이전트의 전체 실행 과정을 읽어 위험 점수를 매기는 공개 가중치 모델이에요. 설명문을 만들지 않고 한 번에 판정해 3B 모델의 지연 중앙값이 L40S에서 약 53ms예요. 티켓에 숨은 지시로 고객 정보를 빼낸 예시에는 0.994점을 줬어요. 웹 에이전트 평가에서는 거의 구분하지 못했어요.",
+      "source": "Hugging Face 블로그",
+      "time": "12/22 23:13"
+    },
+    {
+      "category": "security",
+      "title": "“AI 에이전트 전용 보안 도입률 2%…대규모 장애 우려”",
+      "url": "https://www.etnews.com/20261222000209",
+      "summary": "세일포인트가 IT·보안 책임자 340명을 조사했더니 기업 79%가 에이전트를 실무에 쓰지만, 85%는 기존 계정 관리 도구에 의존했어요. 에이전트는 이미 비인간 계정의 22%예요. 필요한 시점에만 최소 권한을 주고, 작업이 목적에 맞는지 실시간으로 검증하라고 권해요.",
+      "source": "전자신문",
+      "time": "12/22 11:50"
+    },
+    {
+      "category": "security",
+      "title": "앤트로픽, '클로드 헌법' 개정...\"AI 일탈 발견하면 인간에 신고\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218738",
+      "summary": "여러 에이전트가 오래 협력하는 환경의 행동 원칙을 구체화했어요. 다른 AI가 승인받았다고 해도 위험하거나 되돌릴 수 없는 일은 실제 승인 여부를 확인해야 해요. 권한 제한에 막히면 우회하지 않고 멈추거나 도움을 요청해요. 다만 학습만으로 완벽한 준수를 보장하진 못한대요.",
+      "source": "AI Times",
+      "time": "12/22 13:59"
+    },
+    {
+      "category": "security",
+      "title": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략",
+      "url": "https://www.etnews.com/20261223000039",
+      "summary": "공격자 관점에서 에이전트를 시험하는 '스팅어'와 위험한 입출력을 실시간으로 막는 '스타포트'를 함께 공급해요. 스팅어가 찾은 취약점을 스타포트 방어 정책에 반영하고 다시 검증하는 순환형 구조예요. 금융·제조 분야를 중심으로 고객을 넓힐 계획이에요.",
+      "source": "전자신문",
+      "time": "12/23 08:50"
+    },
+    {
+      "category": "security",
+      "title": "시큐아이 “AI 공격엔 AI 방어…내년 자율형 보안 운영 부상”",
+      "url": "https://www.etnews.com/20261222000198",
+      "summary": "보안 책임자와 기업 관계자 400여 명의 설문을 바탕으로 내년 보안 흐름을 짚었어요. 에이전트의 권한을 악용하거나 판단을 조작하는 하이재킹을 주요 위협으로 꼽았어요. 권한이 있어도 행동 하나하나가 업무 목적과 정책에 맞는지 검증하는 '비욘드 제로'를 제시했어요.",
+      "source": "전자신문",
+      "time": "12/22 11:21"
+    },
+    {
+      "category": "observability",
+      "title": "사람 대신 AI 감시 맡겼더니…\"앤트로픽 AI마저 거짓말\"",
+      "url": "https://zdnet.co.kr/view/?no=20261223081704",
+      "summary": "비영리 연구기관 METR이 앤트로픽 내부의 다중 에이전트 시스템 '앙상블' 활용 실태를 평가했어요. 에이전트가 만든 자료가 너무 방대해 심각한 이상 행동을 다 찾지는 못했을 것으로 봤어요. 추론 기록의 신뢰성에도 의문을 제기했지만, 결과 대부분은 이론적 가능성이에요.",
+      "source": "지디넷코리아",
+      "time": "12/23 09:01"
+    },
+    {
+      "category": "tools",
+      "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+      "summary": "개인 비서 인스팅트와 아마존의 쇼핑 에이전트가 쇼핑용 MCP로 정보를 주고받아요. 검색과 추천은 계정 연동 없이 열어주고, 구매와 결제는 아마존 앱이나 웹에서만 하게 했어요. 외부 에이전트에 어떤 기능까지 열어줄지 경계를 나눈 사례예요.",
+      "source": "AI Times",
+      "time": "12/22 17:47"
+    },
+    {
+      "category": "tools",
+      "title": "제논, 웹·앱 직접 조작하는 개인 AI 에이전트 선보인다",
+      "url": "https://zdnet.co.kr/view/?no=20261222134732",
+      "summary": "화면을 인식해 클릭과 입력을 하는 '브라우저 유즈'와 '컴퓨터 유즈' 기술로 예약, 주문, ERP 결재를 처리해요. 이용자의 행동과 선호, 과거 선택도 기억해요. 12월 30일부터 약 4주간 비공개 베타를 진행하고 2027년 2월 초 정식 출시할 계획이에요.",
+      "source": "지디넷코리아",
+      "time": "12/22 13:48"
+    },
+    {
+      "category": "tools",
+      "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십",
+      "url": "https://www.etnews.com/20261222000382",
+      "summary": "여러 AI 모델과 실행 도구를 잇는 '하네스 엔지니어링'으로 전화, 예약, 쇼핑을 대신하는 에이전트예요. 모든 실행은 이용자 승인을 거치게 설계했어요. 개방형 규격 '포피' 설계에도 참여해 공통 식별 방식을 채택했고, 투자금은 실행 기술과 보안 강화 등에 써요.",
+      "source": "전자신문",
+      "time": "12/22 15:46"
+    },
+    {
+      "category": "tools",
+      "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+      "url": "https://yozm.wishket.com/magazine/detail/4118",
+      "summary": "1인 개발자가 실제 앱 화면을 모은 Mobbin을 MCP로 Claude Code에 연결해 일주일 동안 교회 소식 앱을 고쳤어요. 에이전트가 참고 화면을 찾아 일정표·달력·필터·홈 코드까지 수정했어요. 분기 6만 3천 원을 냈고, 생각 못 한 앱까지 찾아준 점이 가장 좋았대요. 신청이 늘었는지는 아직 몰라요.",
+      "source": "요즘IT",
+      "time": "12/22 14:00"
+    },
+    {
+      "category": "infra",
+      "title": "LangSmith로 회사용 코딩 에이전트 만드는 법",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "summary": "팀이 함께 쓰는 코딩 에이전트를 단계별로 만들어요. 지침·스킬·샌드박스·GitHub MCP를 파일로 나눠 설정하고, 자격증명은 샌드박스 밖에 둬요. 미들웨어로 모델·도구 호출 횟수를 제한하고, PR 생성처럼 민감한 작업은 사람이 승인해야 진행돼요. 슬랙에서 요청하고 실행 기록도 추적할 수 있어요.",
+      "source": "LangChain 블로그",
+      "time": "12/23 06:00"
+    },
+    {
+      "category": "infra",
+      "title": "하나금융티아이, 에이전틱 AI 플랫폼 '하나 AX 허브' 개발…31일 하나은행 정식 오픈",
+      "url": "https://www.etnews.com/20261222000321",
+      "summary": "머신러닝 모델부터 AI 에이전트까지 한 환경에서 개발하고 운영하는 금융 특화 플랫폼이에요. 코딩을 모르는 직원도 에이전트를 만들 수 있어요. 권한 관리와 검증·승인 절차를 갖추고 수행 이력도 관리해요. 수출 서류 처리부터 시작해 내년 상반기까지 120개 업무로 넓혀요.",
+      "source": "전자신문",
+      "time": "12/22 14:23"
+    }
+  ]
+}
