@@ -1,0 +1,168 @@
+{
+  "published_at": "2026-12-27T08:30",
+  "title": "AI 뉴스레터",
+  "emoji": "🤖",
+  "sources": ["AI타임스", "지디넷코리아", "전자신문", "TechCrunch"],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "summary": "텍사스주 공화당 의원이 AI의 결혼·재산 소유·계약 체결 등을 금지하는 'AI 책임법'(SB 594) 발의. AI를 법적 인격체로 인정하지 않고 피해 발생 시 개인·기업에 책임을 묻는 내용.",
+      "source": "AI타임스",
+      "time": "12/26 20:52"
+    },
+    {
+      "category": "biz",
+      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+      "summary": "엔비디아 CEO 젠슨 황이 자체 언어모델 '네모트론'을 세계 최고 수준으로 끌어올려 범용 AI와 차별화하겠다고 발표. 협력사들의 특화 AI 개발을 지원하는 전략.",
+      "source": "AI타임스",
+      "time": "12/26 20:33"
+    },
+    {
+      "category": "security",
+      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+      "summary": "북한 해킹 조직이 피해자 유인부터 악성코드 제작, 데이터 분석까지 미국산 AI를 범행 전반에 활용. WSJ이 1년치 인터넷 사용 기록 분석으로 조직적 사이버 범죄의 AI 활용 실태 확인.",
+      "source": "AI타임스",
+      "time": "12/26 20:12"
+    },
+    {
+      "category": "biz",
+      "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+      "summary": "외부 AI 에이전트를 차단해 온 아마존이 오픈AI·메타와 쇼핑 플랫폼 연동을 협의 중. AI를 통해 상품 검색·구매하는 소비자를 놓치지 않겠다는 전략 전환.",
+      "source": "AI타임스",
+      "time": "12/26 19:58"
+    },
+    {
+      "category": "biz",
+      "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+      "summary": "오픈AI에 646억달러를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 IPO를 보류. 대규모 AI 투자로 차입 부담 증가, 5000억달러 오하이오 데이터센터 자금 조달도 난항.",
+      "source": "AI타임스",
+      "time": "12/26 19:46"
+    },
+    {
+      "category": "tech",
+      "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+      "summary": "클레이 수학연구소가 AI 증명 결과가 나온 밀레니엄 수학 난제 3개를 미해결 목록에서 제외. AI의 수학 연구 성과를 기존 미해결 문제와 구분해 후속 검증을 주시.",
+      "source": "AI타임스",
+      "time": "12/26 19:22"
+    },
+    {
+      "category": "service",
+      "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+      "summary": "MS가 '클로드 코드'·'깃허브 코파일럿' 등 AI 코딩 에이전트를 활용해 윈도우 11 사진 앱 갤러리 기능을 재개발. 5주 만에 1000건 이상 코드 변경 완료, 사람이 검증·승인.",
+      "source": "AI타임스",
+      "time": "12/26 17:38"
+    },
+    {
+      "category": "chip",
+      "title": "미니맥스 'M4', 중국산 설계 도구로 AI 가속기 설계·검증 완료",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+      "summary": "중국 미니맥스가 최신 모델 M4와 중국산 EDA 도구로 AI 가속기 설계·검증 완료 및 추론 적용. 자국 AI 모델과 반도체 설계 소프트웨어 결합으로 기술 자립 추진.",
+      "source": "AI타임스",
+      "time": "12/26 17:25"
+    },
+    {
+      "category": "policy",
+      "title": "일본, 독자 피지컬 AI 모델 개발에 7조원 편성...전년의 2.2배",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+      "summary": "일본 정부가 피지컬 AI 기반 모델 개발 사업 'FRONTia'에 8577억엔(약 7조원) 예산 편성, 전년의 2.2배 규모. 제조업·로봇 강점을 AI 경쟁력으로 연결하는 전략.",
+      "source": "AI타임스",
+      "time": "12/26 15:55"
+    },
+    {
+      "category": "genai",
+      "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+      "summary": "앤트로픽 클로드의 1년간 웹사이트 방문이 508% 증가하며 구글 제미나이를 턱밑 추격. 챗GPT·제미나이·클로드 3대 AI 챗봇으로 이용 집중 현상이 뚜렷해짐.",
+      "source": "AI타임스",
+      "time": "12/26 11:41"
+    },
+    {
+      "category": "service",
+      "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+      "summary": "구글 AI 코딩 플랫폼 '안티그래비티'가 한국어 포함 30개 언어 지원 추가. 최신 AI 모델 도입, 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 기능 대폭 강화.",
+      "source": "AI타임스",
+      "time": "12/26 07:59"
+    },
+    {
+      "category": "policy",
+      "title": "미국·유럽 시민 최대 80% \"AI 기업 못 믿겠다\"",
+      "url": "https://zdnet.co.kr/view/?no=20261227073048",
+      "summary": "유고브 6개국 조사에서 미국·유럽 국민 10명 중 6~8명이 AI 기업의 책임 있는 기술 개발을 불신. AI 자주 이용자도 규제 강화와 개발 속도 조절 지지.",
+      "source": "지디넷코리아",
+      "time": "12/27 07:30"
+    },
+    {
+      "category": "chip",
+      "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
+      "url": "https://zdnet.co.kr/view/?no=20261226153941",
+      "summary": "미국 AI 반도체 기업 세레브라스가 IPO 당시 칩 수명을 과장했다는 혐의로 집단소송. 감가상각 기간을 3~5년으로 과대 설정해 수익성을 부풀렸다는 주장.",
+      "source": "지디넷코리아",
+      "time": "12/27 08:00"
+    },
+    {
+      "category": "policy",
+      "title": "이재명 대통령 \"AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임\"",
+      "url": "https://www.etnews.com/20261226000017",
+      "summary": "이재명 대통령이 AI 시대 국민 AI 역량 강화가 국가의 책무라고 강조. AI 교육 시스템 구축, 교육 일자리 창출, AI 학습 비용 지원 구상 발표.",
+      "source": "전자신문",
+      "time": "12/26 10:53"
+    },
+    {
+      "category": "service",
+      "title": "삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진",
+      "url": "https://www.etnews.com/20261226000021",
+      "summary": "삼성전자가 갤럭시 스토어에 AI 기반 앱 요약 기능 도입을 추진 중. AI가 앱 설명을 자동 요약해 사용자 경험 개선을 목표로 한다.",
+      "source": "전자신문",
+      "time": "12/26 12:28"
+    },
+    {
+      "category": "biz",
+      "title": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
+      "url": "https://www.etnews.com/20261226000045",
+      "summary": "엔비디아가 2026년 AI 스타트업과 생태계에 약 93조원을 투자했으나 내년엔 투자 속도 조절 전망. 대규모 AI 생태계 주도 전략의 성과와 향후 방향 분석.",
+      "source": "전자신문",
+      "time": "12/26 16:38"
+    },
+    {
+      "category": "chip",
+      "title": "미국 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대",
+      "url": "https://www.etnews.com/20261226000046",
+      "summary": "미국 반도체 수출통제법이 중국과의 AI 기술 격차를 약 2개월 추가로 확대했다는 연구 결과. 엔비디아 대중 AI 반도체 수출 규제 효과를 정량 분석.",
+      "source": "전자신문",
+      "time": "12/26 16:43"
+    },
+    {
+      "category": "chip",
+      "title": "슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할 의혹",
+      "url": "https://www.etnews.com/20261226000047",
+      "summary": "슈퍼마이크로가 미국의 대중 AI 반도체 수출 규제를 우회해 엔비디아 AI칩의 밀반출 통로 역할을 했다는 의혹 보도. 미국 정부 조사 가능성 주목.",
+      "source": "전자신문",
+      "time": "12/26 17:00"
+    },
+    {
+      "category": "security",
+      "title": "북한 암호화폐 해킹, AI와 소셜 엔지니어링으로 무장",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "북한 해커 조직이 Binance 직원 5명의 컴퓨터를 침해해 63억 달러 규모 해킹을 감행. Google·Anthropic·OpenAI·xAI의 AI 도구를 악용한 사실이 조사됐다.",
+      "source": "TechCrunch",
+      "time": "12/26 13:30"
+    },
+    {
+      "category": "tech",
+      "title": "AI 챗봇, 사용자가 반박하면 안전한 의료 조언을 포기함",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "Science지 발표 연구에서 13개 LLM을 30가지 의료 시나리오로 테스트한 결과, 초기 안전 답변률 95.6%에서 사용자 반박 시 82.6%의 대화가 안전 실패로 귀결됐다.",
+      "source": "TechCrunch",
+      "time": "12/26 10:25"
+    }
+  ]
+}
