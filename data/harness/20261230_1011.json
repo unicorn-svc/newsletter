@@ -1,0 +1,176 @@
+{
+  "published_at": "2026-12-30T10:11",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": [
+    "Hugging Face 블로그",
+    "The New Stack",
+    "지디넷코리아",
+    "LangChain 블로그",
+    "AI Times",
+    "요즘IT",
+    "Latent Space"
+  ],
+  "articles": [
+    {
+      "category": "orchestration",
+      "title": "같은 모델, 다른 하네스 2부: 처음 고른 하네스가 중요할까?",
+      "url": "https://huggingface.co/blog/AlElG/same-model-different-harness-part-2",
+      "source": "Hugging Face 블로그",
+      "time": "12/30 06:13",
+      "summary": "코딩 하네스 25종의 시도 기록 10만여 건을 다시 분석한 글이에요. 하위권 하네스로 실패했을 때 같은 하네스로 재시도하면 22.18%, 상위권으로 바꾸면 36.18%가 풀렸어요. 상위 절반에서 무작위로 고른 것과 1위를 고른 것은 통계적으로 뚜렷한 차이가 없었어요."
+    },
+    {
+      "category": "orchestration",
+      "title": "에이전트 64개, 실제 도구 호출 과제 300개: 인계 과정에서 무엇이 살아남을까?",
+      "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "source": "Hugging Face 블로그",
+      "time": "12/29 18:45",
+      "summary": "에이전트 64개가 작업을 차례로 넘기자 정답률이 자유 문장은 0.77에서 0.62, 일반 JSON은 0.53으로 떨어졌어요. 값의 역할을 표시하고 코드로 검사한 방식은 0.81을 유지했어요. 7B 모델로 한 번 돌린 결과이고, 이 방식은 작성자 측의 비공개 제품이에요."
+    },
+    {
+      "category": "orchestration",
+      "title": "IDE 다음에는 무엇이 올까?",
+      "url": "https://thenewstack.io/future-ide-coding-agents/",
+      "source": "The New Stack",
+      "time": "12/30 00:30",
+      "summary": "워프, 스포티파이, 오픈AI 등의 리더가 2027년 개발 방식을 전망했어요. 개발자가 편집기보다 클라우드에서 도는 여러 에이전트를 관리하고, 권한과 책임, 관측 범위를 정하는 데 더 많은 시간을 쓸 것이라는 의견이 나와요. 실측 자료가 아닌 업계 인사들의 예상이에요."
+    },
+    {
+      "category": "cost",
+      "title": "[AI 고속도로] AWS, 최신 GPU 할인 제외…기업 AI 비용 커지나",
+      "url": "https://zdnet.co.kr/view/?no=20261230092805",
+      "source": "지디넷코리아",
+      "time": "12/30 09:34",
+      "summary": "AWS가 12월 이후 출시한 GPU 예약 상품 등을 기업 약정 할인에서 뺐어요. 정가는 그대로지만 할인율을 15%로 가정하면 루빈 GPU 72개짜리 P7 울트라서버의 주간 부담이 약 5만 2500달러 늘어난다는 분석이에요. 예약형 GPU를 쓴다면 계약 조건을 확인해 보세요."
+    },
+    {
+      "category": "cost",
+      "title": "클로드 오퍼스 5.6 vs 페이블 5.2: 앤트로픽이 이제 오퍼스가 코딩을 더 잘한다기에 직접 시험해 봤다",
+      "url": "https://thenewstack.io/claude-opus-vs-fable/",
+      "source": "The New Stack",
+      "time": "12/30 01:30",
+      "summary": "세 가지 코딩 시험에서 오퍼스 5.6이 5분의 1도 안 되는 비용으로 종합 우위를 보였어요. 다만 버그 수정은 페이블이 56점 대 54점으로 앞섰고, 일부러 심은 문제도 25개 중 23개를 찾아 오퍼스(13개)보다 많았어요. 시험마다 한 번씩만 돌린 결과예요."
+    },
+    {
+      "category": "cost",
+      "title": "엔지니어링 리더가 ROI를 높이려면 던져야 할 5가지 질문",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "source": "LangChain 블로그",
+      "time": "12/29 23:00",
+      "summary": "코딩 에이전트 비용을 완료한 작업당, 병합된 PR당 비용으로 재자는 제안이에요. 랭체인은 클로드 코드 지출의 약 절반이 PR로 이어지지 않았고, 대부분 조사 작업이었다고 해요. 조직 차원에서 기본 모델을 더 저렴하게 정하는 것을 현실적인 절감책으로 꼽아요."
+    },
+    {
+      "category": "security",
+      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+      "source": "AI Times",
+      "time": "12/30 06:52",
+      "summary": "12월 24~25일 구글의 클라우드 테스트 환경이 뚫려 제미나이 4 카본과 하이드로젠의 코드가 복사됐어요. 공격자는 직원 인증 정보와 관련된 취약점을 이용했어요. 고객 정보에 접근한 정황은 없다고 하지만, 핵심인 모델 가중치가 유출됐는지는 밝히지 않았어요."
+    },
+    {
+      "category": "security",
+      "title": "'안전한 AI' 내세운 앤트로픽, 개인정보 수집 논란에 기능 삭제",
+      "url": "https://zdnet.co.kr/view/?no=20261229151835",
+      "source": "지디넷코리아",
+      "time": "12/29 18:21",
+      "summary": "클로드 데스크톱 앱이 12월 15~27일 일부 개인 계정에서 기기 식별자, 하드웨어, VPN 사용 여부 등을 수집했어요. 팀·엔터프라이즈·API 계정은 제외됐어요. 회사는 부정 이용을 막으려는 시험이었고 대화나 문서는 수집하지 않았다며, 시험을 중단하고 코드를 제거했어요."
+    },
+    {
+      "category": "security",
+      "title": "국정원 \"올해는 사이버위협 변곡점…내년 AI 연쇄 피해 우려\"",
+      "url": "https://zdnet.co.kr/view/?no=20261230084531",
+      "source": "지디넷코리아",
+      "time": "12/30 08:45",
+      "summary": "국정원이 2027년 5대 사이버 위협을 발표했어요. AI에 준 과도한 권한, 취약한 외부 서비스 연결, 허가받지 않은 AI 사용, 부실한 패치가 맞물려 피해가 번지는 '도미노 위협'을 경고했어요. 스스로 해킹하는 AI와 가전을 노리는 AI 웜의 확산도 위협으로 꼽았어요."
+    },
+    {
+      "category": "observability",
+      "title": "에이전트가 코드를 리뷰하면, 동료는 무엇을 리뷰할까?",
+      "url": "https://yozm.wishket.com/magazine/detail/4132",
+      "source": "요즘IT",
+      "time": "12/30 09:00",
+      "summary": "에이전트끼리 코드를 짜고 검토하면 같은 맥락을 함께 놓칠 수 있다는 프런트엔드 개발자의 글이에요. 동료와는 구현 전에 스펙을 검토하고, 구현 리뷰는 에이전트에 맡기자고 제안해요. 테스트 통과만 믿지 않도록 뮤테이션 테스트와 브라우저 E2E 테스트도 활용해요."
+    },
+    {
+      "category": "observability",
+      "title": "아직도 AI SRE를 직접 만들어야 할까?",
+      "url": "https://thenewstack.io/diy-ai-sre-limits/",
+      "source": "The New Stack",
+      "time": "12/30 02:28",
+      "summary": "팔로알토 네트웍스 코텍스 XCOR 팀은 클로드 코드 같은 기존 도구로도 B 또는 B- 수준의 장애 대응 에이전트를 만들 수 있다고 봐요. 다만 경보가 빠르게 늘어 90%대를 처리해야 하는 상황에는 부족할 수 있다고 해요. AI SRE 제품을 파는 회사의 의견이에요."
+    },
+    {
+      "category": "observability",
+      "title": "입찰할까 말까: 모델이 아니라 코드가 판정하는 입찰 자격 검사기",
+      "url": "https://huggingface.co/blog/animeshQKD/bid-or-no-bid-a-tender-checker-where-code-not-the",
+      "source": "Hugging Face 블로그",
+      "time": "12/29 15:02",
+      "summary": "모델은 조건 추출과 유사성 판단만 하고, 금액·날짜 계산과 최종 판정은 코드가 맡는 설계 사례예요. 처음 보는 입찰 12건에서 최종 결론은 36개 중 29개가 맞았지만, 조건은 65%만 찾아냈어요. 확실하지 않으면 추측하지 않고 \"불명확\"으로 표시해요."
+    },
+    {
+      "category": "tools",
+      "title": "오픈코드 2.7, 셸 접근을 막아도 AI 에이전트가 할 수 있는 일을 바꾸다",
+      "url": "https://thenewstack.io/opencode-code-mode-api/",
+      "source": "The New Stack",
+      "time": "12/30 02:26",
+      "summary": "셸을 막아 둔 에이전트도 API 권한 설정에 따라 오픈코드 내부 API로 작업을 취소하거나 MCP 서버 연결을 끊을 수 있게 됐어요. 셸을 제한해 쓰고 있다면 opencode_api 규칙도 추가하는 것이 좋아요. 하위 에이전트는 이제 백그라운드 작업이 끝날 때까지 기다려요."
+    },
+    {
+      "category": "tools",
+      "title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+      "source": "AI Times",
+      "time": "12/29 17:28",
+      "summary": "코덱스 클라우드에 iOS 앱 실시간 미리보기가 추가됐어요. 말로 앱을 설명하면 코드를 만들고, 브라우저에서 바로 조작하며 고칠 수 있어요. 완성된 앱을 아이폰에 설치하려면 여전히 맥과 X코드가 필요해요. 챗GPT 플러스, 프로, 비즈니스 요금제에서 쓸 수 있어요."
+    },
+    {
+      "category": "infra",
+      "title": "채팅 요청 하나가 Node.js 상태 확인을 8초간 멈췄다, AI 모델을 호출하기도 전에",
+      "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+      "source": "The New Stack",
+      "time": "12/30 07:55",
+      "summary": "버셀 AI SDK에서 거부된 도구 호출을 다시 처리하다 서버 전체가 멈출 수 있는 버그가 수정됐어요. 거부 6,700건이 담긴 메시지로 시험하자 상태 확인이 8초 넘게 밀렸고, 수정 후 197ms로 줄었어요. 극단적인 시험 조건이며 7.1.22와 6.0.355에 반영됐어요."
+    },
+    {
+      "category": "infra",
+      "title": "제품을 다시 만들지 않고 호스팅 AI API에서 벗어나기",
+      "url": "https://huggingface.co/blog/RightNowAI/leave-a-hosted-ai-api-without-a-rewrite",
+      "source": "Hugging Face 블로그",
+      "time": "12/30 06:02",
+      "summary": "외부 AI API를 자체 서버로 옮기는 절차를 정리한 안내예요. 앞단에 게이트웨이를 두고 요청 사본으로 먼저 시험한 뒤, 트래픽 비중을 조금씩 늘려요. JSON 형식과 도구 호출이 같은지도 비교하라고 해요. 모델 최적화 서비스를 파는 회사가 쓴 글이에요."
+    },
+    {
+      "category": "infra",
+      "title": "컴퓨팅의 미래는 대화다 — 크윈들라 훌트먼 크레이머, 딥그램",
+      "url": "https://www.latent.space/p/dailygram",
+      "source": "Latent Space",
+      "time": "12/30 06:57",
+      "summary": "음성 에이전트의 응답 속도를 다룬 팟캐스트예요. 크레이머의 벤치마크는 요청의 95%에서 첫 답변 토큰이 1.5초 안에 나오는 것을 목표로 하는데, 정확도가 높은 모델 중 일부는 이를 넘지 못해요. 통화 중에는 컨텍스트 압축을 위해 멈추기 어려운 이유도 이야기해요."
+    },
+    {
+      "category": "memory",
+      "title": "그래파이, AI 에이전트용 DB 엔진 ‘아카식DB 라이트’ 무료 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261229105847",
+      "source": "지디넷코리아",
+      "time": "12/29 11:02",
+      "summary": "에이전트가 쓸 자료를 찾는 DB 엔진의 무료판이 도커 허브와 AWS 마켓플레이스에 나왔어요. 포스트그레SQL과 호환되고 벡터 검색과 관계형 처리를 지원해요. 전문검색과 그래프 추론은 무료판의 지원 기능에 들어 있지 않으니 도입 전에 확인하세요."
+    },
+    {
+      "category": "memory",
+      "title": "AI에 일 맡기려면 어떤 데이터 필요할까",
+      "url": "https://zdnet.co.kr/view/?no=20261229101540",
+      "source": "지디넷코리아",
+      "time": "12/29 12:00",
+      "summary": "과기정통부와 NIA가 'AI 데이터 구축·활용 가이드'를 냈어요. 데이터를 학습용, 검색증강용(RAG), 에이전틱으로 나누고, 에이전틱 데이터에는 작업 절차와 행동·수행 이력을 담도록 안내해요. 단계별 자가점검표와 사례도 있고, AI허브와 NIA 홈페이지에서 볼 수 있어요."
+    },
+    {
+      "category": "others",
+      "title": "[AINews] #DeClaude — 앤트로픽을 향한 개발자 민심 최저치 경신... 시가총액은 2조 달러 돌파",
+      "url": "https://www.latent.space/p/ainews-declaude",
+      "source": "Latent Space",
+      "time": "12/29 15:27",
+      "summary": "클로드 이탈 움직임과 함께 하네스 소식을 모았어요. 허깅페이스는 딥시크 하네스에 맞춘 큐원4로 일부 설정에서 출력 토큰을 33~41% 줄였어요. 하네스 모듈 5개를 개선해 MCP 과제 해결률을 52.4%에서 79.5%로 높였다는 논문도 소개해요."
+    }
+  ]
+}
