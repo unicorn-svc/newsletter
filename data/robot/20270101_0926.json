@@ -1,0 +1,84 @@
+{
+  "published_at": "2027-01-01T09:26",
+  "title": "로봇 뉴스레터",
+  "emoji": "🤖",
+  "sources": [
+    "로봇신문",
+    "지디넷코리아",
+    "The Robot Report"
+  ],
+  "articles": [
+    {
+      "category": "policy_event",
+      "title": "조영훈 로봇산업진흥원장, “2027년 로봇 실증 넘어 실제 구매·매출로 이어지는 해 만들겠다”",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50376",
+      "summary": "한국로봇산업진흥원이 2027년 역대 최대인 1686억원의 정부출연금을 확보했습니다. 300억원을 들여 대학과 연구기관에 국산 휴머노이드 200대를 보급하고, 2030년까지 840대로 늘릴 계획입니다. AI로봇·부품 실증 예산도 400억원으로 두 배 늘립니다.",
+      "source": "로봇신문",
+      "time": "12/31 18:26"
+    },
+    {
+      "category": "policy_event",
+      "title": "양대 로봇학회 ‘신임 회장’ 취임",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50377",
+      "summary": "국내 로봇 분야 양대 학회가 1월 1일 새 회장을 맞았습니다. 제어로봇시스템학회는 박부견 포스텍 교수가, 한국로봇학회는 최영진 한양대 ERICA 교수가 회장으로 취임합니다.",
+      "source": "로봇신문",
+      "time": "12/31 18:26"
+    },
+    {
+      "category": "others",
+      "title": "피지컬 AI가 여는 '정미년' 새해 …2027 로봇 산업 주요 트렌드",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50370",
+      "summary": "로봇신문이 2027년 로봇 산업의 주요 흐름을 짚었습니다. 휴머노이드는 기술 시연보다 양산과 현장 투입 능력이 중요해지고, 핵심 부품 공급망과 학습 데이터, 운영 소프트웨어가 경쟁력을 좌우할 것으로 내다봤습니다.",
+      "source": "로봇신문",
+      "time": "12/31 18:27"
+    },
+    {
+      "category": "business",
+      "title": "[연말특집] 국내 로봇 상장사 시총 33조원으로 마감…로보티즈, 두산 제치고 2위",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50379",
+      "summary": "국내 로봇 상장사 39곳의 시가총액이 12월 30일 종가 기준 33조396억원으로 집계됐습니다. 4월 말 36곳의 44조5249억원보다 25.8% 줄었습니다. 1위는 레인보우로보틱스이며, 로보티즈가 두산로보틱스를 제치고 2위에 올랐습니다.",
+      "source": "로봇신문",
+      "time": "12/31 18:26"
+    },
+    {
+      "category": "business",
+      "title": "푸두로보틱스, 약 1억 5000만 달러 신규 투자 유치… 기업가치 20억 달러 돌파",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50366",
+      "summary": "상용 로봇 기업 푸두로보틱스가 약 1억5000만 달러를 새로 투자받아 기업가치가 20억 달러를 넘었습니다. 투자금은 신제품 개발과 생산 확대, 연구개발 등에 쓸 예정입니다. 지금까지 로봇을 15만 대 이상 출하했습니다.",
+      "source": "로봇신문",
+      "time": "12/31 12:42"
+    },
+    {
+      "category": "physical_ai",
+      "title": "카운터포인트리서치, \"2035년 글로벌 피지컬 AI 출하량 3500만 대 돌파\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50365",
+      "summary": "카운터포인트리서치는 전 세계 피지컬 AI 기기 출하량이 2025년 280만 대에서 2035년 3500만 대 이상으로 늘어날 것으로 전망했습니다. 지금은 드론과 산업용·서비스 로봇이 시장을 이끌지만, 앞으로는 휴머노이드와 자율주행차가 주도할 것으로 봤습니다.",
+      "source": "로봇신문",
+      "time": "12/31 12:39"
+    },
+    {
+      "category": "physical_ai",
+      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+      "url": "https://zdnet.co.kr/view/?no=20261231190353",
+      "summary": "CES 2027을 앞두고 반도체 업계의 경쟁이 로봇 등에 쓰이는 피지컬 AI 칩으로 번지고 있습니다. 퀄컴은 최대 700TOPS 성능의 로봇 전용 칩 '드래곤윙 IQ10'을 내세웠고, 국내에서는 모빌린트와 딥엑스가 저전력 칩으로 시장을 노립니다.",
+      "source": "지디넷코리아",
+      "time": "01/01 08:00"
+    },
+    {
+      "category": "others",
+      "title": "안랩, 로봇 보안시장 진출...'EPS for ROS' 출시",
+      "url": "https://zdnet.co.kr/view/?no=20261231165946",
+      "summary": "안랩이 로봇 전용 보안 솔루션 '안랩 EPS for ROS'를 출시했습니다. 로봇용 소프트웨어 플랫폼인 ROS 환경에 맞춰 지도·경로 정보, 설정 파일, AI 모델이 허가 없이 바뀌는 것을 탐지하고 차단해 로봇의 오동작 위험을 줄입니다.",
+      "source": "지디넷코리아",
+      "time": "12/31 16:59"
+    },
+    {
+      "category": "industrial",
+      "title": "당신의 조직은 로봇을 맞을 준비가 되어 있습니까?",
+      "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "summary": "더 로봇 리포트 팟캐스트 276회에 인텔의 산업·로봇 부문을 이끄는 존 힐리 부사장이 출연했습니다. 그는 인텔이 최근 낸 ‘로봇 준비도 격차 보고서’를 소개합니다. 보고서는 로봇 도입 준비를 전략, 형태(Shape), 규모, 안전, 역량의 다섯 가지 기준으로 살펴봅니다.",
+      "source": "The Robot Report",
+      "time": "01/01 06:14"
+    }
+  ]
+}
