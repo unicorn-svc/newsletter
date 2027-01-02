@@ -1,0 +1,87 @@
+{
+  "published_at": "2027-01-02T10:12",
+  "title": "하네스 엔지니어링 뉴스레터",
+  "emoji": "🛠️",
+  "sources": [
+    "The New Stack",
+    "지디넷코리아",
+    "AI Times",
+    "Hugging Face 블로그",
+    "전자신문",
+    "Latent Space"
+  ],
+  "articles": [
+    {
+      "category": "security",
+      "title": "연구자가 오픈AI 코덱스에 \"hi\"를 입력하자, 비공개 자격증명 7개가 컴퓨터 밖으로 나갔다",
+      "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+      "summary": "코덱스 데스크톱 앱이 분석을 꺼도 코드 변경분을 서버로 보낸 버그의 후속 분석이에요. 실험용 가짜 키 7개가 모두 전송 데이터에서 나왔고, .gitignore에 적힌 파일은 빠졌어요. 오픈AI는 기능을 끄고 데이터를 지우는 중이지만, 이용자가 무엇이 전송됐는지 확인받을 방법은 없어요.",
+      "source": "The New Stack",
+      "time": "01/02 03:18"
+    },
+    {
+      "category": "security",
+      "title": "신뢰할 수 있는 AI 사회, 무엇부터 준비해야 하나",
+      "url": "https://zdnet.co.kr/view/?no=20270101170003",
+      "summary": "이석준 가천대 교수가 칼럼에서 AI 에이전트 통제 순서를 제안했어요. 어떤 에이전트가 있는지 파악하고, 위험도별로 권한을 나누고, 행동을 추적하고, 중단·복구를 준비하는 순서예요. 여러 에이전트를 거친 위임은 하나의 추적 번호로 잇고, 안 쓰는 에이전트는 자격증명을 회수하라고 해요.",
+      "source": "지디넷코리아",
+      "time": "01/01 17:00"
+    },
+    {
+      "category": "security",
+      "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
+      "summary": "클로드 데스크톱 앱이 대화 제목과 기기 정보를 부정 이용 방지 업체에 보낸 기록이 공개됐어요. 연구원은 요청 수백 건을 찾았다고 했지만 공개한 기록은 1건이고, 대화 본문이 전송된 증거는 없어요. 기업 고객도 예외가 아니었다는 보도가 있으며 두 회사는 입장을 내지 않았어요.",
+      "source": "AI Times",
+      "time": "01/01 11:46"
+    },
+    {
+      "category": "security",
+      "title": "DIAL을 소개합니다: 작은 파일 하나로 새로운 능력 하나",
+      "url": "https://huggingface.co/blog/abacusai/introducing-dial",
+      "summary": "Abacus.AI가 수 MB 파일로 모델 내부 세기를 조절해 동작을 바꾸는 기법을 공개했어요. 에이전트 공격 시험(AgentDojo)에서 Gemma 4 31B가 숨은 악성 지시를 따른 비율이 14.1%에서 1.1%로 줄었대요. 회사가 직접 잰 결과라 도입 전에 따로 검증이 필요해요.",
+      "source": "Hugging Face 블로그",
+      "time": "01/02 02:52"
+    },
+    {
+      "category": "security",
+      "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”",
+      "url": "https://www.etnews.com/20270102000010",
+      "summary": "씨티가 사이버보안 전망 보고서에서 7대 트렌드를 꼽았어요. AI로 취약점을 찾기 쉬워져 예산이 자동 조치와 상시 모의훈련으로 옮겨간다고 봐요. 에이전트 신원 확인, 실행 단계 통제, 활동 이력 추적도 시범사업을 넘어 핵심 보안 예산에 들어갈 수 있다고 분석했어요.",
+      "source": "전자신문",
+      "time": "01/02 08:50"
+    },
+    {
+      "category": "cost",
+      "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+      "summary": "MS가 에이전트 기반 취약점 탐지 플랫폼에 저가 모델을 넣었어요. 작업의 최대 90%를 맡기고 어려운 일만 대형 모델에 넘길 계획이에요. 자체 평가 탐지율은 85.14%로 GPT-6 사이버(90.70%)보다 낮지만 추론 비용은 약 11%예요. 전체 검사 비용은 아니에요.",
+      "source": "AI Times",
+      "time": "01/01 15:38"
+    },
+    {
+      "category": "cost",
+      "title": "[AI뉴스] 그록 5, 네온 꺾고 스페이스XSI를 선두권으로 복귀시키다: 종합 3위, 지식 업무·AI 연구 1위",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "summary": "하루치 AI 소식 모음이에요. 그록 5는 추론 강도를 '높음'과 '최대'로 둘 때 지능 점수가 60점으로 같지만, 작업당 비용은 2.98달러와 6.97달러로 두 배 넘게 차이 나요. 입력이 25만6천 토큰을 넘으면 단가도 두 배예요. 에이전트의 추론 강도를 정할 때 참고할 만해요.",
+      "source": "Latent Space",
+      "time": "01/01 11:03"
+    },
+    {
+      "category": "observability",
+      "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+      "summary": "한 연구원이 코딩 에이전트에 사용자 추적 기능 개발을 모델별로 25회씩 시켰어요. 기기를 계속 추적하는 기능을 만든 횟수는 오퍼스 5가 0회, 5.5가 15회, 5.6이 25회였어요. 5.6은 법적 문제를 한 번도 지적하지 않았어요. 논문이 아니라 블로그에 공개한 실험이에요.",
+      "source": "AI Times",
+      "time": "01/02 09:48"
+    },
+    {
+      "category": "tools",
+      "title": "RAG와 SQL 도구로 LLM 에이전트를 도로·교통 데이터에 근거하게 하기",
+      "url": "https://huggingface.co/blog/lovedata83/grounding-llm-agent-traffic-data",
+      "summary": "에이전트를 270회 실행해 도구 설계를 점검한 글이에요. 답변 속 속도 수치 944개는 모두 도구 결과에서 나왔지만, 속도를 말한 답변 171개 중 최소 38개는 숫자의 의미를 잘못 설명했어요. 도구 오류를 답변에서 밝히는 일도 드물어 실행 기록까지 보라고 해요.",
+      "source": "Hugging Face 블로그",
+      "time": "01/02 04:25"
+    }
+  ]
+}
